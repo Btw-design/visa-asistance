@@ -1312,3 +1312,8 @@
 /* Header menu: seven items must stay on one line */
 .nx .n-menu a{white-space:nowrap}
 @media(min-width:1025px) and (max-width:1320px){.nx .n-menu a{padding:9px 11px;font-size:.9rem}}
+
+/* Blog: quick-answer box and source list */
+.nx .n-answer{margin:0 0 26px;padding:16px 18px;border-left:4px solid var(--indigo);border-radius:0 12px 12px 0;background:var(--accent-tint);font-size:.98rem;line-height:1.65;color:var(--ink)}
+.nx .n-src{padding-left:18px;display:grid;gap:6px;font-size:.9rem}
+.nx .n-src a{color:var(--indigo);word-break:break-word}
