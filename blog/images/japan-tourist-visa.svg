@@ -91,7 +91,7 @@
   <!-- Key info badges -->
   <g transform="translate(600, 400)" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="rgba(255,255,255,0.85)">
     <rect x="-240" y="-30" width="150" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
-    <text x="-165" y="2" font-weight="700" fill="#FFB81C" font-size="18">&#8377; 1,100</text>
+    <text x="-165" y="2" font-weight="700" fill="#FFB81C" font-size="18">&#8377; 500</text>
     <text x="-165" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Visa Fee</text>
 
     <rect x="-70" y="-30" width="140" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>

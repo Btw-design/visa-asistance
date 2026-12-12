@@ -172,6 +172,8 @@
       days.textContent = d + ' business days';
       label.textContent = country.options[country.selectedIndex].text + ', ' + type.options[type.selectedIndex].text.toLowerCase() + ': estimated processing time';
     }
+    var note = $('tlNote');
+    if (note) note.hidden = !(d && country.value === 'usa');
     result.classList.add('show');
   };
 })();

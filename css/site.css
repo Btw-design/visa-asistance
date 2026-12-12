@@ -1610,3 +1610,5 @@ html.n-print-check #photoChecklist .n-glance-ft{display:none}
 .nx .n-art .country-card>:first-child{margin-top:0}
 .nx .n-art .country-card>:last-child{margin-bottom:0}
 .nx .n-tbl-wrap,.nx .n-ttable-wrap,.nx .visa-table-wrapper{position:relative}
+.s-tl-note{margin:10px 0 0;font-size:1rem;line-height:1.5}
+.s-tl-note[hidden]{display:none}
