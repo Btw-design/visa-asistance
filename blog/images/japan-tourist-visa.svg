@@ -1,17 +1,17 @@
 <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="jpBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#031B30"/>
-      <stop offset="50%" stop-color="#031B30"/>
-      <stop offset="100%" stop-color="#031B30"/>
+      <stop offset="0%" stop-color="#073830"/>
+      <stop offset="50%" stop-color="#073830"/>
+      <stop offset="100%" stop-color="#073830"/>
     </linearGradient>
     <linearGradient id="jpAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#E86020"/>
-      <stop offset="100%" stop-color="#d45514"/>
+      <stop offset="0%" stop-color="#C97A00"/>
+      <stop offset="100%" stop-color="#A96500"/>
     </linearGradient>
     <linearGradient id="jpSun" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#E86020"/>
-      <stop offset="100%" stop-color="#f9a060"/>
+      <stop offset="0%" stop-color="#C97A00"/>
+      <stop offset="100%" stop-color="#FFC64D"/>
     </linearGradient>
   </defs>
 
@@ -19,17 +19,17 @@
   <rect width="1200" height="630" fill="url(#jpBg)"/>
 
   <!-- Decorative circles -->
-  <circle cx="950" cy="200" r="350" fill="rgba(232, 96, 32, 0.07)"/>
-  <circle cx="200" cy="480" r="200" fill="rgba(232, 96, 32, 0.05)"/>
+  <circle cx="950" cy="200" r="350" fill="rgba(201,122,0, 0.07)"/>
+  <circle cx="200" cy="480" r="200" fill="rgba(201,122,0, 0.05)"/>
 
   <!-- Japan Rising Sun motif -->
   <g transform="translate(130, 140)">
     <circle cx="60" cy="60" r="50" fill="url(#jpSun)" opacity="0.3"/>
     <circle cx="60" cy="60" r="35" fill="url(#jpSun)" opacity="0.5"/>
     <circle cx="60" cy="60" r="20" fill="url(#jpSun)" opacity="0.8"/>
-    <circle cx="60" cy="60" r="12" fill="#E86020"/>
+    <circle cx="60" cy="60" r="12" fill="#C97A00"/>
     <!-- Sun rays -->
-    <g stroke="#E86020" stroke-width="2" opacity="0.2">
+    <g stroke="#C97A00" stroke-width="2" opacity="0.2">
       <line x1="60" y1="0" x2="60" y2="120"/>
       <line x1="0" y1="60" x2="120" y2="60"/>
       <line x1="17" y1="17" x2="103" y2="103"/>
@@ -90,16 +90,16 @@
 
   <!-- Key info badges -->
   <g transform="translate(600, 400)" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="rgba(255,255,255,0.85)">
-    <rect x="-240" y="-30" width="150" height="50" rx="10" fill="rgba(232, 96, 32, 0.2)" stroke="rgba(232, 96, 32, 0.4)" stroke-width="1"/>
-    <text x="-165" y="2" font-weight="700" fill="#E86020" font-size="18">&#8377; 1,100</text>
+    <rect x="-240" y="-30" width="150" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
+    <text x="-165" y="2" font-weight="700" fill="#FFB81C" font-size="18">&#8377; 1,100</text>
     <text x="-165" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Visa Fee</text>
 
-    <rect x="-70" y="-30" width="140" height="50" rx="10" fill="rgba(232, 96, 32, 0.2)" stroke="rgba(232, 96, 32, 0.4)" stroke-width="1"/>
-    <text x="0" y="2" font-weight="700" fill="#E86020" font-size="18">5-7 Days</text>
+    <rect x="-70" y="-30" width="140" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
+    <text x="0" y="2" font-weight="700" fill="#FFB81C" font-size="18">5-7 Days</text>
     <text x="0" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Processing</text>
 
-    <rect x="90" y="-30" width="150" height="50" rx="10" fill="rgba(232, 96, 32, 0.2)" stroke="rgba(232, 96, 32, 0.4)" stroke-width="1"/>
-    <text x="165" y="2" font-weight="700" fill="#E86020" font-size="18">90 Days</text>
+    <rect x="90" y="-30" width="150" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
+    <text x="165" y="2" font-weight="700" fill="#FFB81C" font-size="18">90 Days</text>
     <text x="165" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Validity</text>
   </g>
 

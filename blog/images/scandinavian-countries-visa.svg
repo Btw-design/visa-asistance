@@ -6,8 +6,8 @@
     </linearGradient>
 
     <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7DB94D"/>
-      <stop offset="100%" stop-color="#5057EA"/>
+      <stop offset="0%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#0B6E59"/>
     </linearGradient>
   </defs>
 
@@ -15,7 +15,7 @@
   <rect width="1400" height="450" fill="url(#bg)"/>
 
   <!-- Left Accent -->
-  <rect x="70" y="70" width="8" height="310" rx="4" fill="#7DB94D"/>
+  <rect x="70" y="70" width="8" height="310" rx="4" fill="#FFB81C"/>
 
   <!-- Small Label -->
   <text x="110"
@@ -24,7 +24,7 @@
         font-size="20"
         font-weight="700"
         letter-spacing="3"
-        fill="#7DB94D">
+        fill="#FFB81C">
     EUROPE • SCHENGEN VISA
   </text>
 
@@ -34,7 +34,7 @@
         font-family="Poppins, Arial, sans-serif"
         font-size="64"
         font-weight="700"
-        fill="#000080">
+        fill="#0B4A3F">
     Scandinavian
   </text>
 
@@ -43,7 +43,7 @@
         font-family="Poppins, Arial, sans-serif"
         font-size="64"
         font-weight="700"
-        fill="#000080">
+        fill="#0B4A3F">
     Countries
   </text>
 
@@ -76,7 +76,7 @@
 
   <!-- Right Side Badge -->
   <g transform="translate(980 105)">
-    <rect width="260" height="220" rx="20" fill="#FFFFFF" stroke="#7DB94D" stroke-width="3"/>
+    <rect width="260" height="220" rx="20" fill="#FFFFFF" stroke="#FFB81C" stroke-width="3"/>
 
     <text x="130"
           y="70"
@@ -84,7 +84,7 @@
           font-family="Poppins, Arial"
           font-size="22"
           font-weight="700"
-          fill="#000080">
+          fill="#0B4A3F">
       SCHENGEN
     </text>
 
@@ -94,12 +94,12 @@
           font-family="Poppins, Arial"
           font-size="36"
           font-weight="700"
-          fill="#7DB94D">
+          fill="#FFB81C">
       VISA
     </text>
 
     <line x1="55" y1="130" x2="205" y2="130"
-          stroke="#5057EA"
+          stroke="#0B6E59"
           stroke-width="3"/>
 
     <text x="130"
@@ -122,7 +122,7 @@
   </g>
 
   <!-- Bottom Strip -->
-  <rect x="0" y="420" width="1400" height="30" fill="#7DB94D"/>
+  <rect x="0" y="420" width="1400" height="30" fill="#FFB81C"/>
 
   <text x="700"
         y="440"

@@ -5,10 +5,10 @@
   var api = window.Tawk_API = window.Tawk_API || {};
   var st = document.createElement('style');
   st.textContent =
-    '.mva-chat{position:fixed;right:calc(28px + env(safe-area-inset-right,0px));bottom:calc(36px + env(safe-area-inset-bottom,0px));z-index:999;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border:0;border-radius:999px;background:#2F45C5;color:#fff;font:700 15px/1 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 10px 28px rgba(47,69,197,.35),0 2px 6px rgba(3,27,48,.18);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}' +
+    '.mva-chat{position:fixed;right:calc(28px + env(safe-area-inset-right,0px));bottom:calc(36px + env(safe-area-inset-bottom,0px));z-index:999;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border:0;border-radius:999px;background:#0B4A3F;color:#fff;font:650 16px/1 "Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 10px 28px rgba(7,56,48,.35),0 2px 6px rgba(7,56,48,.18);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}' +
     '.mva-chat[hidden]{display:none}' +
-    '.mva-chat:hover{background:#2437A6;transform:translateY(-2px);box-shadow:0 14px 34px rgba(47,69,197,.42),0 2px 6px rgba(3,27,48,.2)}' +
-    '.mva-chat:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #2F45C5}' +
+    '.mva-chat:hover{background:#073830;box-shadow:0 14px 34px rgba(7,56,48,.42),0 2px 6px rgba(7,56,48,.2)}' +
+    '.mva-chat:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #0B4A3F}' +
     '.mva-chat svg{width:24px;height:24px;flex:none}' +
     '.mva-chat-dot{position:absolute;top:4px;left:38px;width:12px;height:12px;border-radius:50%;background:#22C55E;border:2px solid #fff}' +
     '.mva-chat-n{position:absolute;top:-6px;right:-4px;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#E11D48;color:#fff;font-size:12px;line-height:22px;text-align:center;border:2px solid #fff;box-sizing:content-box}' +

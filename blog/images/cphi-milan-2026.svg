@@ -4,13 +4,13 @@
 
     <!-- Brand -->
     <linearGradient id="gBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#6E74FF"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#259478"/>
     </linearGradient>
 
     <linearGradient id="gOrange" x1="0%" y1="0%" x2="100%">
-      <stop offset="0%" stop-color="#E86020"/>
-      <stop offset="100%" stop-color="#FF9553"/>
+      <stop offset="0%" stop-color="#C97A00"/>
+      <stop offset="100%" stop-color="#FFC64D"/>
     </linearGradient>
 
     <filter id="shadow">
@@ -23,8 +23,8 @@
   <rect width="1200" height="630" fill="#FFFFFF"/>
 
   <!-- Decorative -->
-  <circle cx="1080" cy="-20" r="180" fill="#5057EA" opacity=".05"/>
-  <circle cx="1140" cy="610" r="140" fill="#A5D549" opacity=".08"/>
+  <circle cx="1080" cy="-20" r="180" fill="#0B6E59" opacity=".05"/>
+  <circle cx="1140" cy="610" r="140" fill="#FFB81C" opacity=".08"/>
 
   <!-- ======================================= -->
   <!-- RIGHT SIDE VISUAL -->
@@ -43,7 +43,7 @@
             cy="180"
             r="178"
             fill="none"
-            stroke="#A5D549"
+            stroke="#FFB81C"
             stroke-width="3"
             stroke-dasharray="10 10"/>
 
@@ -85,21 +85,21 @@
             width="62"
             height="34"
             rx="17"
-            fill="#E86020"/>
+            fill="#C97A00"/>
 
       <line x1="180"
             y1="165"
             x2="180"
             y2="199"
-            stroke="#5057EA"
+            stroke="#0B6E59"
             stroke-width="2"/>
     </g>
 
     <!-- Nodes -->
-    <circle cx="180" cy="18" r="8" fill="#A5D549"/>
-    <circle cx="25" cy="180" r="8" fill="#A5D549"/>
-    <circle cx="335" cy="180" r="8" fill="#A5D549"/>
-    <circle cx="180" cy="342" r="8" fill="#A5D549"/>
+    <circle cx="180" cy="18" r="8" fill="#FFB81C"/>
+    <circle cx="25" cy="180" r="8" fill="#FFB81C"/>
+    <circle cx="335" cy="180" r="8" fill="#FFB81C"/>
+    <circle cx="180" cy="342" r="8" fill="#FFB81C"/>
 
   </g>
 
@@ -113,7 +113,7 @@
         font-size="18"
         font-weight="700"
         letter-spacing="5"
-        fill="#5057EA">
+        fill="#0B6E59">
         GLOBAL PHARMACEUTICAL EXHIBITION
   </text>
 
@@ -122,7 +122,7 @@
         font-family="Arial"
         font-size="94"
         font-weight="800"
-        fill="#031B30">
+        fill="#073830">
         CPHI
   </text>
 
@@ -131,7 +131,7 @@
         font-family="Arial"
         font-size="58"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         MILAN
   </text>
 
@@ -159,14 +159,14 @@
         width="90"
         height="5"
         rx="3"
-        fill="#A5D549"/>
+        fill="#FFB81C"/>
 
   <!-- Info -->
   <text x="90"
         y="485"
         font-family="Arial"
         font-size="26"
-        fill="#031B30">
+        fill="#073830">
         06–08 October 2026
   </text>
 
@@ -174,7 +174,7 @@
         y="525"
         font-family="Arial"
         font-size="26"
-        fill="#031B30">
+        fill="#073830">
         Fiera Milano • Italy
   </text>
 
@@ -185,7 +185,7 @@
         width="430"
         height="42"
         rx="21"
-        fill="#031B30"/>
+        fill="#073830"/>
 
   <text x="305"
         y="575"

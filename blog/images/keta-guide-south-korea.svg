@@ -10,36 +10,36 @@
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="630" fill="#F8FAFD"/>
+  <rect width="1200" height="630" fill="#F3FCFA"/>
 
   <!-- Decorative circles -->
-  <circle cx="0" cy="0" r="320" fill="#7C3AED" opacity="0.05"/>
-  <circle cx="1200" cy="630" r="300" fill="#5057EA" opacity="0.04"/>
-  <circle cx="1120" cy="60" r="13" fill="#7C3AED" opacity="0.7"/>
-  <circle cx="70" cy="570" r="9" fill="#A5D549" opacity="0.6"/>
+  <circle cx="0" cy="0" r="320" fill="#0B6E59" opacity="0.05"/>
+  <circle cx="1200" cy="630" r="300" fill="#0B6E59" opacity="0.04"/>
+  <circle cx="1120" cy="60" r="13" fill="#0B6E59" opacity="0.7"/>
+  <circle cx="70" cy="570" r="9" fill="#FFB81C" opacity="0.6"/>
 
   <!-- Left accent bar -->
-  <rect x="0" y="0" width="14" height="630" fill="#7C3AED"/>
+  <rect x="0" y="0" width="14" height="630" fill="#0B6E59"/>
 
   <!-- Brand tag -->
-  <rect x="70" y="64" width="168" height="40" rx="20" fill="#E86020"/>
+  <rect x="70" y="64" width="168" height="40" rx="20" fill="#C97A00"/>
   <text x="154" y="89" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#FFFFFF">TRAVEL GUIDE</text>
 
-  <text x="70" y="90" text-anchor="end" font-family="Arial" font-size="16" font-weight="700" fill="#9AA6B2">BLOG &#8226;</text>
+  <text x="70" y="90" text-anchor="end" font-family="Arial" font-size="16" font-weight="700" fill="#90AAA4">BLOG &#8226;</text>
 
   <!-- Title -->
-  <text x="70" y="190" font-family="Arial" font-size="72" font-weight="900" fill="#7C3AED">K-ETA</text>
-  <text x="70" y="276" font-family="Arial" font-size="52" font-weight="800" fill="#031B30">for Indians</text>
+  <text x="70" y="190" font-family="Arial" font-size="72" font-weight="900" fill="#0B6E59">K-ETA</text>
+  <text x="70" y="276" font-family="Arial" font-size="52" font-weight="800" fill="#073830">for Indians</text>
 
   <!-- Subtitle -->
-  <text x="70" y="350" font-family="Arial" font-size="27" font-weight="600" fill="#5A6B7B">Not for Indian passports:</text>
-  <text x="70" y="388" font-family="Arial" font-size="27" font-weight="600" fill="#5A6B7B">a visa is required</text>
+  <text x="70" y="350" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Not for Indian passports:</text>
+  <text x="70" y="388" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">a visa is required</text>
 
   <!-- Date badge -->
-  <rect x="70" y="508" width="308" height="54" rx="27" fill="#FFFFFF" stroke="#E0E6F2" stroke-width="2" filter="url(#shadowSoft)"/>
-  <circle cx="92" cy="535" r="7" fill="#A5D549"/>
-  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#5057EA">UPDATED SEP 2026</text>
-  <text x="1070" y="588" text-anchor="end" font-family="Arial" font-size="18" font-weight="700" fill="#C3CCD9">MY VISA ASSISTANCE</text>
+  <rect x="70" y="508" width="308" height="54" rx="27" fill="#FFFFFF" stroke="#D1ECE5" stroke-width="2" filter="url(#shadowSoft)"/>
+  <circle cx="92" cy="535" r="7" fill="#FFB81C"/>
+  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#0B6E59">UPDATED SEP 2026</text>
+  <text x="1070" y="588" text-anchor="end" font-family="Arial" font-size="18" font-weight="700" fill="#B6D1CA">MY VISA ASSISTANCE</text>
 
   <!-- Visual: phone card -->
   <g filter="url(#shadow)">
@@ -47,23 +47,23 @@
   </g>
 
   <!-- Phone -->
-  <rect x="785" y="138" width="260" height="362" rx="34" fill="#1C2534"/>
-  <rect x="793" y="146" width="244" height="346" rx="27" fill="#F4F6FA"/>
-  <rect x="863" y="156" width="104" height="14" rx="7" fill="#1C2534"/>
+  <rect x="785" y="138" width="260" height="362" rx="34" fill="#162824"/>
+  <rect x="793" y="146" width="244" height="346" rx="27" fill="#EFF8F6"/>
+  <rect x="863" y="156" width="104" height="14" rx="7" fill="#162824"/>
 
   <!-- Screen: status -->
-  <text x="915" y="212" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#5A6B7B">KOREA E-TRAVEL</text>
+  <text x="915" y="212" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#516F68">KOREA E-TRAVEL</text>
 
   <!-- Shield + check -->
-  <circle cx="915" cy="300" r="58" fill="#7C3AED"/>
+  <circle cx="915" cy="300" r="58" fill="#0B6E59"/>
   <path d="M915 258 L945 274 L945 302 C945 330 933 346 915 356 C897 346 885 330 885 302 L885 274 Z" fill="#FFFFFF" opacity="0.2"/>
-  <path d="M895 300 L909 314 L937 282" fill="none" stroke="#A5D549" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M895 300 L909 314 L937 282" fill="none" stroke="#FFB81C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="915" y="400" text-anchor="middle" font-family="Arial" font-size="26" font-weight="900" fill="#031B30">VISA NEEDED</text>
-  <text x="915" y="430" text-anchor="middle" font-family="Arial" font-size="16" font-weight="600" fill="#7C3AED">E-TRAVEL AUTHORITY</text>
+  <text x="915" y="400" text-anchor="middle" font-family="Arial" font-size="26" font-weight="900" fill="#073830">VISA NEEDED</text>
+  <text x="915" y="430" text-anchor="middle" font-family="Arial" font-size="16" font-weight="600" fill="#0B6E59">E-TRAVEL AUTHORITY</text>
 
   <!-- Badge -->
-  <rect x="815" y="452" width="200" height="44" rx="22" fill="#7C3AED"/>
+  <rect x="815" y="452" width="200" height="44" rx="22" fill="#0B6E59"/>
   <text x="915" y="480" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#FFFFFF">C-3-9 VISA</text>
 
 </svg>

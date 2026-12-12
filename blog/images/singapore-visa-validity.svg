@@ -3,13 +3,13 @@
   <defs>
 
     <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#3D46D8"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#196653"/>
     </linearGradient>
 
     <linearGradient id="g2" x1="0%" y1="0%" x2="100%">
-      <stop offset="0%" stop-color="#A5D549"/>
-      <stop offset="100%" stop-color="#7BC63E"/>
+      <stop offset="0%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#FFB81C"/>
     </linearGradient>
 
     <filter id="shadow">
@@ -20,12 +20,12 @@
 
   <!-- Background -->
 
-  <rect width="1980" height="1080" fill="#F8FAFD"/>
+  <rect width="1980" height="1080" fill="#F3FCFA"/>
 
   <!-- Decorative Shapes -->
 
-  <circle cx="1800" cy="170" r="180" fill="#5057EA" opacity=".05"/>
-  <circle cx="180" cy="900" r="180" fill="#A5D549" opacity=".08"/>
+  <circle cx="1800" cy="170" r="180" fill="#0B6E59" opacity=".05"/>
+  <circle cx="180" cy="900" r="180" fill="#FFB81C" opacity=".08"/>
 
   <!-- Small Label -->
 
@@ -33,7 +33,7 @@
         width="250"
         height="54"
         rx="27"
-        fill="#E86020"/>
+        fill="#C97A00"/>
 
   <text x="265"
         y="145"
@@ -52,7 +52,7 @@
         font-family="Arial"
         font-size="66"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         WHY DO SOME
   </text>
 
@@ -61,7 +61,7 @@
         font-family="Arial"
         font-size="66"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         TRAVELERS RECEIVE A
   </text>
 
@@ -79,7 +79,7 @@
         font-family="Arial"
         font-size="54"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         VISA
   </text>
 
@@ -106,7 +106,7 @@
         font-family="Arial"
         font-size="54"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         VISA?
   </text>
 
@@ -118,20 +118,20 @@
           cy="500"
           r="210"
           fill="none"
-          stroke="#E6EAF8"
+          stroke="#CFF2E9"
           stroke-width="30"/>
 
   <path d="M1420 290
            A210 210 0 0 1 1600 610"
         fill="none"
-        stroke="#5057EA"
+        stroke="#0B6E59"
         stroke-width="30"
         stroke-linecap="round"/>
 
   <path d="M1600 610
            A210 210 0 0 1 1240 610"
         fill="none"
-        stroke="#A5D549"
+        stroke="#FFB81C"
         stroke-width="30"
         stroke-linecap="round"/>
 
@@ -152,7 +152,7 @@
         font-family="Arial"
         font-size="34"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         VISA
   </text>
 
@@ -174,21 +174,21 @@
           width="160"
           height="70"
           rx="35"
-          fill="#5057EA"/>
+          fill="#0B6E59"/>
 
     <rect x="1340"
           y="740"
           width="160"
           height="70"
           rx="35"
-          fill="#E86020"/>
+          fill="#C97A00"/>
 
     <rect x="1520"
           y="790"
           width="160"
           height="70"
           rx="35"
-          fill="#A5D549"/>
+          fill="#FFB81C"/>
 
   </g>
 
@@ -230,7 +230,7 @@
         font-family="Arial"
         font-size="30"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         Every Singapore visa application is reviewed individually, so visa validity may differ.
   </text>
 

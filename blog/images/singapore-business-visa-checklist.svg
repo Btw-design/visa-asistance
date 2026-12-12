@@ -1,17 +1,17 @@
 <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="sgBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#031B30"/>
-      <stop offset="50%" stop-color="#031B30"/>
-      <stop offset="100%" stop-color="#031B30"/>
+      <stop offset="0%" stop-color="#073830"/>
+      <stop offset="50%" stop-color="#073830"/>
+      <stop offset="100%" stop-color="#073830"/>
     </linearGradient>
     <linearGradient id="sgAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#3a41c8"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#1A5E4D"/>
     </linearGradient>
     <linearGradient id="sgGreenAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A5D549"/>
-      <stop offset="100%" stop-color="#8cba30"/>
+      <stop offset="0%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#E5A000"/>
     </linearGradient>
   </defs>
 
@@ -19,8 +19,8 @@
   <rect width="1200" height="630" fill="url(#sgBg)"/>
 
   <!-- Decorative circles -->
-  <circle cx="950" cy="180" r="350" fill="rgba(80, 87, 234,0.06)"/>
-  <circle cx="200" cy="480" r="200" fill="rgba(80, 87, 234,0.05)"/>
+  <circle cx="950" cy="180" r="350" fill="rgba(11,110,89,0.06)"/>
+  <circle cx="200" cy="480" r="200" fill="rgba(11,110,89,0.05)"/>
 
   <!-- Singapore skyline silhouette -->
   <g transform="translate(0, 370)" opacity="0.15">
@@ -44,15 +44,15 @@
 
   <!-- Merlion icon -->
   <g transform="translate(90, 100)">
-    <path d="M0,0 Q40,-60 80,-20 Q100,0 80,40 Q60,80 20,70 Q-10,60 0,20 Z" fill="rgba(80, 87, 234,0.2)"/>
-    <path d="M30,10 Q55,-20 75,5 Q85,15 75,30 Q65,50 35,45 Q15,40 20,20 Z" fill="rgba(80, 87, 234,0.35)"/>
+    <path d="M0,0 Q40,-60 80,-20 Q100,0 80,40 Q60,80 20,70 Q-10,60 0,20 Z" fill="rgba(11,110,89,0.2)"/>
+    <path d="M30,10 Q55,-20 75,5 Q85,15 75,30 Q65,50 35,45 Q15,40 20,20 Z" fill="rgba(11,110,89,0.35)"/>
   </g>
 
   <!-- Main title -->
   <text x="600" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="white" letter-spacing="-1">
     Singapore Business Visa &amp; Tourist
   </text>
-  <text x="600" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="800" fill="#5057EA" letter-spacing="-1">
+  <text x="600" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="800" fill="#FFB81C" letter-spacing="-1">
     Visa Checklist 2026
   </text>
 
@@ -66,19 +66,19 @@
 
   <!-- Key info badges - Tourist -->
   <g transform="translate(0, 310)">
-    <rect x="140" y="0" width="280" height="40" rx="20" fill="rgba(80, 87, 234,0.15)" stroke="rgba(80, 87, 234,0.3)" stroke-width="1"/>
-    <text x="280" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#5057EA">&#10003; Tourist: Passport + Form 14A</text>
+    <rect x="140" y="0" width="280" height="40" rx="20" fill="rgba(11,110,89,0.15)" stroke="rgba(11,110,89,0.3)" stroke-width="1"/>
+    <text x="280" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; Tourist: Passport + Form 14A</text>
 
-    <rect x="440" y="0" width="220" height="40" rx="20" fill="rgba(80, 87, 234,0.15)" stroke="rgba(80, 87, 234,0.3)" stroke-width="1"/>
-    <text x="550" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#5057EA">&#10003; 3-5 Working Days</text>
+    <rect x="440" y="0" width="220" height="40" rx="20" fill="rgba(11,110,89,0.15)" stroke="rgba(11,110,89,0.3)" stroke-width="1"/>
+    <text x="550" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; 3-5 Working Days</text>
 
-    <rect x="680" y="0" width="280" height="40" rx="20" fill="rgba(165, 213, 73,0.15)" stroke="rgba(165, 213, 73,0.3)" stroke-width="1"/>
-    <text x="820" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#A5D549">&#10003; Business: + V-39 + Invitation</text>
+    <rect x="680" y="0" width="280" height="40" rx="20" fill="rgba(255,184,28,0.15)" stroke="rgba(255,184,28,0.3)" stroke-width="1"/>
+    <text x="820" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; Business: + V-39 + Invitation</text>
   </g>
 
   <!-- Checklist items column left -->
   <g transform="translate(100, 380)">
-    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#A5D549">TOURIST VISA</text>
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFB81C">TOURIST VISA</text>
     <text x="0" y="25" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Passport (6 mo validity)</text>
     <text x="0" y="47" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; 2 passport-size photos</text>
     <text x="0" y="69" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Form 14A (signed)</text>
@@ -89,7 +89,7 @@
 
   <!-- Checklist items column right -->
   <g transform="translate(500, 380)">
-    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#5057EA">BUSINESS VISA</text>
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFB81C">BUSINESS VISA</text>
     <text x="0" y="25" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; All Tourist documents +</text>
     <text x="0" y="47" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; V-39 Form (Local Contact)</text>
     <text x="0" y="69" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Invitation letter (Singapore co.)</text>
@@ -102,7 +102,7 @@
   <g transform="translate(0, 555)">
     <rect x="450" y="0" width="300" height="1" fill="rgba(255,255,255,0.2)"/>
     <text x="600" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="rgba(255,255,255,0.7)">
-      My Visa <tspan fill="#5057EA">Assistance</tspan>
+      My Visa <tspan fill="#FFB81C">Assistance</tspan>
     </text>
   </g>
 

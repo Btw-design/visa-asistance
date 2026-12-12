@@ -1,154 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <script>document.documentElement.className+=" js"</script>
- <style>:root{--color-white:#ffffff;--color-primary: #031B30;--color-primary-light: #0a2a4a;--color-primary-dark: #021221;
-  --color-secondary: #E86020;--color-accent:#5057EA;--color-accent-light:#6b72ee;--color-accent-dark:#3a41c8;
-  --color-accent-alt: #A5D549;
-  --color-accent-alt-light: #bae56a;
-  --color-accent-alt-dark: #8cba30;--color-accent-alt:#A5D549;--color-accent-alt-light:#bae56a;--color-accent-alt-dark:#8cba30;--color-success:#10b981;--color-warning:#f59e0b;--color-error:#ef4444;--color-text:#1f2937;--color-text-light:#6b7280;--color-text-muted:#9ca3af;--color-bg:#ffffff;--color-bg-alt:#f8fafc;--color-bg-warm:#fafbf5;--color-bg-card:#ffffff;--color-bg-dark: #031B30;--color-border:#e5e7eb;--color-border-light:#f3f4f6;--font-primary:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--font-heading:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--max-width:1200px;--header-height:72px;--radius-sm:6px;--radius:10px;--radius-lg:16px;--radius-xl:24px;--radius-full:9999px;--shadow-sm:0 1px 2px rgba(0,0,0,0.04),0 1px 3px rgba(0,0,0,0.06);--shadow-md:0 4px 6px rgba(0,0,0,0.04),0 10px 15px rgba(0,0,0,0.05);--shadow-lg:0 10px 25px rgba(0,0,0,0.06),0 20px 40px rgba(0,0,0,0.04);--shadow-xl:0 25px 50px rgba(0,0,0,0.08);--transition:all 0.2s ease;--transition-slow:all 0.35s cubic-bezier(0.4,0,0.2,1)}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
-body{font-family:var(--font-primary);color:var(--color-text);background-color:var(--color-bg);line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:break-word}
-a{color:var(--color-primary-light);text-decoration:none;transition:var(--transition)}
-a:hover{color:var(--color-accent)}
-ul{list-style:none}
-h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--color-primary);line-height:1.3;margin-bottom:0.5em;font-weight:700}
-h1{font-size:clamp(1.75rem,4vw,3rem);letter-spacing:-0.02em}
-h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-0.01em}
-h3{font-size:clamp(1.15rem,2vw,1.4rem)}
-p{margin-bottom:1rem;color:var(--color-text)}
-img{max-width:100%;height:auto;display:block}
-.container{width:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 28px;font-family:var(--font-primary);font-size:1rem;font-weight:600;border:none;border-radius:var(--radius);cursor:pointer;transition:var(--transition-slow);text-decoration:none;line-height:1.4;white-space:nowrap}
-.btn-primary{background:var(--color-accent);color:var(--color-primary-dark);box-shadow:0 4px 14px rgba(80, 87, 234,0.35)}
-.btn-primary:hover{background:var(--color-accent-dark);color:var(--color-white);transform:translateY(-2px);box-shadow:0 6px 20px rgba(80, 87, 234,0.45)}
-.btn-outline{background:transparent;color:var(--color-primary);border:2px solid var(--color-primary)}
-.btn-outline:hover{background:var(--color-primary);color:var(--color-white);transform:translateY(-2px)}
-.btn-outline-white{background:transparent;color:var(--color-white);border:2px solid rgba(255,255,255,0.4)}
-.btn-outline-white:hover{background:rgba(255,255,255,0.1);border-color:var(--color-white);color:var(--color-white);transform:translateY(-2px)}
-.btn-lg{padding:16px 36px;font-size:1.1rem}
-.btn-white{background:var(--color-white);color:var(--color-primary)}
-.btn-white:hover{background:var(--color-bg-alt);color:var(--color-primary);transform:translateY(-2px)}
-.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);height:var(--header-height);transition:var(--transition-slow);border-bottom:1px solid transparent}
-.header.scrolled{border-bottom-color:var(--color-border-light);box-shadow:0 1px 8px rgba(0,0,0,0.06)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-heading);font-size:1.35rem;font-weight:800;color:var(--color-primary);text-decoration:none;flex-shrink:0}
-.logo span{color:var(--color-accent)}
-.nav{display:flex;align-items:center;gap:12px}
-.nav-list{display:flex;align-items:center;gap:4px}
-.nav-list a{font-size:0.925rem;font-weight:500;color:var(--color-text);padding:8px 16px;border-radius:var(--radius-sm);transition:var(--transition)}
-.nav-list a:hover{color:var(--color-primary);background:var(--color-bg-alt)}
-.nav-list a.active{color:var(--color-primary);font-weight:600;background:rgba(3, 27, 48,0.06)}
-.nav-cta .btn{padding:9px 20px;font-size:0.875rem;border-radius:var(--radius-sm)}
-.menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;border-radius:var(--radius-sm)}
-.menu-toggle span{display:block;width:24px;height:2px;background:var(--color-primary);transition:var(--transition-slow);border-radius:2px;transform-origin:center}
-.menu-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
-.menu-toggle.active span:nth-child(2){opacity:0;transform:translateX(-8px)}
-.menu-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
-.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;opacity:0;transition:opacity 0.35s ease}
-.nav-overlay.open{opacity:1}
-.hero{padding:140px 0 80px;background:linear-gradient(135deg,#031B30,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden;min-height:85vh;display:flex;align-items:center}
-.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:70%;height:150%;background:radial-gradient(ellipse,rgba(80, 87, 234,0.12),transparent 70%);pointer-events:none}
-.hero-content h1{color:var(--color-white);font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-0.02em;line-height:1.15}
-.hero-subtitle{font-size:1.2rem;color:rgba(255,255,255,0.85);margin-bottom:1.5rem;max-width:540px;font-weight:400}
-.hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2rem}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:rgba(255,255,255,0.9);background:rgba(255,255,255,0.1);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:6px 14px;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,0.12)}
-.hero-badge i,.hero-badge svg{color:var(--color-accent)}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.hero-trust{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:40px;padding-top:30px;border-top:1px solid rgba(255,255,255,0.1)}
-.hero-trust-num{font-size:1.8rem;font-weight:800;color:var(--color-accent);letter-spacing:-0.02em}
-.hero-trust-label{font-size:0.85rem;color:rgba(255,255,255,0.7)}
-.hero-form{background:var(--color-white);border-radius:var(--radius-lg);padding:35px;box-shadow:var(--shadow-xl)}
-.hero-form h3{color:var(--color-primary);font-size:1.25rem}
-.hero-form p{color:var(--color-text-light);font-size:0.9rem;margin-bottom:1.2rem}
-.breadcrumbs{padding:14px 0;font-size:0.85rem;color:var(--color-text-light);background:var(--color-bg-alt);border-bottom:1px solid var(--color-border-light)}
-.breadcrumbs a{color:var(--color-primary-light)}
-.breadcrumbs .separator{margin:0 8px;color:var(--color-text-muted)}
-.page-header{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);text-align:center;position:relative;overflow:hidden}
-.page-header h1{color:var(--color-white);letter-spacing:-0.02em}
-.page-header p{color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:600px;margin:0 auto}
-.section{padding:80px 0}
-.section-alt{background:var(--color-bg-alt)}
-.section-heading{text-align:center;max-width:700px;margin:0 auto 50px}
-.section-heading h2::after{content:'';display:block;width:60px;height:3px;background:var(--color-accent);border-radius:2px;margin:12px auto 0}
-.section-heading p{color:var(--color-text-light);font-size:1.1rem}
-.footer{background:var(--color-bg-dark);color:rgba(255,255,255,0.85);padding:64px 0 0;position:relative}
-.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--color-accent),var(--color-accent-light),var(--color-accent))}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:40px}
-
-
-.scroll-top{position:fixed;bottom:calc(36px + env(safe-area-inset-bottom,0px));right:calc(28px + env(safe-area-inset-right,0px));width:44px;height:44px;background:var(--color-primary);color:var(--color-white);border:none;border-radius:50%;font-size:1.2rem;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;z-index:999;cursor:pointer;transition:var(--transition-slow);box-shadow:0 4px 12px rgba(3, 27, 48,0.3)}
-.scroll-top.visible{opacity:1;visibility:visible}
-.scroll-top:hover{background:var(--color-accent);color:var(--color-primary-dark);transform:translateY(-3px)}
-
-.country-hero{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden}
-.country-hero h1{color:var(--color-white);font-size:clamp(1.6rem,3.5vw,2.6rem);letter-spacing:-0.02em}
-.country-hero p{color:rgba(255,255,255,0.8);font-size:1.05rem;max-width:650px}
-.country-hero .breadcrumb{display:flex;flex-wrap:wrap;gap:8px;font-size:0.85rem;margin-bottom:1rem;color:rgba(255,255,255,0.6)}
-.country-hero .breadcrumb a{color:rgba(255,255,255,0.7)}
-.country-hero .breadcrumb a:hover{color:var(--color-accent)}
-body.menu-open{overflow:hidden}
-.text-center{text-align:center}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:991px){.hero{min-height:auto;padding:120px 0 60px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-content{text-align:center}.hero-content .hero-subtitle{margin-left:auto;margin-right:auto}.hero-badges{justify-content:center}.hero-buttons{justify-content:center}.hero-trust{gap:24px}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}.page-header{padding:110px 0 40px}.page-header h1{font-size:2rem}.country-hero{padding:110px 0 45px}.country-hero h1{font-size:1.8rem}}
-@media(max-width:767px){.menu-toggle{display:flex}.nav-overlay{display:block;pointer-events:none}.nav-overlay.open{pointer-events:auto}.nav-list{display:flex;flex-direction:column;position:fixed;top:0;right:0;width:280px;height:100vh;height:100dvh;background:var(--color-white);padding:calc(var(--header-height) + 20px) 24px 30px;z-index:999;overflow-y:auto;transform:translateX(100%);transition:transform 0.35s cubic-bezier(0.4,0,0.2,1)}.nav-list.open{transform:translateX(0)}.nav-list a{padding:14px 0;border-bottom:1px solid var(--color-border-light);width:100%;font-size:1rem}.nav-list a:last-child{border-bottom:none}.nav-list a::after{display:none}.nav-cta{display:block;margin-top:16px;padding-top:16px;border-top:1px solid var(--color-border-light)}.nav-cta .btn{width:100%;text-align:center}.menu-toggle{z-index:1001}body.menu-open{overflow:hidden}.hero{padding:100px 0 50px}.hero-content h1{font-size:clamp(1.6rem,5vw,2rem)}.hero-subtitle{font-size:1rem}.hero-badge{font-size:0.78rem;padding:5px 12px}.hero-buttons .btn-lg{padding:14px 24px;font-size:1rem}.hero-form{padding:24px}.hero-trust{gap:16px;margin-top:28px;padding-top:20px}.hero-trust-num{font-size:1.5rem}.hero-trust-label{font-size:0.8rem}.section{padding:50px 0}.section-heading{margin-bottom:32px}.section-heading h2{font-size:1.5rem}.section-heading p{font-size:0.95rem}.page-header{padding:100px 0 35px}.page-header h1{font-size:1.5rem}.page-header p{font-size:0.95rem}.country-hero{padding:100px 0 35px}.country-hero h1{font-size:1.4rem}.country-hero p{font-size:0.95rem}.breadcrumbs{font-size:0.8rem;padding:12px 0}.container{padding:0 18px}.footer{padding:48px 0 0}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;gap:12px;text-align:center}.scroll-top{width:40px;height:40px;font-size:1rem;bottom:20px;right:16px}.hero-buttons{flex-direction:column}.hero-buttons .btn{width:100%}}
-@media(max-width:420px){.container{padding:0 14px}:root{--header-height:64px}.logo{font-size:1.1rem}.hero{padding:90px 0 40px}.hero-content h1{font-size:1.4rem}.section{padding:36px 0}.page-header{padding:90px 0 30px}.page-header h1{font-size:1.3rem}.country-hero h1{font-size:1.25rem}.nav-list{width:100%}}
-</style><style>.bi{display:inline-block;min-width:1em;min-height:1em;vertical-align:-.125em}</style>
-
- <meta http-equiv="X-UA-Compatible" content="IE=edge">
- 
- <style>@font-face{font-family:'bootstrap-icons';src:url(/fonts/bi.woff2?v=2) format('woff2');font-display:swap}</style>
- <link rel="preconnect" href="https://cdn.jsdelivr.net">
- <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://embed.tawk.to">
-  <link rel="dns-prefetch" href="https://embed.tawk.to">
-  <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
- <title>Visa Consultants in India | Tourist, Business &amp; Work Visas</title>
- <meta name="title" content="About My Visa Assistance | Our Mission & Expertise">
- <meta name="description" content="Visa consultants in India for Tourist, Business, Visit and Work visas. 90+ countries covered, one named consultant and progress updates.">
- <meta name="robots" content="index, follow">
- <meta name="author" content="Yogesh Prajapati">
-
- <meta property="og:type" content="website">
- <meta property="og:url" content="https://myvisaassistance.com/visa-consultants-in-india/">
- <meta property="og:title" content="Visa Consultants in India | Tourist, Business & Work Visa Services">
- <meta property="og:description" content="Expert visa consultants in India. Tourist, Business, Visit & Work visa services for 90+ countries. Call +91 85518 05523.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visa Consultants in India | Tourist, Business &amp; Work Visas</title>
+<meta name="title" content="About My Visa Assistance | Our Mission & Expertise">
+<meta name="description" content="Visa consultants in India for Tourist, Business, Visit and Work visas. 90+ countries covered, one named consultant and progress updates.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Yogesh Prajapati">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myvisaassistance.com/visa-consultants-in-india/">
+<meta property="og:title" content="Visa Consultants in India | Tourist, Business & Work Visa Services">
+<meta property="og:description" content="Expert visa consultants in India. Tourist, Business, Visit & Work visa services for 90+ countries. Call +91 85518 05523.">
 <meta property="og:image" content="https://myvisaassistance.com/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://myvisaassistance.com/images/og-image.jpg">
-
- <!-- Schema.org -->
-
- 
- 
- <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-   <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
- <link rel="canonical" href="https://myvisaassistance.com/visa-consultants-in-india/">
-
- 
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
- <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-<noscript><link rel="stylesheet" href="/css/style.css"></noscript>
- <link rel="stylesheet" href="/css/home.css">
- <link rel="stylesheet" href="/css/icons.css?v=2">
+<meta name="theme-color" content="#0B4A3F">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="canonical" href="https://myvisaassistance.com/visa-consultants-in-india/">
+<!-- shell:head -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=1">
+<link rel="stylesheet" href="/css/icons.css?v=2">
+<!-- /shell:head -->
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-MQQTWDVD');</script>
-<!-- End Google Tag Manager -->
-
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -419,47 +305,69 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 </head>
 <body class="nx">
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
- <header class="n-head-bar" id="nxHeader" role="banner">
- <div class="n-topbar">
- <div class="container n-topbar-in">
- <span><i class="bi bi-stars"></i> Free expert consultation with every visa application</span>
- <a href="tel:+918551805523"><i class="bi bi-telephone-fill"></i> +91 85518 05523</a>
- </div>
- </div>
- <div class="container n-nav">
- <a href="/" class="n-logo" aria-label="My Visa Assistance - Home">
- <span class="n-logo-mk"><i class="bi bi-airplane-fill"></i></span>
- <span>My Visa <em>Assistance</em></span>
- </a>
- <button class="n-burger" id="nxBurger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nxMenu">
- <span></span><span></span><span></span>
- </button>
- <nav aria-label="Main navigation">
- <ul class="n-menu" id="nxMenu">
- <li><a href="/">Home</a></li>
- <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
- <li><a href="/visa-guide/">Visa Guide</a></li>
- <li><a href="/visa-requirements/">Requirements</a></li>
- <li><a href="/blog/">Blog</a></li>
- <li><a href="/contact/">Contact</a></li>
- <li class="n-drawer-cta"><a href="/contact/" class="n-btn n-btn-p n-btn-block"><i class="bi bi-chat-dots-fill"></i> Free Consultation</a></li>
- </ul>
- </nav>
- <div class="n-nav-cta">
- <a href="tel:+918551805523" class="n-btn n-btn-o n-btn-sm"><i class="bi bi-telephone"></i> Call</a>
- <a href="/contact/" class="n-btn n-btn-p n-btn-sm"><i class="bi bi-chat-dots-fill"></i> Free Consultation</a>
- </div>
- </div>
- <div class="n-veil" id="nxVeil"></div>
- </header>
-
- <main>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+<!-- shell:header -->
+<a class="s-skip" href="#main">Skip to content</a>
+<header class="s-hd" id="siteHeader">
+<div class="s-hd-in">
+<a href="/" class="s-logo" aria-label="My Visa Assistance home"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<nav class="s-nav" id="siteNav" aria-label="Main navigation">
+<ul class="s-menu">
+<li class="s-has" data-nav="guides"><button type="button" class="s-top" aria-expanded="false" aria-controls="navGuides">Visa guides <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel s-panel-wide" id="navGuides">
+<div class="s-panel-col"><p class="s-panel-h">Popular countries</p>
+<ul class="s-flags">
+<li><a href="/visa-guide/usa-visa/"><img src="/images/flags/us.svg" alt="" width="24" height="18" loading="lazy">United States</a></li>
+<li><a href="/visa-guide/uk-visa/"><img src="/images/flags/gb.svg" alt="" width="24" height="18" loading="lazy">United Kingdom</a></li>
+<li><a href="/visa-guide/schengen-visa/"><img src="/images/flags/eu.svg" alt="" width="24" height="18" loading="lazy">Schengen Area</a></li>
+<li><a href="/visa-guide/canada-visa/"><img src="/images/flags/ca.svg" alt="" width="24" height="18" loading="lazy">Canada</a></li>
+<li><a href="/visa-guide/australia-visa/"><img src="/images/flags/au.svg" alt="" width="24" height="18" loading="lazy">Australia</a></li>
+<li><a href="/visa-guide/uae-visa/"><img src="/images/flags/ae.svg" alt="" width="24" height="18" loading="lazy">UAE (Dubai)</a></li>
+<li><a href="/visa-guide/japan-visa/"><img src="/images/flags/jp.svg" alt="" width="24" height="18" loading="lazy">Japan</a></li>
+<li><a href="/visa-guide/singapore-visa/"><img src="/images/flags/sg.svg" alt="" width="24" height="18" loading="lazy">Singapore</a></li>
+</ul></div>
+<div class="s-panel-col"><p class="s-panel-h">Browse everything</p>
+<ul>
+<li><a href="/visa-guide/"><b>All country guides</b><span>Fees, documents and steps for 90+ countries</span></a></li>
+<li><a href="/visa-requirements/"><b>Visa requirements</b><span>Document lists, country by country</span></a></li>
+<li><a href="/visa-guide/#work-visas"><b>Work visa guides</b><span>Employment routes for 12 countries</span></a></li>
+</ul></div>
+</div></li>
+<li class="s-has" data-nav="services"><button type="button" class="s-top" aria-expanded="false" aria-controls="navServices">Services <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navServices">
+<ul>
+<li><a href="/services/visa-consultation/"><b>Visa consultation</b><span>Find the right visa before you pay</span></a></li>
+<li><a href="/services/visa-documentation/"><b>Documentation</b><span>Checklist, cover letter and itinerary</span></a></li>
+<li><a href="/services/visa-application-assistance/"><b>Application assistance</b><span>Help with the form and your file</span></a></li>
+<li><a href="/services/visa-appointment-assistance/"><b>Appointment assistance</b><span>Booking, biometrics and interviews</span></a></li>
+<li><a href="/services/application-review/"><b>Application review</b><span>A second look before you submit</span></a></li>
+<li><a href="/services/end-to-end-visa-support/"><b>End-to-end support</b><span>One consultant from start to decision</span></a></li>
+</ul>
+<a class="s-panel-all" href="/services/">All services</a>
+</div></li>
+<li class="s-has" data-nav="tools"><button type="button" class="s-top" aria-expanded="false" aria-controls="navTools">Tools <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navTools">
+<ul>
+<li><a href="/visa-photo-requirements/"><b>Photo requirements</b><span>Size and background by country</span></a></li>
+<li><a href="/tracking-links/"><b>Track an application</b><span>Official tracking portals</span></a></li>
+<li><a href="/embassy-address/"><b>Embassy addresses</b><span>Missions and visa centres</span></a></li>
+<li><a href="/passport-ranking/"><b>Passport ranking</b><span>Compare visa-free access</span></a></li>
+<li><a href="/visa-news/"><b>Visa news</b><span>Policy changes and closures</span></a></li>
+<li><a href="/upcoming-events/"><b>Upcoming events</b><span>Plan a visa around an event</span></a></li>
+</ul>
+</div></li>
+<li data-nav="blog"><a class="s-top" href="/blog/">Blog</a></li>
+<li data-nav="about"><a class="s-top" href="/about/">About</a></li>
+<li data-nav="contact"><a class="s-top" href="/contact/">Contact</a></li>
+</ul>
+<div class="s-nav-ft"><a href="/contact/" class="n-btn n-btn-p">Get a free consultation</a><a href="tel:+918551805523" class="n-btn n-btn-o"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></div>
+</nav>
+<div class="s-hd-cta"><a href="tel:+918551805523" class="s-tel"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a><a href="/contact/" class="n-btn n-btn-p n-btn-sm">Free consultation</a></div>
+<button type="button" class="s-burger" id="navToggle" aria-expanded="false" aria-controls="siteNav"><span class="s-burger-b" aria-hidden="true"></span><span class="s-burger-t">Menu</span></button>
+</div>
+</header>
+<!-- /shell:header -->
+<main id="main">
  <section class="n-phero" aria-labelledby="inTitle">
  <div class="container n-phero-grid">
  <div>
@@ -503,25 +411,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-section" id="who-needs" aria-labelledby="whoTitle">
  <div class="container">
- <div class="n-head n-rv">
+ <div class="n-head">
  <span class="n-eyebrow">Who we help</span>
  <h2 id="whoTitle">Who Needs a Visa &amp; Who Is It Required For?</h2>
  <p>Understanding visa requirements is the first step to international travel. Here is a clear breakdown.</p>
  </div>
  <div class="n-fgrid">
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-airplane-fill" aria-hidden="true"></i></div><h3>Tourists &amp; Leisure Travellers</h3><p>Anyone travelling abroad for vacation, sightseeing, visiting family, or recreational purposes needs a Tourist visa unless their nationality is visa-exempt for the destination country. We assist with tourist visa applications for all major destinations.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></div><h3>Business Travellers</h3><p>Professionals attending meetings, conferences, trade shows, or exploring business opportunities abroad require a Business visa. This covers corporate visits, client meetings, and exploratory business trips.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-people-fill" aria-hidden="true"></i></div><h3>Visit Visa Applicants</h3><p>Individuals visiting friends or family members who are residents or citizens of another country need a Visit visa. This also includes those attending weddings, family events, or short-term stays with relatives.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-building-fill" aria-hidden="true"></i></div><h3>Work Visa Seekers</h3><p>Professionals who already have a confirmed job offer from an overseas employer need a Work visa. We process work visa applications only when you have a valid job offer letter and all required employer documents.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div><h3>Students</h3><p>Individuals accepted into educational institutions abroad need a Student visa. We provide documentation guidance to ensure your student visa application meets all requirements.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-globe2" aria-hidden="true"></i></div><h3>Transit Passengers</h3><p>If your international flight has a layover in a country that requires a transit visa, we help you apply. Some nationalities need transit visas even for short airport stopovers.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-airplane-fill" aria-hidden="true"></i></div><h3>Tourists &amp; Leisure Travellers</h3><p>Anyone travelling abroad for vacation, sightseeing, visiting family, or recreational purposes needs a Tourist visa unless their nationality is visa-exempt for the destination country. We assist with tourist visa applications for all major destinations.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></div><h3>Business Travellers</h3><p>Professionals attending meetings, conferences, trade shows, or exploring business opportunities abroad require a Business visa. This covers corporate visits, client meetings, and exploratory business trips.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-people-fill" aria-hidden="true"></i></div><h3>Visit Visa Applicants</h3><p>Individuals visiting friends or family members who are residents or citizens of another country need a Visit visa. This also includes those attending weddings, family events, or short-term stays with relatives.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-building-fill" aria-hidden="true"></i></div><h3>Work Visa Seekers</h3><p>Professionals who already have a confirmed job offer from an overseas employer need a Work visa. We process work visa applications only when you have a valid job offer letter and all required employer documents.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div><h3>Students</h3><p>Individuals accepted into educational institutions abroad need a Student visa. We provide documentation guidance to ensure your student visa application meets all requirements.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-globe2" aria-hidden="true"></i></div><h3>Transit Passengers</h3><p>If your international flight has a layover in a country that requires a transit visa, we help you apply. Some nationalities need transit visas even for short airport stopovers.</p></article>
  </div>
  </div>
  </section>
 
  <section class="n-bandsec" aria-labelledby="band1">
  <div class="container">
- <div class="n-band n-rv">
+ <div class="n-band">
  <div><h2 id="band1">Ready to Start Your Visa Journey?</h2><p>Speak with our expert visa consultants today. We simplify the process from start to finish.</p></div>
  <div class="n-band-btns"><a href="tel:+918551805523" class="n-btn n-btn-l"><i class="bi bi-telephone-fill"></i> Call +91 85518 05523</a><a href="mailto:inquiry@myvisaassistance.com" class="n-btn n-btn-g"><i class="bi bi-envelope-fill"></i> Email Us</a></div>
  </div>
@@ -530,31 +438,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-section n-alt" id="visa-types" aria-labelledby="svcTitle">
  <div class="container">
- <div class="n-head n-rv">
+ <div class="n-head">
  <span class="n-eyebrow">What we do</span>
  <h2 id="svcTitle">Our Visa Services</h2>
  <p>Comprehensive visa processing for Tourist, Business, Visit, and Work categories across 90+ countries.</p>
  </div>
  <div class="n-svcs">
- <article class="n-svc n-rv" id="svc-1">
+ <article class="n-svc" id="svc-1">
  <div class="n-svc-hd"><span class="n-fic" aria-hidden="true"><i class="bi bi-suitcase-fill"></i></span><h3>Tourist Visa</h3></div>
  <p>A Tourist visa is for individuals travelling abroad for leisure, sightseeing, holidays, or visiting family. We assist with the entire application process including document checklist, form filling, appointment booking, and submission guidance.</p>
  <p class="n-svc-req"><strong>Key requirements:</strong> Valid passport (6+ months validity), recent photographs, bank statements (last 3-6 months), travel itinerary, flight and hotel bookings, travel insurance, and cover letter explaining purpose of visit.</p>
  <div class="n-svc-links"><span>Countries we cover:</span><a href="/visa-guide/usa-visa/">USA Tourist Visa</a><a href="/visa-guide/uk-visa/">UK Tourist Visa</a><a href="/visa-guide/canada-visa/">Canada Tourist Visa</a><a href="/visa-guide/australia-visa/">Australia Tourist Visa</a><a href="/visa-guide/schengen-visa/">Schengen Tourist Visa</a><a href="/visa-guide/thailand-visa/">Thailand Tourist Visa</a><a href="/visa-guide/uae-visa/">UAE Tourist Visa</a><a href="/visa-guide/singapore-visa/">Singapore Tourist Visa</a><a href="/visa-guide/malaysia-visa/">Malaysia Tourist Visa</a><a href="/visa-guide/japan-visa/">Japan Tourist Visa</a><a href="/visa-guide/kazakhstan-visa/">Kazakhstan</a><a href="/visa-guide/china-visa/">China Tourist Visa</a><a href="/visa-guide/south-korea-visa/">South Korea Tourist Visa</a><a href="/visa-guide/turkey-visa/">Turkey Tourist Visa</a><a href="/visa-guide/egypt-visa/">Egypt Tourist Visa</a><a href="/visa-guide/vietnam-visa/">Vietnam Tourist Visa</a><a href="/visa-guide/indonesia-visa/">Indonesia Tourist Visa</a><a href="/visa-guide/new-zealand-visa/">New Zealand Tourist Visa</a><a href="/visa-guide/brazil-visa/">Brazil Tourist Visa</a><a href="/visa-guide/russia-visa/">Russia Tourist Visa</a><a href="/visa-guide/south-africa-visa/">South Africa Tourist Visa</a><a href="/visa-guide/switzerland-visa/">Switzerland Tourist Visa</a><a href="/visa-guide/france-visa/">France Tourist Visa</a><a href="/visa-guide/germany-visa/">Germany Tourist Visa</a><a href="/visa-guide/italy-visa/">Italy Tourist Visa</a><a href="/visa-guide/spain-visa/">Spain Tourist Visa</a><a href="/visa-guide/netherlands-visa/">Netherlands Tourist Visa</a></div>
  </article>
- <article class="n-svc n-rv" id="svc-2">
+ <article class="n-svc" id="svc-2">
  <div class="n-svc-hd"><span class="n-fic" aria-hidden="true"><i class="bi bi-briefcase-fill"></i></span><h3>Business Visa</h3></div>
  <p>A Business visa is for professionals travelling abroad for business meetings, conferences, trade exhibitions, client visits, or exploring investment opportunities. We help prepare the required documentation including company invitation letters and business proof.</p>
  <p class="n-svc-req"><strong>Key requirements:</strong> Valid passport, business invitation letter from the overseas company, company registration documents, recent photographs, bank statements, IT returns, travel itinerary, and travel insurance.</p>
  <div class="n-svc-links"><span>Countries we cover:</span><a href="/visa-guide/usa-visa/">USA Business Visa</a><a href="/visa-guide/uk-visa/">UK Business Visa</a><a href="/visa-guide/canada-visa/">Canada Business Visa</a><a href="/visa-guide/australia-visa/">Australia Business Visa</a><a href="/visa-guide/schengen-visa/">Schengen Business Visa</a><a href="/visa-guide/china-visa/">China Business Visa</a><a href="/visa-guide/japan-visa/">Japan Business Visa</a><a href="/visa-guide/singapore-visa/">Singapore Business Visa</a><a href="/visa-guide/uae-visa/">UAE Business Visa</a><a href="/visa-guide/thailand-visa/">Thailand Business Visa</a><a href="/visa-guide/turkey-visa/">Turkey Business Visa</a><a href="/visa-guide/germany-visa/">Germany Business Visa</a><a href="/visa-guide/france-visa/">France Business Visa</a><a href="/visa-guide/italy-visa/">Italy Business Visa</a><a href="/visa-guide/netherlands-visa/">Netherlands Business Visa</a></div>
  </article>
- <article class="n-svc n-rv" id="svc-3">
+ <article class="n-svc" id="svc-3">
  <div class="n-svc-hd"><span class="n-fic" aria-hidden="true"><i class="bi bi-people-fill"></i></span><h3>Visit Visa</h3></div>
  <p>A Visit visa is meant for individuals travelling to meet family members, attend weddings, family events, or visit friends who are residents or citizens of another country. This category covers personal visits that are not strictly tourism or business.</p>
  <p class="n-svc-req"><strong>Key requirements:</strong> Valid passport, invitation letter from the host, proof of host's residency/citizenship, relationship proof, recent photographs, bank statements, travel insurance, and return flight bookings.</p>
  <div class="n-svc-links"><span>Countries we cover:</span><a href="/visa-guide/usa-visa/">USA Visit Visa</a><a href="/visa-guide/uk-visa/">UK Visit Visa</a><a href="/visa-guide/canada-visa/">Canada Visit Visa</a><a href="/visa-guide/australia-visa/">Australia Visit Visa</a><a href="/visa-guide/schengen-visa/">Schengen Visit Visa</a><a href="/visa-guide/india-visa/">India Visit Visa</a><a href="/visa-guide/uae-visa/">UAE Visit Visa</a></div>
  </article>
- <article class="n-svc n-rv" id="svc-4">
+ <article class="n-svc" id="svc-4">
  <div class="n-svc-hd"><span class="n-fic" aria-hidden="true"><i class="bi bi-building-fill"></i></span><h3>Work Visa</h3></div>
  <p>We process Work visa applications for professionals who already have a confirmed job offer from an overseas employer. <strong>Important:</strong> We do not provide job search, job placement, or recruitment services. We only handle the visa application process when you already possess a valid job offer letter and all required documents from your employer.</p>
  <p class="n-svc-req"><strong>Required documents:</strong> Valid passport (6+ months validity), signed employment contract or job offer letter from the overseas employer, employer sponsorship documents, educational certificates and professional credentials, proof of relevant work experience, recent photographs, police clearance certificate, medical examination reports (as required by the destination country), and financial documents as specified.</p>
@@ -566,25 +474,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-section" id="why-choose" aria-labelledby="whyTitle">
  <div class="container">
- <div class="n-head n-rv">
+ <div class="n-head">
  <span class="n-eyebrow">Why us</span>
  <h2 id="whyTitle">Why Choose My Visa Assistance</h2>
  <p>What sets our visa consulting service apart — personalised guidance, country-specific expertise, and a proven track record of helping travellers like you.</p>
  </div>
  <div class="n-fgrid">
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-person-check-fill" aria-hidden="true"></i></div><h3>Expert Visa Consultants</h3><p>Get one-on-one guidance from experienced visa consultants who understand the nuances of each country's application process. No generic advice — every recommendation is tailored to your specific travel purpose and profile.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-journal-text" aria-hidden="true"></i></div><h3>End-to-End Application Support</h3><p>From the initial document checklist to final submission, we support you at every step. Our consultants review your forms, verify your documents, and ensure your application is complete before submission.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-globe-asia-australia" aria-hidden="true"></i></div><h3>Multi-Country Expertise</h3><p>With in-depth knowledge of visa processes for 90+ countries across Asia, Europe, North America, and beyond, we provide accurate, country-specific guidance that general portals cannot match.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-shield-check" aria-hidden="true"></i></div><h3>Thorough Document Verification</h3><p>Our multi-step document verification process reduces the risk of application rejections. We check every detail — from photo specifications to bank statement formatting — before your application is submitted.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i></div><h3>Direct &amp; Transparent Communication</h3><p>No chatbots or automated responses. Speak directly with your assigned consultant via phone, email, or WhatsApp. We provide regular updates on your application status and answer your questions promptly.</p></article>
- <article class="n-fcard n-rv"><div class="n-fic"><i class="bi bi-patch-check-fill" aria-hidden="true"></i></div><h3>Honest, Result-Oriented Service</h3><p>We measure our work by what you can see: a complete file, a reviewed application, a booked appointment and an update at every stage. We never promise approval &mdash; the embassy decides.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-person-check-fill" aria-hidden="true"></i></div><h3>Expert Visa Consultants</h3><p>Get one-on-one guidance from experienced visa consultants who understand the nuances of each country's application process. No generic advice — every recommendation is tailored to your specific travel purpose and profile.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-journal-text" aria-hidden="true"></i></div><h3>End-to-End Application Support</h3><p>From the initial document checklist to final submission, we support you at every step. Our consultants review your forms, verify your documents, and ensure your application is complete before submission.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-globe-asia-australia" aria-hidden="true"></i></div><h3>Multi-Country Expertise</h3><p>With in-depth knowledge of visa processes for 90+ countries across Asia, Europe, North America, and beyond, we provide accurate, country-specific guidance that general portals cannot match.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-shield-check" aria-hidden="true"></i></div><h3>Thorough Document Verification</h3><p>Our multi-step document verification process reduces the risk of application rejections. We check every detail — from photo specifications to bank statement formatting — before your application is submitted.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i></div><h3>Direct &amp; Transparent Communication</h3><p>No chatbots or automated responses. Speak directly with your assigned consultant via phone, email, or WhatsApp. We provide regular updates on your application status and answer your questions promptly.</p></article>
+ <article class="n-fcard"><div class="n-fic"><i class="bi bi-patch-check-fill" aria-hidden="true"></i></div><h3>Honest, Result-Oriented Service</h3><p>We measure our work by what you can see: a complete file, a reviewed application, a booked appointment and an update at every stage. We never promise approval &mdash; the embassy decides.</p></article>
  </div>
  </div>
  </section>
 
  <section class="n-bandsec" aria-labelledby="band2">
  <div class="container">
- <div class="n-band n-rv">
+ <div class="n-band">
  <div><h2 id="band2">Get Expert Visa Assistance Today</h2><p>Our experienced consultants are ready to help you with every step of the visa process.</p></div>
  <div class="n-band-btns"><a href="#faq-section" class="n-btn n-btn-l">View FAQs</a><a href="tel:+918551805523" class="n-btn n-btn-g"><i class="bi bi-telephone-fill"></i> Call +91 85518 05523</a></div>
  </div>
@@ -593,7 +501,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-section n-alt" aria-label="Free visa tools">
  <div class="container n-tools">
- <div class="n-toolcard n-rv" id="photo-requirements">
+ <div class="n-toolcard" id="photo-requirements">
  <span class="n-eyebrow">Free tool</span>
  <h2>Visa Photo Requirements</h2>
  <p>Check the exact photo specifications required for your visa application by country.</p>
@@ -603,7 +511,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  </div>
  <a href="/visa-photo-requirements/" class="n-btn n-btn-p">Check Photo Requirements <i class="bi bi-arrow-right"></i></a>
  </div>
- <div class="n-toolcard n-rv" id="timeline-checker">
+ <div class="n-toolcard" id="timeline-checker">
  <span class="n-eyebrow">Free tool</span>
  <h2>Visa Timeline Checker</h2>
  <p>Estimate the processing time for your visa application based on country and visa type.</p>
@@ -641,49 +549,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-section" id="faq-section" aria-labelledby="faqTitle">
  <div class="container">
- <div class="n-head n-rv">
+ <div class="n-head">
  <span class="n-eyebrow">FAQs</span>
  <h2 id="faqTitle">Frequently Asked Questions</h2>
  <p>Find answers to common questions about our visa consulting services.</p>
  </div>
  <div class="n-faq" id="inFaq">
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa1" id="ifq1">What types of visas do you handle?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa1" role="region" aria-labelledby="ifq1"><p>We handle Tourist, Business, Visit, and Work visas for over 90 countries including the USA, UK, Canada, Australia, Schengen nations, Japan, China, UAE, Thailand, Singapore, South Korea, Turkey, and many more. Each visa type has specific requirements which our consultants guide you through.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa2" id="ifq2">Do you provide job search or job placement services?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa2" role="region" aria-labelledby="ifq2"><p>No. We do not provide job search assistance, job placement, or recruitment services. We only process work visa applications when the applicant already has a valid job offer letter and all required documents from the overseas employer. Our service begins after you have secured employment.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa3" id="ifq3">How do I get started with my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa3" role="region" aria-labelledby="ifq3"><p>Getting started is easy. Call us at <strong>+91 85518 05523</strong> or email <strong>inquiry@myvisaassistance.com</strong>. We will discuss your travel plans, recommend the appropriate visa type, and provide a complete list of documents required. Our consultants will then guide you through every step of the application process.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa4" id="ifq4">What documents are typically required for a visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa4" role="region" aria-labelledby="ifq4"><p>While requirements vary by country and visa type, common documents include: a valid passport with at least 6 months validity, recent passport-sized photographs meeting specific guidelines, bank statements for the last 3-6 months, travel itinerary, flight and hotel bookings, travel insurance, cover letter explaining the purpose of visit, and supporting documents specific to your visa category.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa5" id="ifq5">How long does the visa processing take?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa5" role="region" aria-labelledby="ifq5"><p>Processing times vary significantly by country and visa type. Tourist visas can take anywhere from 3-15 working days for countries like Singapore or Thailand, to 3-8 weeks for the USA, UK, or Canada. Work visas typically take 4-12 weeks. Use our <a href="#timeline-checker">Visa Timeline Checker</a> above for an estimate, or contact us for country-specific processing times.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa6" id="ifq6">What is the difference between a Tourist visa and a Visit visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa6" role="region" aria-labelledby="ifq6"><p>A Tourist visa is for leisure travel, sightseeing, and holidays. A Visit visa is specifically for visiting friends or family who are residents or citizens of the destination country. Visit visas typically require an invitation letter from the host, while tourist visas generally require flight and hotel bookings. Some countries use these terms interchangeably.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa7" id="ifq7">Can I apply for a visa if I have a previous rejection?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa7" role="region" aria-labelledby="ifq7"><p>Yes, you can reapply after a visa rejection. However, it is important to understand the reason for the rejection first. Our consultants can help review your previous application, identify gaps, and strengthen your new application. Common reasons for rejection include insufficient funds, incomplete documents, or weak travel history.</p></div></div>
- <div class="n-fq n-rv"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa8" id="ifq8">How much bank balance is required for a visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa8" role="region" aria-labelledby="ifq8"><p>Bank balance requirements vary by country and visa type. For Schengen visas, you typically need to show a minimum of &euro;50-100 per day of stay. For the US, UK, and Canada, there is no fixed amount, but you must demonstrate sufficient funds to cover your trip. Our consultants provide country-specific guidance on financial documentation.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa9" id="ifq9">Do I need travel insurance for my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa9" role="region" aria-labelledby="ifq9"><p>Yes, travel insurance is mandatory for Schengen visa applications and strongly recommended for most other countries. The insurance must cover medical emergencies, repatriation, and accidental death with a minimum coverage of &euro;30,000 for Schengen countries. We can advise on the insurance requirements for your specific destination.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa10" id="ifq10">How early should I apply for my visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa10" role="region" aria-labelledby="ifq10"><p>We recommend applying 4-8 weeks before your planned travel date for most countries. For the USA, UK, and Canada, apply 2-3 months in advance due to appointment availability. Schengen visas can be applied for up to 6 months before travel. Applying early ensures you have enough time to gather documents and handle any unexpected delays.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa11" id="ifq11">Can I travel while my visa application is being processed?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa11" role="region" aria-labelledby="ifq11"><p>It is not advisable to make final travel arrangements or book non-refundable flights until your visa has been approved. During processing, your passport may be held by the embassy or visa application centre, which could affect any other travel plans. Wait for the final decision before confirming your itinerary.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa12" id="ifq12">What is a visa interview and do I need to attend one?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa12" role="region" aria-labelledby="ifq12"><p>A visa interview is an in-person meeting at the embassy or consulate where an officer reviews your application and asks questions about your travel plans, background, and purpose of visit. Countries like the USA require a personal interview for most visa categories. Other countries may waive the interview for certain application types. We provide interview preparation guidance.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa13" id="ifq13">How long is a visa valid for?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa13" role="region" aria-labelledby="ifq13"><p>Visa validity varies widely. US B1/B2 visas are typically valid for 10 years. UK visit visas can be valid for 6 months, 2 years, 5 years, or 10 years. Schengen visas are usually valid for 90 days within a 180-day period. Work visas are tied to the employment contract duration. Our consultants explain the validity terms for your specific visa.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa14" id="ifq14">Can I extend my visa while abroad?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa14" role="region" aria-labelledby="ifq14"><p>Visa extension policies vary by country. Some countries allow extensions for valid reasons such as medical emergencies, while others do not permit any extension beyond the authorised stay. Tourist visas are generally not extendable. We recommend checking the immigration rules of your destination country and planning your stay accordingly.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa15" id="ifq15">What happens if my visa application is rejected?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa15" role="region" aria-labelledby="ifq15"><p>If your visa is rejected, you will receive a refusal letter explaining the reason. Common reasons include insufficient funds, incomplete documentation, weak ties to India, or concerns about the purpose of visit. You can reapply after addressing the issues mentioned. Our consultants can review your refusal letter and help strengthen your reapplication.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa16" id="ifq16">Do you provide services for Schengen visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa16" role="region" aria-labelledby="ifq16"><p>Yes, we provide complete assistance for Schengen visa applications. This includes guidance on which Schengen country to apply to (based on your itinerary), document preparation, travel insurance requirements, and application submission. Schengen visas allow travel to 29 European countries with a single visa.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa17" id="ifq17">What is a Work visa and who needs it?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa17" role="region" aria-labelledby="ifq17"><p>A Work visa allows you to work legally in a foreign country for a specific employer. You need a work visa if you have a job offer from an overseas company. The employer typically sponsors the visa. As mentioned, we only process work visas when you already have a valid job offer letter and required documents. We do not provide job search or placement services.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa18" id="ifq18">How much do your visa consulting services cost?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa18" role="region" aria-labelledby="ifq18"><p>Our consulting fees vary depending on the country, visa type, and the level of assistance required. We offer transparent pricing with no hidden charges. Contact us at <strong>+91 85518 05523</strong> or <strong>inquiry@myvisaassistance.com</strong> for a detailed quote based on your specific requirements.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa19" id="ifq19">Can you help with visa applications for the entire family?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa19" role="region" aria-labelledby="ifq19"><p>Yes, we assist with visa applications for individuals, families, and groups. Family applications typically require additional documents such as marriage certificates, birth certificates for children, and proof of family relationship. We guide you through the complete process to ensure all family members submit a strong application.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa20" id="ifq20">What are the photo requirements for visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa20" role="region" aria-labelledby="ifq20"><p>Photo requirements differ by country. Common specifications include 2x2 inches (US) or 35x45mm (Schengen, UK), white or off-white background, neutral expression, no glasses or headwear (except for religious reasons), and recent photo within 6 months. Visit our <a href="/visa-photo-requirements/">Visa Photo Requirements</a> page for country-specific details.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa21" id="ifq21">Do I need to submit my original passport with the application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa21" role="region" aria-labelledby="ifq21"><p>Yes, most countries require you to submit your original passport as part of the visa application process. Your passport will be returned to you along with the visa decision. Processing times vary, so ensure you do not have any urgent travel planned during this period. Some countries offer premium services that allow you to keep your passport during processing.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa22" id="ifq22">What is a cover letter for a visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa22" role="region" aria-labelledby="ifq22"><p>A cover letter is a personal statement explaining the purpose of your visit, your travel itinerary, how you will fund your trip, and your intention to return to India after your stay. It is a crucial document that helps visa officers understand your application. Our consultants help you draft a strong, clear cover letter tailored to your visa type.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa23" id="ifq23">Can I apply for a visa if I am unemployed or retired?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa23" role="region" aria-labelledby="ifq23"><p>Yes, unemployed individuals, retired persons, students, and homemakers can apply for visas. You will need to show alternative sources of funding such as a sponsor's bank statements, pension documents, or a letter from your financial sponsor. The key is demonstrating sufficient funds and strong ties to India to ensure your return.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa24" id="ifq24">What is the difference between single-entry and multiple-entry visas?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa24" role="region" aria-labelledby="ifq24"><p>A single-entry visa allows you to enter the destination country only once. Once you leave, the visa becomes invalid. A multiple-entry visa allows you to enter and exit the country multiple times within the visa validity period. Multiple-entry visas are more convenient for frequent travellers and are often issued for business visas or long-term visit visas.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa25" id="ifq25">How do I book a visa appointment?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa25" role="region" aria-labelledby="ifq25"><p>Visa appointments are booked through the official embassy or consulate website, or through authorised visa application centres like VFS Global, BLS International, or TLScontact. Our consultants guide you through the appointment booking process and help you prepare the required documents for your appointment. Contact us for assistance.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa26" id="ifq26">Can you help with urgent or emergency visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa26" role="region" aria-labelledby="ifq26"><p>Some countries offer expedited or premium visa processing for an additional fee. For example, the UK offers Priority and Super Priority services, and some Schengen countries offer fast-track options. We advise you on available expedited services for your destination and help you prepare documents quickly for urgent travel needs.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa27" id="ifq27">What documents are needed for a child's visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa27" role="region" aria-labelledby="ifq27"><p>Child visa applications typically require: the child's passport, birth certificate, both parents' passports and visa copies (if applicable), a consent letter signed by both parents or legal guardians, proof of school enrolment (if applicable), and financial documents showing the parents' ability to fund the trip. Additional documents may be required for single-parent travel.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa28" id="ifq28">Do I need to show return flight bookings for my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa28" role="region" aria-labelledby="ifq28"><p>Yes, most visa applications require proof of return or onward travel. This can be in the form of a booked return flight ticket or a travel itinerary showing your departure from the destination. We recommend using flexible or refundable tickets or verified travel itineraries rather than booking non-refundable flights before visa approval.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa29" id="ifq29">How can I contact your visa consultant team?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa29" role="region" aria-labelledby="ifq29"><p>You can reach our visa consultant team through the following channels:<br> <strong>Phone:</strong> <a href="tel:+918551805523">+91 85518 05523</a> (Monday to Saturday, 10 AM to 7 PM IST)<br> <strong>Email:</strong> <a href="mailto:inquiry@myvisaassistance.com">inquiry@myvisaassistance.com</a><br> <strong>WhatsApp:</strong> <a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer">+91 85518 05523</a><br> We typically respond within 24 hours on weekdays. For urgent queries, we recommend calling us directly.</p></div></div>
- <div class="n-fq n-rv n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa30" id="ifq30">Where are you located? Do you have an office I can visit?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa30" role="region" aria-labelledby="ifq30"><p>We are based in India and provide visa consulting services primarily through phone, email, and WhatsApp. Visit our <a href="/visa-services-pune/">Visa Services Pune</a> page for more details about our local services. For a consultation, please call <strong>+91 85518 05523</strong> or email <strong>inquiry@myvisaassistance.com</strong> to schedule an appointment.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa1" id="ifq1">What types of visas do you handle?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa1" role="region" aria-labelledby="ifq1"><p>We handle Tourist, Business, Visit, and Work visas for over 90 countries including the USA, UK, Canada, Australia, Schengen nations, Japan, China, UAE, Thailand, Singapore, South Korea, Turkey, and many more. Each visa type has specific requirements which our consultants guide you through.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa2" id="ifq2">Do you provide job search or job placement services?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa2" role="region" aria-labelledby="ifq2"><p>No. We do not provide job search assistance, job placement, or recruitment services. We only process work visa applications when the applicant already has a valid job offer letter and all required documents from the overseas employer. Our service begins after you have secured employment.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa3" id="ifq3">How do I get started with my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa3" role="region" aria-labelledby="ifq3"><p>Getting started is easy. Call us at <strong>+91 85518 05523</strong> or email <strong>inquiry@myvisaassistance.com</strong>. We will discuss your travel plans, recommend the appropriate visa type, and provide a complete list of documents required. Our consultants will then guide you through every step of the application process.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa4" id="ifq4">What documents are typically required for a visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa4" role="region" aria-labelledby="ifq4"><p>While requirements vary by country and visa type, common documents include: a valid passport with at least 6 months validity, recent passport-sized photographs meeting specific guidelines, bank statements for the last 3-6 months, travel itinerary, flight and hotel bookings, travel insurance, cover letter explaining the purpose of visit, and supporting documents specific to your visa category.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa5" id="ifq5">How long does the visa processing take?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa5" role="region" aria-labelledby="ifq5"><p>Processing times vary significantly by country and visa type. Tourist visas can take anywhere from 3-15 working days for countries like Singapore or Thailand, to 3-8 weeks for the USA, UK, or Canada. Work visas typically take 4-12 weeks. Use our <a href="#timeline-checker">Visa Timeline Checker</a> above for an estimate, or contact us for country-specific processing times.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa6" id="ifq6">What is the difference between a Tourist visa and a Visit visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa6" role="region" aria-labelledby="ifq6"><p>A Tourist visa is for leisure travel, sightseeing, and holidays. A Visit visa is specifically for visiting friends or family who are residents or citizens of the destination country. Visit visas typically require an invitation letter from the host, while tourist visas generally require flight and hotel bookings. Some countries use these terms interchangeably.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa7" id="ifq7">Can I apply for a visa if I have a previous rejection?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa7" role="region" aria-labelledby="ifq7"><p>Yes, you can reapply after a visa rejection. However, it is important to understand the reason for the rejection first. Our consultants can help review your previous application, identify gaps, and strengthen your new application. Common reasons for rejection include insufficient funds, incomplete documents, or weak travel history.</p></div></div>
+ <div class="n-fq"><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa8" id="ifq8">How much bank balance is required for a visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa8" role="region" aria-labelledby="ifq8"><p>Bank balance requirements vary by country and visa type. For Schengen visas, you typically need to show a minimum of &euro;50-100 per day of stay. For the US, UK, and Canada, there is no fixed amount, but you must demonstrate sufficient funds to cover your trip. Our consultants provide country-specific guidance on financial documentation.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa9" id="ifq9">Do I need travel insurance for my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa9" role="region" aria-labelledby="ifq9"><p>Yes, travel insurance is mandatory for Schengen visa applications and strongly recommended for most other countries. The insurance must cover medical emergencies, repatriation, and accidental death with a minimum coverage of &euro;30,000 for Schengen countries. We can advise on the insurance requirements for your specific destination.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa10" id="ifq10">How early should I apply for my visa?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa10" role="region" aria-labelledby="ifq10"><p>We recommend applying 4-8 weeks before your planned travel date for most countries. For the USA, UK, and Canada, apply 2-3 months in advance due to appointment availability. Schengen visas can be applied for up to 6 months before travel. Applying early ensures you have enough time to gather documents and handle any unexpected delays.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa11" id="ifq11">Can I travel while my visa application is being processed?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa11" role="region" aria-labelledby="ifq11"><p>It is not advisable to make final travel arrangements or book non-refundable flights until your visa has been approved. During processing, your passport may be held by the embassy or visa application centre, which could affect any other travel plans. Wait for the final decision before confirming your itinerary.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa12" id="ifq12">What is a visa interview and do I need to attend one?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa12" role="region" aria-labelledby="ifq12"><p>A visa interview is an in-person meeting at the embassy or consulate where an officer reviews your application and asks questions about your travel plans, background, and purpose of visit. Countries like the USA require a personal interview for most visa categories. Other countries may waive the interview for certain application types. We provide interview preparation guidance.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa13" id="ifq13">How long is a visa valid for?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa13" role="region" aria-labelledby="ifq13"><p>Visa validity varies widely. US B1/B2 visas are typically valid for 10 years. UK visit visas can be valid for 6 months, 2 years, 5 years, or 10 years. Schengen visas are usually valid for 90 days within a 180-day period. Work visas are tied to the employment contract duration. Our consultants explain the validity terms for your specific visa.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa14" id="ifq14">Can I extend my visa while abroad?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa14" role="region" aria-labelledby="ifq14"><p>Visa extension policies vary by country. Some countries allow extensions for valid reasons such as medical emergencies, while others do not permit any extension beyond the authorised stay. Tourist visas are generally not extendable. We recommend checking the immigration rules of your destination country and planning your stay accordingly.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa15" id="ifq15">What happens if my visa application is rejected?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa15" role="region" aria-labelledby="ifq15"><p>If your visa is rejected, you will receive a refusal letter explaining the reason. Common reasons include insufficient funds, incomplete documentation, weak ties to India, or concerns about the purpose of visit. You can reapply after addressing the issues mentioned. Our consultants can review your refusal letter and help strengthen your reapplication.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa16" id="ifq16">Do you provide services for Schengen visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa16" role="region" aria-labelledby="ifq16"><p>Yes, we provide complete assistance for Schengen visa applications. This includes guidance on which Schengen country to apply to (based on your itinerary), document preparation, travel insurance requirements, and application submission. Schengen visas allow travel to 29 European countries with a single visa.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa17" id="ifq17">What is a Work visa and who needs it?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa17" role="region" aria-labelledby="ifq17"><p>A Work visa allows you to work legally in a foreign country for a specific employer. You need a work visa if you have a job offer from an overseas company. The employer typically sponsors the visa. As mentioned, we only process work visas when you already have a valid job offer letter and required documents. We do not provide job search or placement services.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa18" id="ifq18">How much do your visa consulting services cost?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa18" role="region" aria-labelledby="ifq18"><p>Our consulting fees vary depending on the country, visa type, and the level of assistance required. We offer transparent pricing with no hidden charges. Contact us at <strong>+91 85518 05523</strong> or <strong>inquiry@myvisaassistance.com</strong> for a detailed quote based on your specific requirements.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa19" id="ifq19">Can you help with visa applications for the entire family?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa19" role="region" aria-labelledby="ifq19"><p>Yes, we assist with visa applications for individuals, families, and groups. Family applications typically require additional documents such as marriage certificates, birth certificates for children, and proof of family relationship. We guide you through the complete process to ensure all family members submit a strong application.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa20" id="ifq20">What are the photo requirements for visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa20" role="region" aria-labelledby="ifq20"><p>Photo requirements differ by country. Common specifications include 2x2 inches (US) or 35x45mm (Schengen, UK), white or off-white background, neutral expression, no glasses or headwear (except for religious reasons), and recent photo within 6 months. Visit our <a href="/visa-photo-requirements/">Visa Photo Requirements</a> page for country-specific details.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa21" id="ifq21">Do I need to submit my original passport with the application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa21" role="region" aria-labelledby="ifq21"><p>Yes, most countries require you to submit your original passport as part of the visa application process. Your passport will be returned to you along with the visa decision. Processing times vary, so ensure you do not have any urgent travel planned during this period. Some countries offer premium services that allow you to keep your passport during processing.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa22" id="ifq22">What is a cover letter for a visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa22" role="region" aria-labelledby="ifq22"><p>A cover letter is a personal statement explaining the purpose of your visit, your travel itinerary, how you will fund your trip, and your intention to return to India after your stay. It is a crucial document that helps visa officers understand your application. Our consultants help you draft a strong, clear cover letter tailored to your visa type.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa23" id="ifq23">Can I apply for a visa if I am unemployed or retired?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa23" role="region" aria-labelledby="ifq23"><p>Yes, unemployed individuals, retired persons, students, and homemakers can apply for visas. You will need to show alternative sources of funding such as a sponsor's bank statements, pension documents, or a letter from your financial sponsor. The key is demonstrating sufficient funds and strong ties to India to ensure your return.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa24" id="ifq24">What is the difference between single-entry and multiple-entry visas?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa24" role="region" aria-labelledby="ifq24"><p>A single-entry visa allows you to enter the destination country only once. Once you leave, the visa becomes invalid. A multiple-entry visa allows you to enter and exit the country multiple times within the visa validity period. Multiple-entry visas are more convenient for frequent travellers and are often issued for business visas or long-term visit visas.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa25" id="ifq25">How do I book a visa appointment?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa25" role="region" aria-labelledby="ifq25"><p>Visa appointments are booked through the official embassy or consulate website, or through authorised visa application centres like VFS Global, BLS International, or TLScontact. Our consultants guide you through the appointment booking process and help you prepare the required documents for your appointment. Contact us for assistance.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa26" id="ifq26">Can you help with urgent or emergency visa applications?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa26" role="region" aria-labelledby="ifq26"><p>Some countries offer expedited or premium visa processing for an additional fee. For example, the UK offers Priority and Super Priority services, and some Schengen countries offer fast-track options. We advise you on available expedited services for your destination and help you prepare documents quickly for urgent travel needs.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa27" id="ifq27">What documents are needed for a child's visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa27" role="region" aria-labelledby="ifq27"><p>Child visa applications typically require: the child's passport, birth certificate, both parents' passports and visa copies (if applicable), a consent letter signed by both parents or legal guardians, proof of school enrolment (if applicable), and financial documents showing the parents' ability to fund the trip. Additional documents may be required for single-parent travel.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa28" id="ifq28">Do I need to show return flight bookings for my visa application?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa28" role="region" aria-labelledby="ifq28"><p>Yes, most visa applications require proof of return or onward travel. This can be in the form of a booked return flight ticket or a travel itinerary showing your departure from the destination. We recommend using flexible or refundable tickets or verified travel itineraries rather than booking non-refundable flights before visa approval.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa29" id="ifq29">How can I contact your visa consultant team?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa29" role="region" aria-labelledby="ifq29"><p>You can reach our visa consultant team through the following channels:<br> <strong>Phone:</strong> <a href="tel:+918551805523">+91 85518 05523</a> (Monday to Saturday, 10 AM to 7 PM IST)<br> <strong>Email:</strong> <a href="mailto:inquiry@myvisaassistance.com">inquiry@myvisaassistance.com</a><br> <strong>WhatsApp:</strong> <a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer">+91 85518 05523</a><br> We typically respond within 24 hours on weekdays. For urgent queries, we recommend calling us directly.</p></div></div>
+ <div class="n-fq n-fq-more" hidden><button class="n-fq-btn" type="button" aria-expanded="false" aria-controls="ifa30" id="ifq30">Where are you located? Do you have an office I can visit?<i class="bi bi-plus-lg n-fq-ic" aria-hidden="true"></i></button><div class="n-fq-a" id="ifa30" role="region" aria-labelledby="ifq30"><p>We are based in India and provide visa consulting services primarily through phone, email, and WhatsApp. Visit our <a href="/visa-services-pune/">Visa Services Pune</a> page for more details about our local services. For a consultation, please call <strong>+91 85518 05523</strong> or email <strong>inquiry@myvisaassistance.com</strong> to schedule an appointment.</p></div></div>
  </div>
  <p class="n-faq-morewrap"><button type="button" class="n-btn n-btn-o" id="faqMore" aria-expanded="false">Show all 30 questions</button></p>
  </div>
  </section>
 
  <section class="n-section n-alt n-also-sec" aria-labelledby="alsoTitle">
- <div class="container n-also n-rv">
+ <div class="container n-also">
  <h2 id="alsoTitle">Visa consultants by city</h2>
  <ul class="n-also-links"><li><a href="/visa-consultant-mumbai/"><i class="bi bi-geo-alt" aria-hidden="true"></i> Visa consultant in Mumbai</a></li><li><a href="/visa-consultant-navi-mumbai/"><i class="bi bi-geo-alt" aria-hidden="true"></i> Visa consultant in Navi Mumbai</a></li><li><a href="/visa-consultant-in-thane/"><i class="bi bi-geo-alt" aria-hidden="true"></i> Visa consultant in Thane</a></li><li><a href="/visa-services-pune/"><i class="bi bi-geo-alt" aria-hidden="true"></i> Visa services in Pune</a></li></ul>
  </div>
@@ -691,7 +599,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <section class="n-cta" id="contact-section" aria-labelledby="ctaTitle">
  <div class="container">
- <div class="n-cta-in n-rv">
+ <div class="n-cta-in">
  <h2 id="ctaTitle">Start Your Visa Application Today</h2>
  <p>Our expert consultants are just a phone call or email away. Reach out now and let us handle the paperwork while you focus on your journey. Your inquiry will be handled by BTW Visa&rsquo;s visa assistance team.</p>
  <div class="n-cta-btns">
@@ -703,86 +611,76 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  </div>
  </section>
  </main>
-
- <footer class="footer" role="contentinfo">
- <div class="container">
- <div class="footer-grid">
- <div class="footer-about">
- <div class="footer-brand">
- <span class="footer-logo-icon" aria-hidden="true">
- <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
- <rect width="32" height="32" rx="8" fill="#5057EA"/>
- <path d="M16 6C12.6863 6 10 8.68629 10 12C10 15.3137 12.6863 18 16 18C19.3137 18 22 15.3137 22 12C22 8.68629 19.3137 6 16 6Z" fill="#031B30"/>
- <path d="M16 20C11.5817 20 8 23.5817 8 28H24C24 23.5817 20.4183 20 16 20Z" fill="#031B30"/>
- </svg>
- </span>
- <span class="footer-brand-text">My Visa <span>Assistance</span></span>
- </div>
- <p class="footer-initiative">A BTW Visa Initiative</p>
- <p class="footer-tagline">Your trusted partner for comprehensive visa information, requirements, and application support worldwide.</p>
- </div>
- <div class="footer-col">
- <h4>Quick Links</h4>
- <ul>
- <li><a href="/">Home</a></li>
- <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
- <li><a href="/visa-guide/">Visa Guide</a></li>
-<li><a href="/visa-requirements/">Visa Requirements</a></li>
-<li><a href="/visa-photo-requirements/">Visa Photo Requirements</a></li>
+<!-- shell:footer -->
+<footer class="s-ft">
+<div class="container">
+<div class="s-ft-top">
+<div class="s-ft-brand">
+<a href="/" class="s-logo"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<p>Visa guidance and application support for Indian travellers. A BTW Visa initiative.</p>
+</div>
+<ul class="s-ft-contact">
+<li><a href="tel:+918551805523"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></li>
+<li><a href="mailto:inquiry@myvisaassistance.com"><i class="bi bi-envelope" aria-hidden="true"></i> inquiry@myvisaassistance.com</a></li>
+<li><i class="bi bi-clock" aria-hidden="true"></i> Monday to Saturday, 9 am to 7 pm</li>
+</ul>
+</div>
+<nav class="s-ft-cols" aria-label="Footer">
+<div><p class="s-ft-h">Visa guides</p><ul>
+<li><a href="/visa-guide/usa-visa/">US visa</a></li>
+<li><a href="/visa-guide/uk-visa/">UK visa</a></li>
+<li><a href="/visa-guide/canada-visa/">Canada visa</a></li>
+<li><a href="/visa-guide/australia-visa/">Australia visa</a></li>
+<li><a href="/visa-guide/schengen-visa/">Schengen visa</a></li>
+<li><a href="/visa-guide/india-visa/">India visa</a></li>
+<li><a href="/visa-guide/">All visa guides</a></li>
+</ul></div>
+<div><p class="s-ft-h">Get help</p><ul>
+<li><a href="/services/">All services</a></li>
+<li><a href="/services/visa-consultation/">Visa consultation</a></li>
+<li><a href="/services/application-review/">Application review</a></li>
+<li><a href="/services/end-to-end-visa-support/">End-to-end support</a></li>
+<li><a href="/contact/">Contact us</a></li>
+</ul></div>
+<div><p class="s-ft-h">Tools</p><ul>
+<li><a href="/visa-requirements/">Visa requirements</a></li>
+<li><a href="/visa-photo-requirements/">Photo requirements</a></li>
+<li><a href="/tracking-links/">Track an application</a></li>
+<li><a href="/embassy-address/">Embassy addresses</a></li>
+<li><a href="/passport-ranking/">Passport ranking</a></li>
+</ul></div>
+<div><p class="s-ft-h">Near you</p><ul>
+<li><a href="/visa-consultant-mumbai/">Mumbai</a></li>
+<li><a href="/visa-consultant-navi-mumbai/">Navi Mumbai</a></li>
+<li><a href="/visa-consultant-in-thane/">Thane</a></li>
+<li><a href="/visa-services-pune/">Pune</a></li>
+<li><a href="/visa-consultants-in-india/">All India</a></li>
+</ul></div>
+<div><p class="s-ft-h">Company</p><ul>
+<li><a href="/about/">About</a></li>
 <li><a href="/blog/">Blog</a></li>
-   <li><a href="/contact/">Contact</a></li>
-<li><a href="/embassy-address/">Embassy Address</a></li>
-<li><a href="/passport-ranking/">Passport Ranking</a></li>
-<li><a href="/upcoming-events/">Upcoming Events</a></li>
-<li><a href="/visa-services-pune/">Visa Services Pune</a></li>
-<li><a href="/visa-consultants-in-india/">Visa Consultants in India</a></li>
-<li><a href="/tracking-links/">Tracking Links</a></li>
-<li><a href="/visa-news/">Visa News</a></li>
- </ul>
- </div>
- <div class="footer-col">
- <h4>Top Countries</h4>
- <ul>
- <li><a href="/visa-guide/usa-visa/">US Visa</a></li>
- <li><a href="/visa-guide/uk-visa/">UK Visa</a></li>
- <li><a href="/visa-guide/canada-visa/">Canada Visa</a></li>
- <li><a href="/visa-guide/australia-visa/">Australia Visa</a></li>
- <li><a href="/visa-guide/india-visa/">India Visa</a></li>
- <li><a href="/visa-guide/schengen-visa/">Schengen Visa</a></li>
- </ul>
- </div>
- <div class="footer-col">
- <h4>Contact</h4>
- <ul class="footer-contact">
- <li><a href="mailto:inquiry@myvisaassistance.com"><i class="bi bi-envelope"></i> inquiry@myvisaassistance.com</a></li>
- <li><a href="tel:+918551805523"><i class="bi bi-telephone"></i> +91 85518 05523</a></li>
- <li><i class="bi bi-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
- </ul>
- <div class="footer-social">
- <a href="https://facebook.com/myvisaassistance" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i></a>
- <a href="https://twitter.com/myvisahelp" aria-label="Twitter" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x"></i></a>
- <a href="https://linkedin.com/company/myvisaassistance" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
- </div>
- </div>
- </div>
- <div class="footer-divider"></div>
- <div class="footer-disclaimer">
- <p><strong>Disclaimer:</strong> My Visa Assistance is a private visa information and assistance portal. We are not affiliated with any government agency, embassy, or consulate. We are not authorized representatives, immigration lawyers, or government officials. The information provided on this website is for general informational purposes only and should not be construed as legal or official advice. Visa policies, requirements, and fees are subject to change without notice. Always verify current requirements directly with the official embassy or consulate of your destination country.</p>
- </div>
- <div class="footer-bottom">
- <span>&copy; <span id="currentYear">2026</span> My Visa Assistance. All rights reserved.</span>
- <span class="footer-bottom-links">
- <a href="/privacy-policy/">Privacy Policy</a>
- <a href="/terms-of-service/">Terms of Service</a>
- </span>
- </div>
- </div>
- </footer>
+<li><a href="/visa-news/">Visa news</a></li>
+<li><a href="/upcoming-events/">Upcoming events</a></li>
+<li><a href="/privacy-policy/">Privacy policy</a></li>
+<li><a href="/terms-of-service/">Terms of service</a></li>
+</ul></div>
+</nav>
+<p class="s-ft-disc"><strong>Disclaimer:</strong> My Visa Assistance is a private visa information and assistance portal. We are not affiliated with any government agency, embassy, or consulate. We are not authorized representatives, immigration lawyers, or government officials. The information provided on this website is for general informational purposes only and should not be construed as legal or official advice. Visa policies, requirements, and fees are subject to change without notice. Always verify current requirements directly with the official embassy or consulate of your destination country.</p>
+<div class="s-ft-end">
+<span>&copy; <span id="currentYear">2026</span> My Visa Assistance. All rights reserved.</span>
+<div class="s-ft-social">
+<a href="https://facebook.com/myvisaassistance" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://twitter.com/myvisahelp" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+<a href="https://linkedin.com/company/myvisaassistance" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+</div>
+</div>
+</div>
+</footer>
 
- <button class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
-
- <script src="/js/main.js" defer></script>
+<button type="button" class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+<!-- /shell:footer -->
+<script src="/js/main.js?v=20261212" defer></script>
 <script>
 /* Visa consultants page: FAQ accordion, show-all toggle and the processing time checker */
 (function () {
@@ -832,42 +730,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   });
 })();
 </script>
-<script>
-/* Header state, mobile drawer and reveal-on-scroll (same behaviour as the homepage) */
-(function () {
-  'use strict';
-  var hd = document.getElementById('nxHeader');
-  if (hd) {
-    var upd = function () { hd.classList.toggle('stuck', window.scrollY > 30); };
-    window.addEventListener('scroll', upd, { passive: true });
-    upd();
-  }
-  var b = document.getElementById('nxBurger'), m = document.getElementById('nxMenu'), v = document.getElementById('nxVeil');
-  if (b && m) {
-    var close = function () { b.classList.remove('on'); m.classList.remove('open'); if (v) v.classList.remove('on'); b.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
-    b.addEventListener('click', function () {
-      var open = m.classList.toggle('open');
-      b.classList.toggle('on', open);
-      if (v) v.classList.toggle('on', open);
-      b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      document.body.style.overflow = open ? 'hidden' : '';
-    });
-    if (v) v.addEventListener('click', close);
-    m.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 1024) close(); });
-  }
-  var els = document.querySelectorAll('.n-rv');
-  if (!('IntersectionObserver' in window)) {
-    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
-    return;
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  for (var j = 0; j < els.length; j++) io.observe(els[j]);
-})();
-</script>
 <!--Start of Tawk.to Script (loaded after first interaction or 6s)-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
@@ -887,14 +749,5 @@ setTimeout(load,6000);
 })();
 </script>
 <!--End of Tawk.to Script-->
-
-<!-- WhatsApp Widget -->
-<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp">
-  <i class="bi bi-whatsapp"></i>
-</a>
-<style>
-.whatsapp-widget{position:fixed;bottom:36px;left:28px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;z-index:999;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .3s ease,box-shadow .3s ease;text-decoration:none;animation:waFadeIn .5s ease .5s both}.whatsapp-widget:hover{transform:scale(1.1);box-shadow:0 6px 24px rgba(37,211,102,.6);color:#fff}@keyframes waFadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@media(max-width:767px){.whatsapp-widget{width:48px;height:48px;font-size:1.4rem;bottom:20px;left:16px}}
-</style>
 </body>
 </html>
-

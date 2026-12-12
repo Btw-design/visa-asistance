@@ -1,128 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <style>:root{--color-white:#ffffff;--color-primary: #031B30;--color-primary-light: #0a2a4a;--color-primary-dark: #021221;
-  --color-secondary: #E86020;--color-accent:#5057EA;--color-accent-light:#6b72ee;--color-accent-dark:#3a41c8;
-  --color-accent-alt: #A5D549;
-  --color-accent-alt-light: #bae56a;
-  --color-accent-alt-dark: #8cba30;--color-accent-alt:#A5D549;--color-accent-alt-light:#bae56a;--color-accent-alt-dark:#8cba30;--color-success:#10b981;--color-warning:#f59e0b;--color-error:#ef4444;--color-text:#1f2937;--color-text-light:#6b7280;--color-text-muted:#9ca3af;--color-bg:#ffffff;--color-bg-alt:#f8fafc;--color-bg-warm:#fafbf5;--color-bg-card:#ffffff;--color-bg-dark: #031B30;--color-border:#e5e7eb;--color-border-light:#f3f4f6;--font-primary:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--font-heading:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--max-width:1200px;--header-height:72px;--radius-sm:6px;--radius:10px;--radius-lg:16px;--radius-xl:24px;--radius-full:9999px;--shadow-sm:0 1px 2px rgba(0,0,0,0.04),0 1px 3px rgba(0,0,0,0.06);--shadow-md:0 4px 6px rgba(0,0,0,0.04),0 10px 15px rgba(0,0,0,0.05);--shadow-lg:0 10px 25px rgba(0,0,0,0.06),0 20px 40px rgba(0,0,0,0.04);--shadow-xl:0 25px 50px rgba(0,0,0,0.08);--transition:all 0.2s ease;--transition-slow:all 0.35s cubic-bezier(0.4,0,0.2,1)}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
-body{font-family:var(--font-primary);color:var(--color-text);background-color:var(--color-bg);line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:break-word}
-a{color:var(--color-primary-light);text-decoration:none;transition:var(--transition)}
-a:hover{color:var(--color-accent)}
-ul{list-style:none}
-h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--color-primary);line-height:1.3;margin-bottom:0.5em;font-weight:700}
-h1{font-size:clamp(1.75rem,4vw,3rem);letter-spacing:-0.02em}
-h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-0.01em}
-h3{font-size:clamp(1.15rem,2vw,1.4rem)}
-p{margin-bottom:1rem;color:var(--color-text)}
-img{max-width:100%;height:auto;display:block}
-.container{width:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 28px;font-family:var(--font-primary);font-size:1rem;font-weight:600;border:none;border-radius:var(--radius);cursor:pointer;transition:var(--transition-slow);text-decoration:none;line-height:1.4;white-space:nowrap}
-.btn-primary{background:var(--color-accent);color:var(--color-primary-dark);box-shadow:0 4px 14px rgba(80, 87, 234,0.35)}
-.btn-primary:hover{background:var(--color-accent-dark);color:var(--color-white);transform:translateY(-2px);box-shadow:0 6px 20px rgba(80, 87, 234,0.45)}
-.btn-outline{background:transparent;color:var(--color-primary);border:2px solid var(--color-primary)}
-.btn-outline:hover{background:var(--color-primary);color:var(--color-white);transform:translateY(-2px)}
-.btn-outline-white{background:transparent;color:var(--color-white);border:2px solid rgba(255,255,255,0.4)}
-.btn-outline-white:hover{background:rgba(255,255,255,0.1);border-color:var(--color-white);color:var(--color-white);transform:translateY(-2px)}
-.btn-lg{padding:16px 36px;font-size:1.1rem}
-.btn-white{background:var(--color-white);color:var(--color-primary)}
-.btn-white:hover{background:var(--color-bg-alt);color:var(--color-primary);transform:translateY(-2px)}
-.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);height:var(--header-height);transition:var(--transition-slow);border-bottom:1px solid transparent}
-.header.scrolled{border-bottom-color:var(--color-border-light);box-shadow:0 1px 8px rgba(0,0,0,0.06)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-heading);font-size:1.35rem;font-weight:800;color:var(--color-primary);text-decoration:none;flex-shrink:0}
-.logo span{color:var(--color-accent)}
-.nav{display:flex;align-items:center;gap:12px}
-.nav-list{display:flex;align-items:center;gap:4px}
-.nav-list a{font-size:0.925rem;font-weight:500;color:var(--color-text);padding:8px 16px;border-radius:var(--radius-sm);transition:var(--transition)}
-.nav-list a:hover{color:var(--color-primary);background:var(--color-bg-alt)}
-.nav-list a.active{color:var(--color-primary);font-weight:600;background:rgba(3, 27, 48,0.06)}
-.nav-cta .btn{padding:9px 20px;font-size:0.875rem;border-radius:var(--radius-sm)}
-.menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;border-radius:var(--radius-sm)}
-.menu-toggle span{display:block;width:24px;height:2px;background:var(--color-primary);transition:var(--transition-slow);border-radius:2px;transform-origin:center}
-.menu-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
-.menu-toggle.active span:nth-child(2){opacity:0;transform:translateX(-8px)}
-.menu-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
-.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;opacity:0;transition:opacity 0.35s ease}
-.nav-overlay.open{opacity:1}
-.hero{padding:140px 0 80px;background:linear-gradient(135deg,#031B30,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden;min-height:85vh;display:flex;align-items:center}
-.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:70%;height:150%;background:radial-gradient(ellipse,rgba(80, 87, 234,0.12),transparent 70%);pointer-events:none}
-.hero-content h1{color:var(--color-white);font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-0.02em;line-height:1.15}
-.hero-subtitle{font-size:1.2rem;color:rgba(255,255,255,0.85);margin-bottom:1.5rem;max-width:540px;font-weight:400}
-.hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2rem}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:rgba(255,255,255,0.9);background:rgba(255,255,255,0.1);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:6px 14px;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,0.12)}
-.hero-badge i,.hero-badge svg{color:var(--color-accent)}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.hero-trust{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:40px;padding-top:30px;border-top:1px solid rgba(255,255,255,0.1)}
-.hero-trust-num{font-size:1.8rem;font-weight:800;color:var(--color-accent);letter-spacing:-0.02em}
-.hero-trust-label{font-size:0.85rem;color:rgba(255,255,255,0.7)}
-.hero-form{background:var(--color-white);border-radius:var(--radius-lg);padding:35px;box-shadow:var(--shadow-xl)}
-.hero-form h3{color:var(--color-primary);font-size:1.25rem}
-.hero-form p{color:var(--color-text-light);font-size:0.9rem;margin-bottom:1.2rem}
-.breadcrumbs{padding:14px 0;font-size:0.85rem;color:var(--color-text-light);background:var(--color-bg-alt);border-bottom:1px solid var(--color-border-light)}
-.breadcrumbs a{color:var(--color-primary-light)}
-.breadcrumbs .separator{margin:0 8px;color:var(--color-text-muted)}
-.page-header{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);text-align:center;position:relative;overflow:hidden}
-.page-header h1{color:var(--color-white);letter-spacing:-0.02em}
-.page-header p{color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:600px;margin:0 auto}
-.section{padding:80px 0}
-.section-alt{background:var(--color-bg-alt)}
-.section-heading{text-align:center;max-width:700px;margin:0 auto 50px}
-.section-heading h2::after{content:'';display:block;width:60px;height:3px;background:var(--color-accent);border-radius:2px;margin:12px auto 0}
-.section-heading p{color:var(--color-text-light);font-size:1.1rem}
-.footer{background:var(--color-bg-dark);color:rgba(255,255,255,0.85);padding:64px 0 0;position:relative}
-.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--color-accent),var(--color-accent-light),var(--color-accent))}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:40px}
-
-
-.scroll-top{position:fixed;bottom:calc(36px + env(safe-area-inset-bottom,0px));right:calc(28px + env(safe-area-inset-right,0px));width:44px;height:44px;background:var(--color-primary);color:var(--color-white);border:none;border-radius:50%;font-size:1.2rem;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;z-index:999;cursor:pointer;transition:var(--transition-slow);box-shadow:0 4px 12px rgba(3, 27, 48,0.3)}
-.scroll-top.visible{opacity:1;visibility:visible}
-.scroll-top:hover{background:var(--color-accent);color:var(--color-primary-dark);transform:translateY(-3px)}
-
-.country-hero{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden}
-.country-hero h1{color:var(--color-white);font-size:clamp(1.6rem,3.5vw,2.6rem);letter-spacing:-0.02em}
-.country-hero p{color:rgba(255,255,255,0.8);font-size:1.05rem;max-width:650px}
-.country-hero .breadcrumb{display:flex;flex-wrap:wrap;gap:8px;font-size:0.85rem;margin-bottom:1rem;color:rgba(255,255,255,0.6)}
-.country-hero .breadcrumb a{color:rgba(255,255,255,0.7)}
-.country-hero .breadcrumb a:hover{color:var(--color-accent)}
-body.menu-open{overflow:hidden}
-.text-center{text-align:center}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:991px){.hero{min-height:auto;padding:120px 0 60px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-content{text-align:center}.hero-content .hero-subtitle{margin-left:auto;margin-right:auto}.hero-badges{justify-content:center}.hero-buttons{justify-content:center}.hero-trust{gap:24px}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}.page-header{padding:110px 0 40px}.page-header h1{font-size:2rem}.country-hero{padding:110px 0 45px}.country-hero h1{font-size:1.8rem}}
-@media(max-width:767px){.menu-toggle{display:flex}.nav-overlay{display:block;pointer-events:none}.nav-overlay.open{pointer-events:auto}.nav-list{display:flex;flex-direction:column;position:fixed;top:0;right:0;width:280px;height:100vh;height:100dvh;background:var(--color-white);padding:calc(var(--header-height) + 20px) 24px 30px;z-index:999;overflow-y:auto;transform:translateX(100%);transition:transform 0.35s cubic-bezier(0.4,0,0.2,1)}.nav-list.open{transform:translateX(0)}.nav-list a{padding:14px 0;border-bottom:1px solid var(--color-border-light);width:100%;font-size:1rem}.nav-list a:last-child{border-bottom:none}.nav-list a::after{display:none}.nav-cta{display:block;margin-top:16px;padding-top:16px;border-top:1px solid var(--color-border-light)}.nav-cta .btn{width:100%;text-align:center}.menu-toggle{z-index:1001}body.menu-open{overflow:hidden}.hero{padding:100px 0 50px}.hero-content h1{font-size:clamp(1.6rem,5vw,2rem)}.hero-subtitle{font-size:1rem}.hero-badge{font-size:0.78rem;padding:5px 12px}.hero-buttons .btn-lg{padding:14px 24px;font-size:1rem}.hero-form{padding:24px}.hero-trust{gap:16px;margin-top:28px;padding-top:20px}.hero-trust-num{font-size:1.5rem}.hero-trust-label{font-size:0.8rem}.section{padding:50px 0}.section-heading{margin-bottom:32px}.section-heading h2{font-size:1.5rem}.section-heading p{font-size:0.95rem}.page-header{padding:100px 0 35px}.page-header h1{font-size:1.5rem}.page-header p{font-size:0.95rem}.country-hero{padding:100px 0 35px}.country-hero h1{font-size:1.4rem}.country-hero p{font-size:0.95rem}.breadcrumbs{font-size:0.8rem;padding:12px 0}.container{padding:0 18px}.footer{padding:48px 0 0}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;gap:12px;text-align:center}.scroll-top{width:40px;height:40px;font-size:1rem;bottom:20px;right:16px}.hero-buttons{flex-direction:column}.hero-buttons .btn{width:100%}}
-@media(max-width:420px){.container{padding:0 14px}:root{--header-height:64px}.logo{font-size:1.1rem}.hero{padding:90px 0 40px}.hero-content h1{font-size:1.4rem}.section{padding:36px 0}.page-header{padding:90px 0 30px}.page-header h1{font-size:1.3rem}.country-hero h1{font-size:1.25rem}.nav-list{width:100%}}
-</style><style>.bi{display:inline-block;min-width:1em;min-height:1em;vertical-align:-.125em}</style>
-
- <meta http-equiv="X-UA-Compatible" content="IE=edge">
- <link rel="preconnect" href="https://cdn.jsdelivr.net">
- <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://embed.tawk.to">
-  <link rel="dns-prefetch" href="https://embed.tawk.to">
-  <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Visa Document Checklist 2026: Essential Documents</title>
- <meta name="description" content="Visa document checklist for 2026: passports, photos, bank statements, travel insurance, accommodation proof and more for a successful application.">
- <meta name="keywords" content="visa document checklist 2026, visa application documents, visa requirements checklist, Schengen visa documents, passport requirements, bank statements visa">
- <meta name="robots" content="index, follow">
- <meta name="author" content="My Visa Assistance Team">
- <meta property="og:type" content="article">
- <meta property="og:url" content="https://myvisaassistance.com/blog/visa-document-checklist-2026/">
- <meta property="og:title" content="Visa Document Checklist 2026: Essential Application Documents">
- <meta property="og:description" content="Never miss a document again. Complete visa application checklist with all required documents explained, organized by visa type.">
- <meta property="og:image" content="https://myvisaassistance.com/blog/images/visa-checklist-2026.svg">
- <meta property="article:published_time" content="2026-05-15">
- <meta property="article:author" content="My Visa Assistance Team">
- <meta name="twitter:card" content="summary_large_image">
- <meta name="twitter:title" content="Visa Document Checklist 2026: Essential Application Documents">
- <meta name="twitter:description" content="Complete visa document checklist for a successful application in 2026.">
-
- <!-- Article Schema -->
- <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visa Document Checklist 2026: Essential Documents</title>
+<meta name="description" content="Visa document checklist for 2026: passports, photos, bank statements, travel insurance, accommodation proof and more for a successful application.">
+<meta name="keywords" content="visa document checklist 2026, visa application documents, visa requirements checklist, Schengen visa documents, passport requirements, bank statements visa">
+<meta name="robots" content="index, follow">
+<meta name="author" content="My Visa Assistance Team">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://myvisaassistance.com/blog/visa-document-checklist-2026/">
+<meta property="og:title" content="Visa Document Checklist 2026: Essential Application Documents">
+<meta property="og:description" content="Never miss a document again. Complete visa application checklist with all required documents explained, organized by visa type.">
+<meta property="og:image" content="https://myvisaassistance.com/blog/images/visa-checklist-2026.svg">
+<meta property="article:published_time" content="2026-05-15">
+<meta property="article:author" content="My Visa Assistance Team">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Visa Document Checklist 2026: Essential Application Documents">
+<meta name="twitter:description" content="Complete visa document checklist for a successful application in 2026.">
+<meta name="theme-color" content="#0B4A3F">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="canonical" href="https://myvisaassistance.com/blog/visa-document-checklist-2026/">
+<!-- shell:head -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=1">
+<link rel="stylesheet" href="/css/icons.css?v=2">
+<!-- /shell:head -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MQQTWDVD');</script>
+<script type="application/ld+json">
  {
  "@context": "https://schema.org",
  "@type": "Article",
@@ -148,9 +62,7 @@ body.menu-open{overflow:hidden}
  }
  }
  </script>
-
- <!-- FAQ Schema -->
- <script type="application/ld+json">
+<script type="application/ld+json">
  {
  "@context": "https://schema.org",
  "@type": "FAQPage",
@@ -178,51 +90,7 @@ body.menu-open{overflow:hidden}
  }]
  }
  </script>
-
- 
- <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-   <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
- <link rel="canonical" href="https://myvisaassistance.com/blog/visa-document-checklist-2026/">
- <style>
- .blog-content { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
- .blog-content h2 { margin-top: 1.8em; border-bottom: 2px solid var(--color-accent); padding-bottom: 0.3em; }
- .blog-content h3 { margin-top: 1.5em; }
- .blog-content p, .blog-content li { line-height: 1.8; }
- .blog-content ul, .blog-content ol { margin-bottom: 1.2rem; padding-left: 20px; }
- .blog-content ul li { list-style: disc; margin-bottom: 0.4rem; }
- .blog-content ol li { list-style: decimal; margin-bottom: 0.4rem; }
- .blog-content .info-box { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); padding: 20px 25px; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
- .blog-content .info-box h4 { color: var(--color-primary); margin-bottom: 0.3em; }
- .blog-content table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
- .blog-content th, .blog-content td { padding: 12px 15px; border: 1px solid var(--color-border); text-align: left; }
- .blog-content th { background: var(--color-primary); color: var(--color-white); }
- .blog-content tr:nth-child(even) td { background: var(--color-bg-alt); }
- .blog-content .blog-meta { display: flex; gap: 20px; color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
- .blog-content .blog-meta span { display: flex; align-items: center; gap: 5px; }
- .blog-content .infographic { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: 12px; padding: 30px; margin: 2rem 0; text-align: center; }
- .blog-content .infographic svg { max-width: 100%; height: auto; }
- .blog-content .author-box { display: flex; gap: 20px; align-items: center; background: var(--color-bg-alt); padding: 25px; border-radius: 12px; margin: 2rem 0; }
- .blog-content .author-box .avatar { width: 60px; height: 60px; border-radius: 50%; background: var(--color-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; flex-shrink: 0; }
- .blog-content .share-buttons { display: flex; gap: 10px; margin: 2rem 0; flex-wrap: wrap; }
- .blog-content .share-buttons a { padding: 10px 20px; border-radius: 6px; color: white; text-decoration: none; font-size: 0.9rem; }
- .blog-content .cta-section { background: var(--color-primary); color: white; padding: 30px; border-radius: 12px; text-align: center; margin: 2rem 0; }
- .blog-content .cta-section h3 { color: white; margin-bottom: 0.5em; }
- .blog-content .cta-section p { color: rgba(255,255,255,0.85); }
- </style>
-
- 
- <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-<noscript><link rel="stylesheet" href="/css/style.css"></noscript>
- <link rel="stylesheet" href="/css/icons.css?v=2">
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MQQTWDVD');</script>
-<!-- End Google Tag Manager -->
-  <!-- Breadcrumb Schema -->
-  <script type="application/ld+json">
+<script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -245,98 +113,130 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   </script>
 </head>
-<body>
-
-<style>#page-loader{position:fixed;inset:0;z-index:999999;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease}#page-loader.hidden{opacity:0;visibility:hidden;pointer-events:none}#page-loader svg{width:90%;max-width:480px;height:auto}@media(max-width:480px){#page-loader svg{max-width:300px}}</style>
-<div id="page-loader" aria-hidden="true">
-<svg viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ldrGrad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#031B30"/><stop offset="50%" stop-color="#5057EA"/><stop offset="100%" stop-color="#031B30"/></linearGradient></defs><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="800" fill="url(#ldrGrad)">MY VISA ASSISTANCE</text><rect x="220" y="100" width="160" height="4" rx="2" fill="#E5E7EB"/><rect x="220" y="100" width="40" height="4" rx="2" fill="#5057EA"><animate attributeName="x" values="220;340;220" dur="1.5s" repeatCount="indefinite"/></rect></svg>
+<body class="nx">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+<!-- shell:header -->
+<a class="s-skip" href="#main">Skip to content</a>
+<header class="s-hd" id="siteHeader">
+<div class="s-hd-in">
+<a href="/" class="s-logo" aria-label="My Visa Assistance home"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<nav class="s-nav" id="siteNav" aria-label="Main navigation">
+<ul class="s-menu">
+<li class="s-has" data-nav="guides"><button type="button" class="s-top" aria-expanded="false" aria-controls="navGuides">Visa guides <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel s-panel-wide" id="navGuides">
+<div class="s-panel-col"><p class="s-panel-h">Popular countries</p>
+<ul class="s-flags">
+<li><a href="/visa-guide/usa-visa/"><img src="/images/flags/us.svg" alt="" width="24" height="18" loading="lazy">United States</a></li>
+<li><a href="/visa-guide/uk-visa/"><img src="/images/flags/gb.svg" alt="" width="24" height="18" loading="lazy">United Kingdom</a></li>
+<li><a href="/visa-guide/schengen-visa/"><img src="/images/flags/eu.svg" alt="" width="24" height="18" loading="lazy">Schengen Area</a></li>
+<li><a href="/visa-guide/canada-visa/"><img src="/images/flags/ca.svg" alt="" width="24" height="18" loading="lazy">Canada</a></li>
+<li><a href="/visa-guide/australia-visa/"><img src="/images/flags/au.svg" alt="" width="24" height="18" loading="lazy">Australia</a></li>
+<li><a href="/visa-guide/uae-visa/"><img src="/images/flags/ae.svg" alt="" width="24" height="18" loading="lazy">UAE (Dubai)</a></li>
+<li><a href="/visa-guide/japan-visa/"><img src="/images/flags/jp.svg" alt="" width="24" height="18" loading="lazy">Japan</a></li>
+<li><a href="/visa-guide/singapore-visa/"><img src="/images/flags/sg.svg" alt="" width="24" height="18" loading="lazy">Singapore</a></li>
+</ul></div>
+<div class="s-panel-col"><p class="s-panel-h">Browse everything</p>
+<ul>
+<li><a href="/visa-guide/"><b>All country guides</b><span>Fees, documents and steps for 90+ countries</span></a></li>
+<li><a href="/visa-requirements/"><b>Visa requirements</b><span>Document lists, country by country</span></a></li>
+<li><a href="/visa-guide/#work-visas"><b>Work visa guides</b><span>Employment routes for 12 countries</span></a></li>
+</ul></div>
+</div></li>
+<li class="s-has" data-nav="services"><button type="button" class="s-top" aria-expanded="false" aria-controls="navServices">Services <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navServices">
+<ul>
+<li><a href="/services/visa-consultation/"><b>Visa consultation</b><span>Find the right visa before you pay</span></a></li>
+<li><a href="/services/visa-documentation/"><b>Documentation</b><span>Checklist, cover letter and itinerary</span></a></li>
+<li><a href="/services/visa-application-assistance/"><b>Application assistance</b><span>Help with the form and your file</span></a></li>
+<li><a href="/services/visa-appointment-assistance/"><b>Appointment assistance</b><span>Booking, biometrics and interviews</span></a></li>
+<li><a href="/services/application-review/"><b>Application review</b><span>A second look before you submit</span></a></li>
+<li><a href="/services/end-to-end-visa-support/"><b>End-to-end support</b><span>One consultant from start to decision</span></a></li>
+</ul>
+<a class="s-panel-all" href="/services/">All services</a>
+</div></li>
+<li class="s-has" data-nav="tools"><button type="button" class="s-top" aria-expanded="false" aria-controls="navTools">Tools <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navTools">
+<ul>
+<li><a href="/visa-photo-requirements/"><b>Photo requirements</b><span>Size and background by country</span></a></li>
+<li><a href="/tracking-links/"><b>Track an application</b><span>Official tracking portals</span></a></li>
+<li><a href="/embassy-address/"><b>Embassy addresses</b><span>Missions and visa centres</span></a></li>
+<li><a href="/passport-ranking/"><b>Passport ranking</b><span>Compare visa-free access</span></a></li>
+<li><a href="/visa-news/"><b>Visa news</b><span>Policy changes and closures</span></a></li>
+<li><a href="/upcoming-events/"><b>Upcoming events</b><span>Plan a visa around an event</span></a></li>
+</ul>
+</div></li>
+<li data-nav="blog"><a class="s-top" href="/blog/">Blog</a></li>
+<li data-nav="about"><a class="s-top" href="/about/">About</a></li>
+<li data-nav="contact"><a class="s-top" href="/contact/">Contact</a></li>
+</ul>
+<div class="s-nav-ft"><a href="/contact/" class="n-btn n-btn-p">Get a free consultation</a><a href="tel:+918551805523" class="n-btn n-btn-o"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></div>
+</nav>
+<div class="s-hd-cta"><a href="tel:+918551805523" class="s-tel"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a><a href="/contact/" class="n-btn n-btn-p n-btn-sm">Free consultation</a></div>
+<button type="button" class="s-burger" id="navToggle" aria-expanded="false" aria-controls="siteNav"><span class="s-burger-b" aria-hidden="true"></span><span class="s-burger-t">Menu</span></button>
 </div>
-<script>(function(){var l=document.getElementById('page-loader');function h(){if(l){l.classList.add('hidden');setTimeout(function(){l.style.display='none'},500)}}if(document.readyState!=='loading'){h()}else{document.addEventListener('DOMContentLoaded',h)}})()</script>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
- <header class="header" role="banner">
- <div class="header-inner">
- <a href="/" class="logo"><i class="bi bi-airplane" aria-hidden="true" style="margin-right:6px;"></i>My Visa <span>Assistance</span></a>
- <button class="menu-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
- <nav class="nav" role="navigation" aria-label="Main navigation">
- <ul class="nav-list">
- <li><a href="/">Home</a></li>
- <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
- <li><a href="/visa-guide/">Visa Guide</a></li>
- <li><a href="/visa-requirements/">Visa Requirements</a></li>
- <li><a href="/blog/" class="active">Blog</a></li>
- <li><a href="/contact/">Contact</a></li>
- </ul>
- </nav>
- </div>
- </header>
-
- <nav class="breadcrumbs" aria-label="Breadcrumb">
- <div class="container">
- <a href="/">Home</a><span class="separator">/</span>
- <a href="/blog/">Blog</a><span class="separator">/</span>
- <span>Visa Document Checklist 2026</span>
- </div>
- </nav>
-
- <article class="blog-content">
- <h1>Essential Visa Document Checklist: What You Need for a Successful Application</h1>
-
- <div class="blog-meta">
- <span><i class="bi bi-calendar3"></i> Published: May 15, 2026</span>
- <span><i class="bi bi-clock"></i> 5 min read</span>
- <span><i class="bi bi-person"></i> By My Visa Assistance Team</span>
- <span><i class="bi bi-chat-dots"></i> Updated: June 10, 2026</span>
- </div>
-
- <!-- Infographic: Document Checklist Overview -->
- <div class="infographic">
- <svg viewBox="0 0 700 240" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
- <rect width="700" height="240" rx="10" fill="#031B30"/>
- <text x="350" y="35" text-anchor="middle" fill="#5057EA" font-size="19" font-weight="bold">Essential Visa Document Checklist 2026</text>
- <rect x="20" y="55" width="310" height="78" rx="8" fill="white" opacity="0.1"/>
- <circle cx="50" cy="94" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="50" y="99" text-anchor="middle" fill="white" font-size="11" font-weight="bold">1</text>
- <text x="70" y="90" fill="white" font-size="13" font-weight="bold">Valid Passport</text>
- <text x="70" y="110" fill="rgba(255,255,255,0.7)" font-size="11">6+ months validity, 2+ blank pages</text>
- <circle cx="185" cy="94" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="185" y="99" text-anchor="middle" fill="white" font-size="11" font-weight="bold">2</text>
- <text x="205" y="90" fill="white" font-size="13" font-weight="bold">Application Form</text>
- <text x="205" y="110" fill="rgba(255,255,255,0.7)" font-size="11"> Completed &amp; signed accurately</text>
- <rect x="20" y="143" width="310" height="78" rx="8" fill="white" opacity="0.1"/>
- <circle cx="50" cy="182" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="50" y="187" text-anchor="middle" fill="white" font-size="11" font-weight="bold">3</text>
- <text x="70" y="178" fill="white" font-size="13" font-weight="bold">Passport Photos</text>
- <text x="70" y="198" fill="rgba(255,255,255,0.7)" font-size="11">2 recent photos, ICAO standards</text>
- <circle cx="185" cy="182" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="185" y="187" text-anchor="middle" fill="white" font-size="11" font-weight="bold">4</text>
- <text x="205" y="178" fill="white" font-size="13" font-weight="bold">Bank Statements</text>
- <text x="205" y="198" fill="rgba(255,255,255,0.7)" font-size="11">3-6 months, sufficient funds</text>
- <rect x="355" y="55" width="320" height="78" rx="8" fill="white" opacity="0.1"/>
- <circle cx="385" cy="94" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="385" y="99" text-anchor="middle" fill="white" font-size="11" font-weight="bold">5</text>
- <text x="405" y="90" fill="white" font-size="13" font-weight="bold">Travel Insurance</text>
- <text x="405" y="110" fill="rgba(255,255,255,0.7)" font-size="11">EUR 30K+ coverage for Schengen</text>
- <rect x="355" y="143" width="320" height="78" rx="8" fill="white" opacity="0.1"/>
- <circle cx="385" cy="182" r="12" fill="#5057EA" opacity="0.3"/>
- <text x="385" y="187" text-anchor="middle" fill="white" font-size="11" font-weight="bold">6</text>
- <text x="405" y="178" fill="white" font-size="13" font-weight="bold">Travel Itinerary</text>
- <text x="405" y="198" fill="rgba(255,255,255,0.7)" font-size="11">Flight bookings, hotel reservations</text>
- <text x="350" y="230" text-anchor="middle" fill="rgba(255,255,255,0.45)" font-size="11">My Visa Assistance - Complete Document Checklist</text>
+</header>
+<!-- /shell:header -->
+<div class="n-progress" id="readingProgress" aria-hidden="true"></div>
+<main class="n-guide" id="main">
+<section class="n-phero" aria-labelledby="postTitle">
+<div class="container"><div class="n-post-hero">
+<nav class="n-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i class="bi bi-chevron-right" aria-hidden="true"></i><a href="/blog/">Blog</a><i class="bi bi-chevron-right" aria-hidden="true"></i><span aria-current="page">Visa Document Checklist 2026</span></nav>
+<h1 id="postTitle">Essential Visa Document Checklist: What You Need for a Successful Application</h1>
+<div class="n-bmeta"><span>Published: May 15, 2026</span><span class="sep"></span><span>5 min read</span><span class="sep"></span><span>By My Visa Assistance Team</span><span class="sep"></span><span>Updated: June 10, 2026</span></div>
+</div></div>
+</section>
+<div class="container n-guide-grid">
+<nav class="n-toc-m" aria-label="On this page (mobile)"><ul>
+<li><a href="#core-documents-checklist">Core Documents Checklist</a></li>
+<li><a href="#financial-documents">Financial Documents</a></li>
+<li><a href="#travel-and-accommodation-documents">Travel and Accommodation Documents</a></li>
+<li><a href="#additional-documents-by-visa-type">Additional Documents by Visa Type</a></li>
+<li><a href="#common-document-mistakes-to-avoid">Common Document Mistakes to Avoid</a></li>
+<li><a href="#digital-vs-physical-documents-in-2026">Digital vs Physical Documents in 2026</a></li>
+<li><a href="#frequently-asked-questions">Common questions</a></li>
+</ul></nav>
+<article class="n-art" id="article">
+<div class="infographic">
+ <svg viewBox="0 0 700 330" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
+ <rect width="700" height="330" rx="10" fill="#073830"/>
+ <text x="350" y="40" text-anchor="middle" fill="#FFB81C" font-size="20" font-weight="bold">Essential Visa Document Checklist 2026</text>
+ <rect x="20" y="62" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="52" cy="96" r="14" fill="#FFB81C"/>
+ <text x="52" y="101" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">1</text>
+ <text x="80" y="92" fill="#fff" font-size="15" font-weight="bold">Valid Passport</text>
+ <text x="80" y="112" fill="rgba(255,255,255,0.85)" font-size="13">6+ months validity, 2+ blank pages</text>
+ <rect x="355" y="62" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="387" cy="96" r="14" fill="#FFB81C"/>
+ <text x="387" y="101" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">2</text>
+ <text x="415" y="92" fill="#fff" font-size="15" font-weight="bold">Application Form</text>
+ <text x="415" y="112" fill="rgba(255,255,255,0.85)" font-size="13">Completed &amp; signed accurately</text>
+ <rect x="20" y="140" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="52" cy="174" r="14" fill="#FFB81C"/>
+ <text x="52" y="179" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">3</text>
+ <text x="80" y="170" fill="#fff" font-size="15" font-weight="bold">Passport Photos</text>
+ <text x="80" y="190" fill="rgba(255,255,255,0.85)" font-size="13">2 recent photos, ICAO standards</text>
+ <rect x="355" y="140" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="387" cy="174" r="14" fill="#FFB81C"/>
+ <text x="387" y="179" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">4</text>
+ <text x="415" y="170" fill="#fff" font-size="15" font-weight="bold">Bank Statements</text>
+ <text x="415" y="190" fill="rgba(255,255,255,0.85)" font-size="13">3-6 months, sufficient funds</text>
+ <rect x="20" y="218" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="52" cy="252" r="14" fill="#FFB81C"/>
+ <text x="52" y="257" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">5</text>
+ <text x="80" y="248" fill="#fff" font-size="15" font-weight="bold">Travel Insurance</text>
+ <text x="80" y="268" fill="rgba(255,255,255,0.85)" font-size="13">EUR 30K+ coverage for Schengen</text>
+ <rect x="355" y="218" width="325" height="68" rx="6" fill="#fff" opacity="0.1"/>
+ <circle cx="387" cy="252" r="14" fill="#FFB81C"/>
+ <text x="387" y="257" text-anchor="middle" fill="#073830" font-size="14" font-weight="bold">6</text>
+ <text x="415" y="248" fill="#fff" font-size="15" font-weight="bold">Travel Itinerary</text>
+ <text x="415" y="268" fill="rgba(255,255,255,0.85)" font-size="13">Flight bookings, hotel reservations</text>
+ <text x="350" y="316" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="12">My Visa Assistance - Complete Document Checklist</text>
  </svg>
  </div>
-
  <p>Applying for a visa can be a complex process, and <strong>missing or incorrect documents</strong> are among the most common reasons for visa rejection. Whether you are applying for a <a href="/visa-guide/usa-visa/">US visa</a>, <a href="/visa-guide/uk-visa/">UK visa</a>, <a href="/visa-guide/schengen-visa/">Schengen visa</a>, or any other type, having a complete and organized document package is essential for a successful application.</p>
-
  <p>This comprehensive visa document checklist covers everything you need to prepare for your visa application in 2026. Use this as your go-to reference before submitting any application.</p>
-
- <h2>Core Documents Checklist</h2>
+ <h2 id="core-documents-checklist">Core Documents Checklist</h2>
  <p>These documents are required for almost every visa application worldwide:</p>
-
  <h3>1. Valid Passport</h3>
  <p>Your passport is the single most important travel document for any visa application. Requirements include:</p>
  <ul>
@@ -345,7 +245,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Condition:</strong> No damage, tears, or unauthorized markings</li>
  <li><strong>Previous visas:</strong> Include old passports with previous visas if available</li>
  </ul>
-
  <h3>2. Completed Visa Application Form</h3>
  <p>Most countries now require online application forms. Key tips:</p>
  <ul>
@@ -354,7 +253,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li>Print and sign the completed form where required</li>
  <li>Keep a copy of the submitted form for your records</li>
  </ul>
-
  <h3>3. Passport-Sized Photographs</h3>
  <p>Photo requirements vary by country, but general standards include:</p>
  <ul>
@@ -364,29 +262,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Quantity:</strong> Usually 2-4 photographs</li>
  <li><strong>ICAO standards:</strong> Neutral expression, both ears visible, no glasses if possible</li>
  </ul>
-
- <!-- Infographic: Passport Photo Requirements -->
  <div class="infographic">
  <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;">
- <rect width="700" height="180" rx="10" fill="#f8f9fa"/>
- <rect x="0" y="0" width="700" height="42" rx="10" fill="#031B30"/>
- <text x="350" y="27" text-anchor="middle" fill="#5057EA" font-size="17" font-weight="bold">Passport Photo Requirements</text>
+ <rect width="700" height="180" rx="10" fill="#F7F9F9"/>
+ <rect x="0" y="0" width="700" height="42" rx="10" fill="#073830"/>
+ <text x="350" y="27" text-anchor="middle" fill="#FFB81C" font-size="17" font-weight="bold">Passport Photo Requirements</text>
  <rect x="30" y="60" width="140" height="100" rx="6" fill="#e0e0e0" stroke="#ccc" stroke-width="1"/>
  <text x="100" y="90" text-anchor="middle" fill="#333" font-size="12">35 mm</text>
  <text x="100" y="108" text-anchor="middle" fill="#333" font-size="12">x</text>
  <text x="100" y="126" text-anchor="middle" fill="#333" font-size="12">45 mm</text>
  <text x="100" y="148" text-anchor="middle" fill="#999" font-size="10">Standard size</text>
- <circle cx="350" cy="110" r="40" fill="#031B30" opacity="0.05" stroke="#031B30" stroke-width="1" stroke-dasharray="4"/>
- <text x="350" y="110" text-anchor="middle" fill="#031B30" font-size="11">White Background</text>
+ <circle cx="350" cy="110" r="40" fill="#073830" opacity="0.05" stroke="#073830" stroke-width="1" stroke-dasharray="4"/>
+ <text x="350" y="110" text-anchor="middle" fill="#073830" font-size="11">White Background</text>
  <text x="350" y="148" text-anchor="middle" fill="#999" font-size="10">No shadows</text>
- <circle cx="570" cy="100" r="25" fill="#5057EA" opacity="0.15"/>
- <circle cx="570" cy="100" r="15" fill="#5057EA" opacity="0.3"/>
- <text x="570" y="104" text-anchor="middle" fill="#031B30" font-size="10">Face</text>
+ <circle cx="570" cy="100" r="25" fill="#0B6E59" opacity="0.15"/>
+ <circle cx="570" cy="100" r="15" fill="#0B6E59" opacity="0.3"/>
+ <text x="570" y="104" text-anchor="middle" fill="#073830" font-size="10">Face</text>
  <text x="570" y="148" text-anchor="middle" fill="#999" font-size="10">70-80% of photo</text>
  </svg>
  </div>
-
- <h2>Financial Documents</h2>
+ <h2 id="financial-documents">Financial Documents</h2>
  <p>Most visa applications require proof that you can financially support yourself during your stay:</p>
  <ul>
  <li><strong>Bank statements</strong> - Last 3-6 months showing regular income and sufficient balance</li>
@@ -395,22 +290,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Pay slips</strong> - Last 3-6 months matching bank statement deposits</li>
  <li><strong>Sponsorship letter</strong> - If someone else is funding your trip, include their bank statements and a signed sponsorship letter</li>
  </ul>
-
  <div class="info-box">
  <h4>How Much Money Do You Need?</h4>
  <p>Financial requirements vary by country. As a general rule, you should have sufficient funds to cover accommodation, meals, transportation, and emergency expenses for your entire stay. For example, Schengen visa applications typically require EUR 50-100 per day of stay depending on the country. The Schengen visa fee is EUR 90 for adults, EUR 45 for children aged 6-12, and free for children under 6.</p>
  </div>
-
- <h2>Travel and Accommodation Documents</h2>
+ <h2 id="travel-and-accommodation-documents">Travel and Accommodation Documents</h2>
  <ul>
  <li><strong>Round-trip flight itinerary</strong> - Confirmed flight reservation showing your entry and exit dates</li>
  <li><strong>Hotel bookings</strong> - Confirmed reservations for your entire stay. For multiple destinations, provide bookings for each location</li>
  <li><strong>Travel health insurance</strong> - Mandatory for Schengen (min EUR 30,000 coverage). Strongly recommended for all other destinations</li>
  <li><strong>Travel itinerary</strong> - Day-by-day plan of your trip including places you will visit</li>
  </ul>
-
- <h2>Additional Documents by Visa Type</h2>
- <table>
+ <h2 id="additional-documents-by-visa-type">Additional Documents by Visa Type</h2>
+ <div class="visa-table-wrapper"><table class="visa-table">
  <thead>
  <tr><th>Visa Type</th><th>Additional Documents Required</th></tr>
  </thead>
@@ -422,11 +314,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <tr><td>Visitor/Family Visa</td><td>Invitation letter from host, proof of relationship, host's residence permit/citizenship proof, host's financial documents</td></tr>
  <tr><td>Transit Visa</td><td>Confirmed onward ticket, visa for destination country (if required), proof of sufficient funds for transit</td></tr>
  </tbody>
- </table>
-
+ </table></div>
  <p>For country-specific document requirements, visit our <a href="/visa-requirements/">visa requirements page</a> for each destination.</p>
-
- <h2>Common Document Mistakes to Avoid</h2>
+ <h2 id="common-document-mistakes-to-avoid">Common Document Mistakes to Avoid</h2>
  <ul>
  <li><strong>Expired documents</strong> - Check passport validity, bank statement dates, and insurance coverage dates</li>
  <li><strong>Inconsistent information</strong> - Ensure names, dates, and other details match across all documents</li>
@@ -436,13 +326,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Insufficient funds</strong> - Bank statements showing a sudden large deposit without explanation may raise suspicion</li>
  <li><strong>Not enough blank passport pages</strong> - Some countries require up to 4 blank pages for visa stickers</li>
  </ul>
-
  <div class="info-box">
  <h4>Pro Tip: Document Organization</h4>
  <p>Organize your documents in the order specified by the embassy or visa application center. Use labeled dividers or sticky notes. Most visa officers appreciate well-organized applications that are easy to review. Upload digital copies in the correct format and file size as specified in the application portal.</p>
  </div>
-
- <h2>Digital vs Physical Documents in 2026</h2>
+ <h2 id="digital-vs-physical-documents-in-2026">Digital vs Physical Documents in 2026</h2>
  <p>In 2026, many countries have shifted to digital or hybrid application processes:</p>
  <ul>
  <li><strong>Fully digital:</strong> Some countries accept scanned documents uploaded to their portal (e.g., <a href="/visa-guide/australia-visa/">Australia</a>, <a href="/visa-guide/new-zealand-visa/">New Zealand</a>, UK eVisa)</li>
@@ -450,216 +338,160 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Biometrics:</strong> Most applications require in-person biometrics regardless of digital submission</li>
  </ul>
  <p>Always check the specific requirements of the country you are applying to. For guidance, visit our <a href="/visa-guide/">Visa Guide</a>.</p>
-
- <h2>Frequently Asked Questions</h2>
- <div class="faq-list" style="max-width:100%;">
+ <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+ <div class="faq-list">
  <div class="faq-item">
- <button class="faq-question">Can I submit photocopies instead of original documents?<span class="faq-icon">+</span></button>
+ <button type="button" class="faq-question">Can I submit photocopies instead of original documents?<span class="faq-icon" aria-hidden="true"><i class="bi bi-chevron-down"></i></span></button>
  <div class="faq-answer"><p>Most visa applications accept photocopies for submission, but you must bring original documents to the interview for verification. Some countries require notarized copies of specific documents.</p></div>
  </div>
  <div class="faq-item">
- <button class="faq-question">How recent should my bank statements be?<span class="faq-icon">+</span></button>
+ <button type="button" class="faq-question">How recent should my bank statements be?<span class="faq-icon" aria-hidden="true"><i class="bi bi-chevron-down"></i></span></button>
  <div class="faq-answer"><p>Bank statements should be from the last 3 to 6 months, with the most recent statement dated within 1-2 weeks of your application date. Some embassies may request statements going back 12 months for certain visa types.</p></div>
  </div>
  <div class="faq-item">
- <button class="faq-question">What if I don't have a fixed address or employment?<span class="faq-icon">+</span></button>
+ <button type="button" class="faq-question">What if I don't have a fixed address or employment?<span class="faq-icon" aria-hidden="true"><i class="bi bi-chevron-down"></i></span></button>
  <div class="faq-answer"><p>Self-employed applicants, freelancers, and retirees can provide alternative proof of funds such as investment portfolios, property deeds, pension statements, or a sponsor letter with supporting documents from a family member.</p></div>
  </div>
  </div>
-
  <p>For more details on Schengen visa applications, read our <a href="/blog/schengen-visa-complete-guide-2026/">complete Schengen visa guide</a> and the <a href="/blog/schengen-visa-bank-balance-guide/">bank balance requirements guide</a>. If you are planning a trip to India, check our <a href="/blog/india-e-visa-application-process/">India e-Visa guide</a>. For other popular destinations, see our <a href="/blog/thailand-visa-options-2026/">Thailand visa options</a>, <a href="/blog/uk-visa-processing-times-2026/">UK visa processing times</a>, and <a href="/blog/us-visa-interview-tips-2026/">US visa interview tips</a>. Also explore our <a href="/blog/henley-passport-index-2026/">Henley Passport Index 2026</a> to understand your passport's travel freedom.</p>
-
  <div class="cta-section">
  <h3>Need Help Preparing Your Visa Documents?</h3>
  <p>Our expert team can review your document package, identify gaps, and help ensure your application has the best chance of approval.</p>
- <p style="margin-top:20px;">
- <a href="/contact/" class="btn btn-primary">Get Free Assistance</a>
- <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_cW3T5Zup2-T_ud9ngisCWkwh3dVmQbuGdBS7Lb1c2r9bog/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-lg" style="background:var(--color-accent);color:var(--color-primary-dark);margin-left:10px;"><i class="bi bi-file-text"></i> Fill the form for details</a>
+ <p>
+ <a href="/contact/" class="n-btn n-btn-p">Get Free Assistance</a>
+ <a href="https://docs.google.com/forms/d/e/1FAIpQLSe_cW3T5Zup2-T_ud9ngisCWkwh3dVmQbuGdBS7Lb1c2r9bog/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="n-btn n-btn-p"><i class="bi bi-file-text"></i> Fill the form for details</a>
  </p>
  </div>
-
- <div class="share-buttons">
- <span style="font-weight:600;align-self:center;">Share this article:</span>
- <a href="https://www.facebook.com/sharer/sharer.php?u=https://myvisaassistance.com/blog/visa-document-checklist-2026" target="_blank" rel="noopener noreferrer" style="background:#1877F2;"><i class="bi bi-facebook"></i> Facebook</a>
- <a href="https://twitter.com/intent/tweet?text=Visa%20Document%20Checklist%202026&url=https://myvisaassistance.com/blog/visa-document-checklist-2026" target="_blank" rel="noopener noreferrer" style="background:#1DA1F2;"><i class="bi bi-twitter-x"></i> Twitter</a>
- </div>
-
  <div class="author-box">
  <div class="avatar">MV</div>
  <div>
  <strong>My Visa Assistance Team</strong>
- <p style="margin:5px 0 0;font-size:0.9rem;color:var(--color-text-light);">Our team of visa experts has been helping travellers navigate visa processes since 2021. We research and verify all information through official government sources.</p>
+ <p>Our team of visa experts has been helping travellers navigate visa processes since 2021. We research and verify all information through official government sources.</p>
  </div>
  </div>
-
- <p style="text-align:center;margin:2rem 0;">
- <a href="/blog/" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Back to Blog</a>
- <a href="/visa-requirements/" class="btn btn-outline" style="margin-left:10px;">All Visa Requirements</a>
+ <p>
+ <a href="/blog/" class="n-btn n-btn-o"><i class="bi bi-arrow-left"></i> Back to Blog</a>
+ <a href="/visa-requirements/" class="n-btn n-btn-o">All Visa Requirements</a>
  </p>
- </article>
-
- <footer class="footer" role="contentinfo">
+</article>
+<aside class="n-guide-side">
+<nav class="n-glance n-toc" aria-label="On this page">
+<div class="n-glance-hd">On this page</div>
+<ul>
+<li><a href="#core-documents-checklist">Core Documents Checklist</a></li>
+<li><a href="#financial-documents">Financial Documents</a></li>
+<li><a href="#travel-and-accommodation-documents">Travel and Accommodation Documents</a></li>
+<li><a href="#additional-documents-by-visa-type">Additional Documents by Visa Type</a></li>
+<li><a href="#common-document-mistakes-to-avoid">Common Document Mistakes to Avoid</a></li>
+<li><a href="#digital-vs-physical-documents-in-2026">Digital vs Physical Documents in 2026</a></li>
+<li><a href="#frequently-asked-questions">Common questions</a></li>
+</ul>
+</nav>
+<div class="n-glance n-side-help">
+<div class="n-glance-hd">Planning a trip?</div>
+<p>Ask a visa consultant which visa fits and what to prepare.</p>
+<div class="n-side-btns">
+<a href="/contact/" class="n-btn n-btn-p n-btn-block">Get a free consultation</a>
+<a href="/visa-guide/usa-visa/" class="n-btn n-btn-o n-btn-block">USA visa guide</a>
+</div>
+<div class="n-share"><span>Share</span>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://myvisaassistance.com/blog/visa-document-checklist-2026/" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://twitter.com/intent/tweet?text=Essential%20Visa%20Document%20Checklist%3A%20What%20You%20Need%20for%20a%20Successful%20Application&amp;url=https://myvisaassistance.com/blog/visa-document-checklist-2026/" target="_blank" rel="noopener noreferrer" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://myvisaassistance.com/blog/visa-document-checklist-2026/" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+<a href="https://wa.me/?text=https://myvisaassistance.com/blog/visa-document-checklist-2026/" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- shell:footer -->
+<footer class="s-ft">
 <div class="container">
-<div class="footer-grid">
-<div class="footer-about">
-<div class="footer-brand">
-<div class="logo-icon" aria-hidden="true">V</div>
-<span class="footer-brand-text">My Visa <span>Assistance</span></span>
+<div class="s-ft-top">
+<div class="s-ft-brand">
+<a href="/" class="s-logo"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<p>Visa guidance and application support for Indian travellers. A BTW Visa initiative.</p>
 </div>
- <p class="footer-initiative">A BTW Visa Initiative</p>
-<p class="footer-tagline">Your trusted partner for comprehensive visa information, requirements, and application support worldwide.</p>
+<ul class="s-ft-contact">
+<li><a href="tel:+918551805523"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></li>
+<li><a href="mailto:inquiry@myvisaassistance.com"><i class="bi bi-envelope" aria-hidden="true"></i> inquiry@myvisaassistance.com</a></li>
+<li><i class="bi bi-clock" aria-hidden="true"></i> Monday to Saturday, 9 am to 7 pm</li>
+</ul>
 </div>
-<div class="footer-col">
-<h4>Quick Links</h4>
-<ul>
-<li><a href="/">Home</a></li>
+<nav class="s-ft-cols" aria-label="Footer">
+<div><p class="s-ft-h">Visa guides</p><ul>
+<li><a href="/visa-guide/usa-visa/">US visa</a></li>
+<li><a href="/visa-guide/uk-visa/">UK visa</a></li>
+<li><a href="/visa-guide/canada-visa/">Canada visa</a></li>
+<li><a href="/visa-guide/australia-visa/">Australia visa</a></li>
+<li><a href="/visa-guide/schengen-visa/">Schengen visa</a></li>
+<li><a href="/visa-guide/india-visa/">India visa</a></li>
+<li><a href="/visa-guide/">All visa guides</a></li>
+</ul></div>
+<div><p class="s-ft-h">Get help</p><ul>
+<li><a href="/services/">All services</a></li>
+<li><a href="/services/visa-consultation/">Visa consultation</a></li>
+<li><a href="/services/application-review/">Application review</a></li>
+<li><a href="/services/end-to-end-visa-support/">End-to-end support</a></li>
+<li><a href="/contact/">Contact us</a></li>
+</ul></div>
+<div><p class="s-ft-h">Tools</p><ul>
+<li><a href="/visa-requirements/">Visa requirements</a></li>
+<li><a href="/visa-photo-requirements/">Photo requirements</a></li>
+<li><a href="/tracking-links/">Track an application</a></li>
+<li><a href="/embassy-address/">Embassy addresses</a></li>
+<li><a href="/passport-ranking/">Passport ranking</a></li>
+</ul></div>
+<div><p class="s-ft-h">Near you</p><ul>
+<li><a href="/visa-consultant-mumbai/">Mumbai</a></li>
+<li><a href="/visa-consultant-navi-mumbai/">Navi Mumbai</a></li>
+<li><a href="/visa-consultant-in-thane/">Thane</a></li>
+<li><a href="/visa-services-pune/">Pune</a></li>
+<li><a href="/visa-consultants-in-india/">All India</a></li>
+</ul></div>
+<div><p class="s-ft-h">Company</p><ul>
 <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
-<li><a href="/visa-guide/">Visa Guide</a></li>
-<li><a href="/visa-requirements/">Visa Requirements</a></li>
 <li><a href="/blog/">Blog</a></li>
-   <li><a href="/contact/">Contact</a></li>
-<li><a href="/embassy-address/">Embassy Address</a></li>
-<li><a href="/passport-ranking/">Passport Ranking</a></li>
-<li><a href="/upcoming-events/">Upcoming Events</a></li>
-<li><a href="/visa-services-pune/">Visa Services Pune</a></li>
-<li><a href="/visa-consultants-in-india/">Visa Consultants in India</a></li>
-<li><a href="/tracking-links/">Tracking Links</a></li>
-<li><a href="/visa-news/">Visa News</a></li>
-</ul>
+<li><a href="/visa-news/">Visa news</a></li>
+<li><a href="/upcoming-events/">Upcoming events</a></li>
+<li><a href="/privacy-policy/">Privacy policy</a></li>
+<li><a href="/terms-of-service/">Terms of service</a></li>
+</ul></div>
+</nav>
+<p class="s-ft-disc"><strong>Disclaimer:</strong> My Visa Assistance is a private visa information and assistance portal. We are not affiliated with any government agency, embassy, or consulate. We are not authorized representatives, immigration lawyers, or government officials. The information provided on this website is for general informational purposes only and should not be construed as legal or official advice. Visa policies, requirements, and fees are subject to change without notice. Always verify current requirements directly with the official embassy or consulate of your destination country.</p>
+<div class="s-ft-end">
+<span>&copy; <span id="currentYear">2026</span> My Visa Assistance. All rights reserved.</span>
+<div class="s-ft-social">
+<a href="https://facebook.com/myvisaassistance" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://twitter.com/myvisahelp" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+<a href="https://linkedin.com/company/myvisaassistance" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
 </div>
-<div class="footer-col">
-<h4>Top Countries</h4>
-<ul>
-<li><a href="/visa-guide/usa-visa/">US Visa</a></li>
-<li><a href="/visa-guide/uk-visa/">UK Visa</a></li>
-<li><a href="/visa-guide/canada-visa/">Canada Visa</a></li>
-<li><a href="/visa-guide/australia-visa/">Australia Visa</a></li>
-<li><a href="/visa-guide/india-visa/">India Visa</a></li>
-<li><a href="/visa-guide/schengen-visa/">Schengen Visa</a></li>
-</ul>
-</div>
-<div class="footer-col">
-<h4>Legal</h4>
-<ul>
-<li><a href="/privacy-policy/">Privacy Policy</a></li>
-<li><a href="/terms-of-service/">Terms &amp; Conditions</a></li>
-<li><a href="/contact/">Contact Us</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-divider"></div>
-<div class="footer-bottom">
-<span>&copy; 2026 My Visa Assistance. All rights reserved.</span>
-<span class="footer-bottom-links">
-<a href="/privacy-policy/">Privacy Policy</a> &middot;
-<a href="/terms-of-service/">Terms of Service</a>
-</span>
 </div>
 </div>
 </footer>
 
- <!-- Country Logos Scrolling Strip -->
- <div class="country-logos-strip" role="region" aria-label="Country flags">
- <div class="country-logos-track">
-  <a href="/visa-guide/usa-visa/" class="country-logo-item">USA</a>
-  <a href="/visa-guide/uk-visa/" class="country-logo-item">UK</a>
-  <a href="/visa-guide/canada-visa/" class="country-logo-item">Canada</a>
-  <a href="/visa-guide/australia-visa/" class="country-logo-item">Australia</a>
-  <a href="/visa-guide/schengen-visa/" class="country-logo-item">Schengen</a>
-  <a href="/visa-guide/india-visa/" class="country-logo-item">India</a>
-  <a href="/visa-guide/japan-visa/" class="country-logo-item">Japan</a>
-  <a href="/visa-guide/kazakhstan-visa/" class="country-logo-item">Kazakhstan</a>
-  <a href="/visa-guide/china-visa/" class="country-logo-item">China</a>
-  <a href="/visa-guide/thailand-visa/" class="country-logo-item">Thailand</a>
-  <a href="/visa-guide/uae-visa/" class="country-logo-item">UAE</a>
-  <a href="/visa-guide/singapore-visa/" class="country-logo-item">Singapore</a>
-  <a href="/visa-guide/malaysia-visa/" class="country-logo-item">Malaysia</a>
-  <a href="/visa-guide/germany-visa/" class="country-logo-item">Germany</a>
-  <a href="/visa-guide/france-visa/" class="country-logo-item">France</a>
-  <a href="/visa-guide/italy-visa/" class="country-logo-item">Italy</a>
-  <a href="/visa-guide/spain-visa/" class="country-logo-item">Spain</a>
-  <a href="/visa-guide/netherlands-visa/" class="country-logo-item">Netherlands</a>
-  <a href="/visa-guide/switzerland-visa/" class="country-logo-item">Switzerland</a>
-  <a href="/visa-guide/south-korea-visa/" class="country-logo-item">South Korea</a>
-  <a href="/visa-guide/turkey-visa/" class="country-logo-item">Turkey</a>
-  <a href="/visa-guide/new-zealand-visa/" class="country-logo-item">New Zealand</a>
-  <a href="/visa-guide/south-africa-visa/" class="country-logo-item">South Africa</a>
-  <a href="/visa-guide/brazil-visa/" class="country-logo-item">Brazil</a>
-  <a href="/visa-guide/egypt-visa/" class="country-logo-item">Egypt</a>
-  <a href="/visa-guide/russia-visa/" class="country-logo-item">Russia</a>
-  <a href="/visa-guide/indonesia-visa/" class="country-logo-item">Indonesia</a>
-  <a href="/visa-guide/vietnam-visa/" class="country-logo-item">Vietnam</a>
-  <a href="/visa-guide/philippines-visa/" class="country-logo-item">Philippines</a>
-  <a href="/visa-guide/albania-visa/" class="country-logo-item">Albania</a>
-  <a href="/visa-guide/algeria-visa/" class="country-logo-item">Algeria</a>
-  <a href="/visa-guide/andorra-visa/" class="country-logo-item">Andorra</a>
-  <a href="/visa-guide/angola-visa/" class="country-logo-item">Angola</a>
-  <a href="/visa-guide/antigua-and-barbuda-visa/" class="country-logo-item">Antigua</a>
-  <a href="/visa-guide/armenia-visa/" class="country-logo-item">Armenia</a>
-  <a href="/visa-guide/austria-visa/" class="country-logo-item">Austria</a>
-  <a href="/visa-guide/azerbaijan-visa/" class="country-logo-item">Azerbaijan</a>
-  <a href="/visa-guide/usa-visa/" class="country-logo-item">USA</a>
-  <a href="/visa-guide/uk-visa/" class="country-logo-item">UK</a>
-  <a href="/visa-guide/canada-visa/" class="country-logo-item">Canada</a>
-  <a href="/visa-guide/australia-visa/" class="country-logo-item">Australia</a>
-  <a href="/visa-guide/schengen-visa/" class="country-logo-item">Schengen</a>
-  <a href="/visa-guide/india-visa/" class="country-logo-item">India</a>
-  <a href="/visa-guide/japan-visa/" class="country-logo-item">Japan</a>
-  <a href="/visa-guide/kazakhstan-visa/" class="country-logo-item">Kazakhstan</a>
-  <a href="/visa-guide/china-visa/" class="country-logo-item">China</a>
-  <a href="/visa-guide/thailand-visa/" class="country-logo-item">Thailand</a>
-  <a href="/visa-guide/uae-visa/" class="country-logo-item">UAE</a>
-  <a href="/visa-guide/singapore-visa/" class="country-logo-item">Singapore</a>
-  <a href="/visa-guide/malaysia-visa/" class="country-logo-item">Malaysia</a>
-  <a href="/visa-guide/germany-visa/" class="country-logo-item">Germany</a>
-  <a href="/visa-guide/france-visa/" class="country-logo-item">France</a>
-  <a href="/visa-guide/italy-visa/" class="country-logo-item">Italy</a>
-  <a href="/visa-guide/spain-visa/" class="country-logo-item">Spain</a>
-  <a href="/visa-guide/netherlands-visa/" class="country-logo-item">Netherlands</a>
-  <a href="/visa-guide/switzerland-visa/" class="country-logo-item">Switzerland</a>
-  <a href="/visa-guide/south-korea-visa/" class="country-logo-item">South Korea</a>
-  <a href="/visa-guide/turkey-visa/" class="country-logo-item">Turkey</a>
-  <a href="/visa-guide/new-zealand-visa/" class="country-logo-item">New Zealand</a>
-  <a href="/visa-guide/south-africa-visa/" class="country-logo-item">South Africa</a>
-  <a href="/visa-guide/brazil-visa/" class="country-logo-item">Brazil</a>
-  <a href="/visa-guide/egypt-visa/" class="country-logo-item">Egypt</a>
-  <a href="/visa-guide/russia-visa/" class="country-logo-item">Russia</a>
-  <a href="/visa-guide/indonesia-visa/" class="country-logo-item">Indonesia</a>
-  <a href="/visa-guide/vietnam-visa/" class="country-logo-item">Vietnam</a>
-  <a href="/visa-guide/philippines-visa/" class="country-logo-item">Philippines</a>
-  <a href="/visa-guide/albania-visa/" class="country-logo-item">Albania</a>
-  <a href="/visa-guide/algeria-visa/" class="country-logo-item">Algeria</a>
-  <a href="/visa-guide/andorra-visa/" class="country-logo-item">Andorra</a>
-  <a href="/visa-guide/angola-visa/" class="country-logo-item">Angola</a>
-  <a href="/visa-guide/antigua-and-barbuda-visa/" class="country-logo-item">Antigua</a>
-  <a href="/visa-guide/armenia-visa/" class="country-logo-item">Armenia</a>
-  <a href="/visa-guide/austria-visa/" class="country-logo-item">Austria</a>
-  <a href="/visa-guide/azerbaijan-visa/" class="country-logo-item">Azerbaijan</a>
-  </div>
- <button class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
-
- <script src="/js/main.js" defer></script>
-<!--Start of Tawk.to Script-->
+<button type="button" class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+<!-- /shell:footer -->
+<script src="/js/main.js?v=20261212" defer></script>
+<!--Start of Tawk.to Script (loaded after first interaction or 6s)-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
+var loaded=false;
+function load(){
+if(loaded)return;loaded=true;
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
 s1.async=true;
 s1.src='https://embed.tawk.to/6a2cfd33d6a95f1c2c58c672/1jqvrq49a';
 s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
+}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});
+setTimeout(load,6000);
 })();
 </script>
 <!--End of Tawk.to Script-->
-
-<!-- WhatsApp Widget -->
-<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp">
-  <i class="bi bi-whatsapp"></i>
-</a>
-<style>
-.whatsapp-widget{position:fixed;bottom:36px;left:28px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;z-index:999;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .3s ease,box-shadow .3s ease;text-decoration:none;animation:waFadeIn .5s ease .5s both}.whatsapp-widget:hover{transform:scale(1.1);box-shadow:0 6px 24px rgba(37,211,102,.6);color:#fff}@keyframes waFadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@media(max-width:767px){.whatsapp-widget{width:48px;height:48px;font-size:1.4rem;bottom:20px;left:16px}}
-</style>
 </body>
 </html>

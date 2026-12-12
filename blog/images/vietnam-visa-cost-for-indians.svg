@@ -6,41 +6,41 @@
 
 .title{
 font:700 108px 'Segoe UI',Arial,sans-serif;
-fill:#031B30;
+fill:#073830;
 letter-spacing:-3px;
 }
 
 .kicker{
 font:700 22px 'Segoe UI',Arial,sans-serif;
 letter-spacing:5px;
-fill:#5057EA;
+fill:#0B6E59;
 }
 
 .subtitle{
 font:400 30px 'Segoe UI',Arial,sans-serif;
-fill:#64748B;
+fill:#577A71;
 }
 
 .stroke{
 font:700 150px 'Segoe UI',Arial,sans-serif;
 fill:none;
-stroke:#EEF2FF;
+stroke:#E0F7F1;
 stroke-width:2;
 }
 
 .number{
 font:700 80px 'Segoe UI',Arial,sans-serif;
-fill:#5057EA;
+fill:#0B6E59;
 }
 
 .heading{
 font:700 30px 'Segoe UI',Arial,sans-serif;
-fill:#031B30;
+fill:#073830;
 }
 
 .body{
 font:500 18px 'Segoe UI',Arial,sans-serif;
-fill:#64748B;
+fill:#577A71;
 }
 
 .panelTitle{
@@ -50,14 +50,14 @@ fill:#fff;
 
 .panelBody{
 font:500 24px 'Segoe UI',Arial,sans-serif;
-fill:#DDE4FF;
+fill:#BEEFE3;
 }
 
 </style>
 
 <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%">
-<stop offset="0%" stop-color="#5057EA"/>
-<stop offset="100%" stop-color="#303CD4"/>
+<stop offset="0%" stop-color="#0B6E59"/>
+<stop offset="100%" stop-color="#175D4C"/>
 </linearGradient>
 
 </defs>
@@ -130,7 +130,7 @@ x="1500"
 y="300"
 font-size="220"
 font-weight="700"
-fill="#A5D549">
+fill="#FFB81C">
 ₫
 </text>
 
@@ -155,7 +155,7 @@ x="1410"
 y="550"
 width="180"
 height="4"
-fill="#A5D549"/>
+fill="#FFB81C"/>
 
 <!-- List -->
 
@@ -195,7 +195,7 @@ y="955"
 width="250"
 height="48"
 rx="24"
-fill="#E86020"/>
+fill="#C97A00"/>
 
 <text
 x="1472"

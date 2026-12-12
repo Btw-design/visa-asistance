@@ -1,122 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <style>:root{--color-white:#ffffff;--color-primary: #031B30;--color-primary-light: #0a2a4a;--color-primary-dark: #021221;
-  --color-secondary: #E86020;--color-accent:#5057EA;--color-accent-light:#6b72ee;--color-accent-dark:#3a41c8;
-  --color-accent-alt: #A5D549;
-  --color-accent-alt-light: #bae56a;
-  --color-accent-alt-dark: #8cba30;--color-accent-alt:#A5D549;--color-accent-alt-light:#bae56a;--color-accent-alt-dark:#8cba30;--color-success:#10b981;--color-warning:#f59e0b;--color-error:#ef4444;--color-text:#1f2937;--color-text-light:#6b7280;--color-text-muted:#9ca3af;--color-bg:#ffffff;--color-bg-alt:#f8fafc;--color-bg-warm:#fafbf5;--color-bg-card:#ffffff;--color-bg-dark: #031B30;--color-border:#e5e7eb;--color-border-light:#f3f4f6;--font-primary:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--font-heading:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--max-width:1200px;--header-height:72px;--radius-sm:6px;--radius:10px;--radius-lg:16px;--radius-xl:24px;--radius-full:9999px;--shadow-sm:0 1px 2px rgba(0,0,0,0.04),0 1px 3px rgba(0,0,0,0.06);--shadow-md:0 4px 6px rgba(0,0,0,0.04),0 10px 15px rgba(0,0,0,0.05);--shadow-lg:0 10px 25px rgba(0,0,0,0.06),0 20px 40px rgba(0,0,0,0.04);--shadow-xl:0 25px 50px rgba(0,0,0,0.08);--transition:all 0.2s ease;--transition-slow:all 0.35s cubic-bezier(0.4,0,0.2,1)}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
-body{font-family:var(--font-primary);color:var(--color-text);background-color:var(--color-bg);line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:break-word}
-a{color:var(--color-primary-light);text-decoration:none;transition:var(--transition)}
-a:hover{color:var(--color-accent)}
-ul{list-style:none}
-h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--color-primary);line-height:1.3;margin-bottom:0.5em;font-weight:700}
-h1{font-size:clamp(1.75rem,4vw,3rem);letter-spacing:-0.02em}
-h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-0.01em}
-h3{font-size:clamp(1.15rem,2vw,1.4rem)}
-p{margin-bottom:1rem;color:var(--color-text)}
-img{max-width:100%;height:auto;display:block}
-.container{width:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 28px;font-family:var(--font-primary);font-size:1rem;font-weight:600;border:none;border-radius:var(--radius);cursor:pointer;transition:var(--transition-slow);text-decoration:none;line-height:1.4;white-space:nowrap}
-.btn-primary{background:var(--color-accent);color:var(--color-primary-dark);box-shadow:0 4px 14px rgba(80, 87, 234,0.35)}
-.btn-primary:hover{background:var(--color-accent-dark);color:var(--color-white);transform:translateY(-2px);box-shadow:0 6px 20px rgba(80, 87, 234,0.45)}
-.btn-outline{background:transparent;color:var(--color-primary);border:2px solid var(--color-primary)}
-.btn-outline:hover{background:var(--color-primary);color:var(--color-white);transform:translateY(-2px)}
-.btn-outline-white{background:transparent;color:var(--color-white);border:2px solid rgba(255,255,255,0.4)}
-.btn-outline-white:hover{background:rgba(255,255,255,0.1);border-color:var(--color-white);color:var(--color-white);transform:translateY(-2px)}
-.btn-lg{padding:16px 36px;font-size:1.1rem}
-.btn-white{background:var(--color-white);color:var(--color-primary)}
-.btn-white:hover{background:var(--color-bg-alt);color:var(--color-primary);transform:translateY(-2px)}
-.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);height:var(--header-height);transition:var(--transition-slow);border-bottom:1px solid transparent}
-.header.scrolled{border-bottom-color:var(--color-border-light);box-shadow:0 1px 8px rgba(0,0,0,0.06)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:var(--max-width);margin:0 auto;padding:0 24px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-heading);font-size:1.35rem;font-weight:800;color:var(--color-primary);text-decoration:none;flex-shrink:0}
-.logo span{color:var(--color-accent)}
-.nav{display:flex;align-items:center;gap:12px}
-.nav-list{display:flex;align-items:center;gap:4px}
-.nav-list a{font-size:0.925rem;font-weight:500;color:var(--color-text);padding:8px 16px;border-radius:var(--radius-sm);transition:var(--transition)}
-.nav-list a:hover{color:var(--color-primary);background:var(--color-bg-alt)}
-.nav-list a.active{color:var(--color-primary);font-weight:600;background:rgba(3, 27, 48,0.06)}
-.nav-cta .btn{padding:9px 20px;font-size:0.875rem;border-radius:var(--radius-sm)}
-.menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;border-radius:var(--radius-sm)}
-.menu-toggle span{display:block;width:24px;height:2px;background:var(--color-primary);transition:var(--transition-slow);border-radius:2px;transform-origin:center}
-.menu-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
-.menu-toggle.active span:nth-child(2){opacity:0;transform:translateX(-8px)}
-.menu-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
-.nav-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:998;opacity:0;transition:opacity 0.35s ease}
-.nav-overlay.open{opacity:1}
-.hero{padding:140px 0 80px;background:linear-gradient(135deg,#031B30,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden;min-height:85vh;display:flex;align-items:center}
-.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:70%;height:150%;background:radial-gradient(ellipse,rgba(80, 87, 234,0.12),transparent 70%);pointer-events:none}
-.hero-content h1{color:var(--color-white);font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-0.02em;line-height:1.15}
-.hero-subtitle{font-size:1.2rem;color:rgba(255,255,255,0.85);margin-bottom:1.5rem;max-width:540px;font-weight:400}
-.hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:2rem}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:rgba(255,255,255,0.9);background:rgba(255,255,255,0.1);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:6px 14px;border-radius:var(--radius-full);border:1px solid rgba(255,255,255,0.12)}
-.hero-badge i,.hero-badge svg{color:var(--color-accent)}
-.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
-.hero-trust{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:40px;padding-top:30px;border-top:1px solid rgba(255,255,255,0.1)}
-.hero-trust-num{font-size:1.8rem;font-weight:800;color:var(--color-accent);letter-spacing:-0.02em}
-.hero-trust-label{font-size:0.85rem;color:rgba(255,255,255,0.7)}
-.hero-form{background:var(--color-white);border-radius:var(--radius-lg);padding:35px;box-shadow:var(--shadow-xl)}
-.hero-form h3{color:var(--color-primary);font-size:1.25rem}
-.hero-form p{color:var(--color-text-light);font-size:0.9rem;margin-bottom:1.2rem}
-.breadcrumbs{padding:14px 0;font-size:0.85rem;color:var(--color-text-light);background:var(--color-bg-alt);border-bottom:1px solid var(--color-border-light)}
-.breadcrumbs a{color:var(--color-primary-light)}
-.breadcrumbs .separator{margin:0 8px;color:var(--color-text-muted)}
-.page-header{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);text-align:center;position:relative;overflow:hidden}
-.page-header h1{color:var(--color-white);letter-spacing:-0.02em}
-.page-header p{color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:600px;margin:0 auto}
-.section{padding:80px 0}
-.section-alt{background:var(--color-bg-alt)}
-.section-heading{text-align:center;max-width:700px;margin:0 auto 50px}
-.section-heading h2::after{content:'';display:block;width:60px;height:3px;background:var(--color-accent);border-radius:2px;margin:12px auto 0}
-.section-heading p{color:var(--color-text-light);font-size:1.1rem}
-.footer{background:var(--color-bg-dark);color:rgba(255,255,255,0.85);padding:64px 0 0;position:relative}
-.footer::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--color-accent),var(--color-accent-light),var(--color-accent))}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:40px}
-.scroll-top{position:fixed;bottom:calc(36px + env(safe-area-inset-bottom,0px));right:calc(28px + env(safe-area-inset-right,0px));width:44px;height:44px;background:var(--color-primary);color:var(--color-white);border:none;border-radius:50%;font-size:1.2rem;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;z-index:999;cursor:pointer;transition:var(--transition-slow);box-shadow:0 4px 12px rgba(3, 27, 48,0.3)}
-.scroll-top.visible{opacity:1;visibility:visible}
-.scroll-top:hover{background:var(--color-accent);color:var(--color-primary-dark);transform:translateY(-3px)}
-.country-hero{padding:130px 0 50px;background:linear-gradient(135deg,#031B30,#031B30);color:var(--color-white);position:relative;overflow:hidden}
-.country-hero h1{color:var(--color-white);font-size:clamp(1.6rem,3.5vw,2.6rem);letter-spacing:-0.02em}
-.country-hero p{color:rgba(255,255,255,0.8);font-size:1.05rem;max-width:650px}
-.country-hero .breadcrumb{display:flex;flex-wrap:wrap;gap:8px;font-size:0.85rem;margin-bottom:1rem;color:rgba(255,255,255,0.6)}
-.country-hero .breadcrumb a{color:rgba(255,255,255,0.7)}
-.country-hero .breadcrumb a:hover{color:var(--color-accent)}
-body.menu-open{overflow:hidden}
-.text-center{text-align:center}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:991px){.hero{min-height:auto;padding:120px 0 60px}.hero-grid{grid-template-columns:1fr;gap:40px}.hero-content{text-align:center}.hero-content .hero-subtitle{margin-left:auto;margin-right:auto}.hero-badges{justify-content:center}.hero-buttons{justify-content:center}.hero-trust{gap:24px}.footer-grid{grid-template-columns:1fr 1fr;gap:32px}.page-header{padding:110px 0 40px}.page-header h1{font-size:2rem}.country-hero{padding:110px 0 45px}.country-hero h1{font-size:1.8rem}}
-@media(max-width:767px){.menu-toggle{display:flex}.nav-overlay{display:block;pointer-events:none}.nav-overlay.open{pointer-events:auto}.nav-list{display:flex;flex-direction:column;position:fixed;top:0;right:0;width:280px;height:100vh;height:100dvh;background:var(--color-white);padding:calc(var(--header-height) + 20px) 24px 30px;z-index:999;overflow-y:auto;transform:translateX(100%);transition:transform 0.35s cubic-bezier(0.4,0,0.2,1)}.nav-list.open{transform:translateX(0)}.nav-list a{padding:14px 0;border-bottom:1px solid var(--color-border-light);width:100%;font-size:1rem}.nav-list a:last-child{border-bottom:none}.nav-list a::after{display:none}.nav-cta{display:block;margin-top:16px;padding-top:16px;border-top:1px solid var(--color-border-light)}.nav-cta .btn{width:100%;text-align:center}.menu-toggle{z-index:1001}body.menu-open{overflow:hidden}.hero{padding:100px 0 50px}.hero-content h1{font-size:clamp(1.6rem,5vw,2rem)}.hero-subtitle{font-size:1rem}.hero-badge{font-size:0.78rem;padding:5px 12px}.hero-buttons .btn-lg{padding:14px 24px;font-size:1rem}.hero-form{padding:24px}.hero-trust{gap:16px;margin-top:28px;padding-top:20px}.hero-trust-num{font-size:1.5rem}.hero-trust-label{font-size:0.8rem}.section{padding:50px 0}.section-heading{margin-bottom:32px}.section-heading h2{font-size:1.5rem}.section-heading p{font-size:0.95rem}.page-header{padding:100px 0 35px}.page-header h1{font-size:1.5rem}.page-header p{font-size:0.95rem}.country-hero{padding:100px 0 35px}.country-hero h1{font-size:1.4rem}.country-hero p{font-size:0.95rem}.breadcrumbs{font-size:0.8rem;padding:12px 0}.container{padding:0 18px}.footer{padding:48px 0 0}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{flex-direction:column;gap:12px;text-align:center}.scroll-top{width:40px;height:40px;font-size:1rem;bottom:20px;right:16px}.hero-buttons{flex-direction:column}.hero-buttons .btn{width:100%}}
-@media(max-width:420px){.container{padding:0 14px}:root{--header-height:64px}.logo{font-size:1.1rem}.hero{padding:90px 0 40px}.hero-content h1{font-size:1.4rem}.section{padding:36px 0}.page-header{padding:90px 0 30px}.page-header h1{font-size:1.3rem}.country-hero h1{font-size:1.25rem}.nav-list{width:100%}}
-</style><style>.bi{display:inline-block;min-width:1em;min-height:1em;vertical-align:-.125em}</style>
-
- <meta http-equiv="X-UA-Compatible" content="IE=edge">
- <link rel="preconnect" href="https://cdn.jsdelivr.net">
- <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://embed.tawk.to">
-  <link rel="dns-prefetch" href="https://embed.tawk.to">
-  <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Singapore Tourist Visa 2026: Process, Fees &amp; Requirements</title>
- <meta name="description" content="How to apply for a Singapore tourist visa in 2026: application process, required documents, eligibility, fees, processing time and Form 14A.">
- <meta name="keywords" content="Singapore tourist visa, Singapore visa application, Singapore visa for Indians, Singapore visa process 2026, Form 14A, Singapore visa fees, Singapore visa requirements, how to apply Singapore visa">
- <meta name="robots" content="index, follow">
- <meta name="author" content="My Visa Assistance Team">
- <meta property="og:type" content="article">
- <meta property="og:url" content="https://myvisaassistance.com/blog/singapore-tourist-visa/">
- <meta property="og:title" content="How to Apply for a Singapore Tourist Visa 2026: Process, Fees & Requirements">
- <meta property="og:description" content="Complete guide on how to apply for a Singapore Tourist Visa in 2026. Includes step-by-step process, required documents, fees, processing time, and Form 14A download.">
- <meta property="og:image" content="https://myvisaassistance.com/blog/images/singapore-tourist-visa.svg">
- <meta property="article:published_time" content="2026-06-30">
- <meta name="twitter:card" content="summary_large_image">
-
- <!-- Article Schema -->
- <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Tourist Visa 2026: Process, Fees &amp; Requirements</title>
+<meta name="description" content="How to apply for a Singapore tourist visa in 2026: application process, required documents, eligibility, fees, processing time and Form 14A.">
+<meta name="keywords" content="Singapore tourist visa, Singapore visa application, Singapore visa for Indians, Singapore visa process 2026, Form 14A, Singapore visa fees, Singapore visa requirements, how to apply Singapore visa">
+<meta name="robots" content="index, follow">
+<meta name="author" content="My Visa Assistance Team">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://myvisaassistance.com/blog/singapore-tourist-visa/">
+<meta property="og:title" content="How to Apply for a Singapore Tourist Visa 2026: Process, Fees & Requirements">
+<meta property="og:description" content="Complete guide on how to apply for a Singapore Tourist Visa in 2026. Includes step-by-step process, required documents, fees, processing time, and Form 14A download.">
+<meta property="og:image" content="https://myvisaassistance.com/blog/images/singapore-tourist-visa.svg">
+<meta property="article:published_time" content="2026-06-30">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B4A3F">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="canonical" href="https://myvisaassistance.com/blog/singapore-tourist-visa/">
+<!-- shell:head -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="/fonts/bi.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=1">
+<link rel="stylesheet" href="/css/icons.css?v=2">
+<!-- /shell:head -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MQQTWDVD');</script>
+<script type="application/ld+json">
  {
  "@context": "https://schema.org",
  "@type": "Article",
@@ -129,69 +46,7 @@ body.menu-open{overflow:hidden}
  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://myvisaassistance.com/blog/singapore-tourist-visa/" }
  }
  </script>
-
- <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-   <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
- <link rel="canonical" href="https://myvisaassistance.com/blog/singapore-tourist-visa/">
- <style>
- .blog-content { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
- .blog-content h2 { margin-top: 1.8em; border-bottom: 2px solid var(--color-accent); padding-bottom: 0.3em; }
- .blog-content h3 { margin-top: 1.5em; }
- .blog-content p, .blog-content li { line-height: 1.8; }
- .blog-content ul, .blog-content ol { margin-bottom: 1.2rem; padding-left: 20px; }
- .blog-content ul li { list-style: disc; margin-bottom: 0.4rem; }
- .blog-content ol li { list-style: decimal; margin-bottom: 0.4rem; }
- .blog-content .info-box { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); padding: 20px 25px; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
- .blog-content .info-box h4 { color: var(--color-primary); margin-bottom: 0.3em; }
- .blog-content table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; }
- .blog-content th, .blog-content td { padding: 12px 15px; border: 1px solid var(--color-border); text-align: left; }
- .blog-content th { background: var(--color-primary); color: var(--color-white); }
- .blog-content tr:nth-child(even) td { background: var(--color-bg-alt); }
- .blog-content .blog-meta { display: flex; gap: 20px; color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
- .blog-content .blog-meta span { display: flex; align-items: center; gap: 5px; }
- .blog-content .infographic { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: 12px; padding: 30px; margin: 2rem 0; text-align: center; }
- .blog-content .infographic svg { max-width: 100%; height: auto; }
- .blog-content .author-box { display: flex; gap: 20px; align-items: center; background: var(--color-bg-alt); padding: 25px; border-radius: 12px; margin: 2rem 0; }
- .blog-content .author-box .avatar { width: 60px; height: 60px; border-radius: 50%; background: var(--color-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; flex-shrink: 0; }
- .blog-content .share-buttons { display: flex; gap: 10px; margin: 2rem 0; flex-wrap: wrap; }
- .blog-content .share-buttons a { padding: 10px 20px; border-radius: 6px; color: white; text-decoration: none; font-size: 0.9rem; }
- .blog-content .cta-section { background: var(--color-primary); color: white; padding: 30px; border-radius: 12px; text-align: center; margin: 2rem 0; }
- .blog-content .cta-section h3 { color: white; margin-bottom: 0.5em; }
- .blog-content .cta-section p { color: rgba(255,255,255,0.85); }
- .blog-content .ref-list { background: var(--color-bg-warm); border: 1px solid var(--color-border); border-radius: 8px; padding: 20px 25px; margin: 1.5rem 0; }
- .blog-content .ref-list h4 { color: var(--color-primary); margin-bottom: 0.8em; }
- .blog-content .ref-list ol { margin-bottom: 0; }
- .blog-content .ref-list ol li { list-style: decimal; margin-bottom: 0.5rem; }
- .blog-content .ref-list a { word-break: break-all; }
- .blog-content .featured-image { margin: 0 0 2rem 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--color-border); }
- .blog-content .featured-image svg { display: block; width: 100%; height: auto; }
- .blog-content .download-box { background: linear-gradient(135deg, #f0fdf4, #ecfdf5); border: 2px solid var(--color-accent); border-radius: 12px; padding: 28px 30px; margin: 2rem 0; text-align: center; }
- .blog-content .download-box h4 { color: var(--color-primary); font-size: 1.2rem; margin-bottom: 0.5em; }
- .blog-content .download-box p { color: var(--color-text-light); font-size: 0.95rem; margin-bottom: 1rem; }
- .blog-content .download-box .btn-download { display: inline-flex; align-items: center; gap: 8px; background: var(--color-primary); color: white; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 1rem; transition: var(--transition); text-decoration: none; }
- .blog-content .download-box .btn-download:hover { background: var(--color-primary-dark); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(3, 27, 48,0.3); }
- .blog-content .step-card { background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: 10px; padding: 20px 24px; margin: 1rem 0; display: flex; gap: 16px; align-items: flex-start; }
- .blog-content .step-card .step-num { flex-shrink: 0; width: 36px; height: 36px; background: var(--color-accent); color: var(--color-primary-dark); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1rem; }
- .blog-content .step-card .step-content { flex: 1; }
- .blog-content .step-card .step-content h4 { margin-bottom: 0.3em; font-size: 1.05rem; }
- .blog-content .step-card .step-content p { margin-bottom: 0; font-size: 0.95rem; }
- .blog-content .tip-box { background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #f59e0b; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 1rem 0; }
- .blog-content .tip-box strong { color: #92400e; }
- .blog-content .warning-box { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 1rem 0; }
- .blog-content .warning-box strong { color: #991b1b; }
- </style>
-
- <link rel="stylesheet" href="/css/style.css">
- <link rel="stylesheet" href="/css/icons.css?v=2">
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-MQQTWDVD');</script>
-<!-- End Google Tag Manager -->
-  <!-- Breadcrumb Schema -->
-  <script type="application/ld+json">
+<script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -214,81 +69,116 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   </script>
 </head>
-<body>
-
-<style>#page-loader{position:fixed;inset:0;z-index:999999;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .4s ease,visibility .4s ease}#page-loader.hidden{opacity:0;visibility:hidden;pointer-events:none}#page-loader svg{width:90%;max-width:480px;height:auto}@media(max-width:480px){#page-loader svg{max-width:300px}}</style>
-<div id="page-loader" aria-hidden="true">
-<svg viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ldrGrad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#031B30"/><stop offset="50%" stop-color="#5057EA"/><stop offset="100%" stop-color="#031B30"/></linearGradient></defs><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="800" fill="url(#ldrGrad)">MY VISA ASSISTANCE</text><rect x="220" y="100" width="160" height="4" rx="2" fill="#E5E7EB"/><rect x="220" y="100" width="40" height="4" rx="2" fill="#5057EA"><animate attributeName="x" values="220;340;220" dur="1.5s" repeatCount="indefinite"/></rect></svg>
+<body class="nx">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+<!-- shell:header -->
+<a class="s-skip" href="#main">Skip to content</a>
+<header class="s-hd" id="siteHeader">
+<div class="s-hd-in">
+<a href="/" class="s-logo" aria-label="My Visa Assistance home"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<nav class="s-nav" id="siteNav" aria-label="Main navigation">
+<ul class="s-menu">
+<li class="s-has" data-nav="guides"><button type="button" class="s-top" aria-expanded="false" aria-controls="navGuides">Visa guides <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel s-panel-wide" id="navGuides">
+<div class="s-panel-col"><p class="s-panel-h">Popular countries</p>
+<ul class="s-flags">
+<li><a href="/visa-guide/usa-visa/"><img src="/images/flags/us.svg" alt="" width="24" height="18" loading="lazy">United States</a></li>
+<li><a href="/visa-guide/uk-visa/"><img src="/images/flags/gb.svg" alt="" width="24" height="18" loading="lazy">United Kingdom</a></li>
+<li><a href="/visa-guide/schengen-visa/"><img src="/images/flags/eu.svg" alt="" width="24" height="18" loading="lazy">Schengen Area</a></li>
+<li><a href="/visa-guide/canada-visa/"><img src="/images/flags/ca.svg" alt="" width="24" height="18" loading="lazy">Canada</a></li>
+<li><a href="/visa-guide/australia-visa/"><img src="/images/flags/au.svg" alt="" width="24" height="18" loading="lazy">Australia</a></li>
+<li><a href="/visa-guide/uae-visa/"><img src="/images/flags/ae.svg" alt="" width="24" height="18" loading="lazy">UAE (Dubai)</a></li>
+<li><a href="/visa-guide/japan-visa/"><img src="/images/flags/jp.svg" alt="" width="24" height="18" loading="lazy">Japan</a></li>
+<li><a href="/visa-guide/singapore-visa/"><img src="/images/flags/sg.svg" alt="" width="24" height="18" loading="lazy">Singapore</a></li>
+</ul></div>
+<div class="s-panel-col"><p class="s-panel-h">Browse everything</p>
+<ul>
+<li><a href="/visa-guide/"><b>All country guides</b><span>Fees, documents and steps for 90+ countries</span></a></li>
+<li><a href="/visa-requirements/"><b>Visa requirements</b><span>Document lists, country by country</span></a></li>
+<li><a href="/visa-guide/#work-visas"><b>Work visa guides</b><span>Employment routes for 12 countries</span></a></li>
+</ul></div>
+</div></li>
+<li class="s-has" data-nav="services"><button type="button" class="s-top" aria-expanded="false" aria-controls="navServices">Services <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navServices">
+<ul>
+<li><a href="/services/visa-consultation/"><b>Visa consultation</b><span>Find the right visa before you pay</span></a></li>
+<li><a href="/services/visa-documentation/"><b>Documentation</b><span>Checklist, cover letter and itinerary</span></a></li>
+<li><a href="/services/visa-application-assistance/"><b>Application assistance</b><span>Help with the form and your file</span></a></li>
+<li><a href="/services/visa-appointment-assistance/"><b>Appointment assistance</b><span>Booking, biometrics and interviews</span></a></li>
+<li><a href="/services/application-review/"><b>Application review</b><span>A second look before you submit</span></a></li>
+<li><a href="/services/end-to-end-visa-support/"><b>End-to-end support</b><span>One consultant from start to decision</span></a></li>
+</ul>
+<a class="s-panel-all" href="/services/">All services</a>
+</div></li>
+<li class="s-has" data-nav="tools"><button type="button" class="s-top" aria-expanded="false" aria-controls="navTools">Tools <i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+<div class="s-panel" id="navTools">
+<ul>
+<li><a href="/visa-photo-requirements/"><b>Photo requirements</b><span>Size and background by country</span></a></li>
+<li><a href="/tracking-links/"><b>Track an application</b><span>Official tracking portals</span></a></li>
+<li><a href="/embassy-address/"><b>Embassy addresses</b><span>Missions and visa centres</span></a></li>
+<li><a href="/passport-ranking/"><b>Passport ranking</b><span>Compare visa-free access</span></a></li>
+<li><a href="/visa-news/"><b>Visa news</b><span>Policy changes and closures</span></a></li>
+<li><a href="/upcoming-events/"><b>Upcoming events</b><span>Plan a visa around an event</span></a></li>
+</ul>
+</div></li>
+<li data-nav="blog"><a class="s-top" href="/blog/">Blog</a></li>
+<li data-nav="about"><a class="s-top" href="/about/">About</a></li>
+<li data-nav="contact"><a class="s-top" href="/contact/">Contact</a></li>
+</ul>
+<div class="s-nav-ft"><a href="/contact/" class="n-btn n-btn-p">Get a free consultation</a><a href="tel:+918551805523" class="n-btn n-btn-o"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></div>
+</nav>
+<div class="s-hd-cta"><a href="tel:+918551805523" class="s-tel"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a><a href="/contact/" class="n-btn n-btn-p n-btn-sm">Free consultation</a></div>
+<button type="button" class="s-burger" id="navToggle" aria-expanded="false" aria-controls="siteNav"><span class="s-burger-b" aria-hidden="true"></span><span class="s-burger-t">Menu</span></button>
 </div>
-<script>(function(){var l=document.getElementById('page-loader');function h(){if(l){l.classList.add('hidden');setTimeout(function(){l.style.display='none'},500)}}if(document.readyState!=='loading'){h()}else{document.addEventListener('DOMContentLoaded',h)}})()</script>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQQTWDVD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
- <header class="header" role="banner">
- <div class="header-inner">
- <a href="/" class="logo"><i class="bi bi-airplane" aria-hidden="true" style="margin-right:6px;"></i>My Visa <span>Assistance</span></a>
- <button class="menu-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
- <nav class="nav" role="navigation" aria-label="Main navigation">
- <ul class="nav-list">
- <li><a href="/">Home</a></li>
- <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
- <li><a href="/visa-guide/">Visa Guide</a></li>
- <li><a href="/visa-requirements/">Visa Requirements</a></li>
- <li><a href="/blog/" class="active">Blog</a></li>
- <li><a href="/contact/">Contact</a></li>
- </ul>
- </nav>
- </div>
- </header>
-
- <nav class="breadcrumbs" aria-label="Breadcrumb">
- <div class="container">
- <a href="/">Home</a><span class="separator">/</span>
- <a href="/blog/">Blog</a><span class="separator">/</span>
- <span>Singapore Tourist Visa Guide</span>
- </div>
- </nav>
-
- <article class="blog-content">
- <h1>How to Apply for a Singapore Tourist Visa 2026: Process, Fees &amp; Requirements</h1>
-
- <div class="blog-meta">
- <span><i class="bi bi-calendar3"></i> Published: June 30, 2026</span>
- <span><i class="bi bi-clock"></i> 15 min read</span>
- <span><i class="bi bi-person"></i> By My Visa Assistance Team</span>
- </div>
-
- <!-- Featured Image -->
- <div class="featured-image">
+</header>
+<!-- /shell:header -->
+<div class="n-progress" id="readingProgress" aria-hidden="true"></div>
+<main class="n-guide" id="main">
+<section class="n-phero" aria-labelledby="postTitle">
+<div class="container"><div class="n-post-hero">
+<nav class="n-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><i class="bi bi-chevron-right" aria-hidden="true"></i><a href="/blog/">Blog</a><i class="bi bi-chevron-right" aria-hidden="true"></i><span aria-current="page">Singapore Tourist Visa Guide</span></nav>
+<h1 id="postTitle">How to Apply for a Singapore Tourist Visa 2026: Process, Fees &amp; Requirements</h1>
+<div class="n-bmeta"><span>Published: June 30, 2026</span><span class="sep"></span><span>15 min read</span><span class="sep"></span><span>By My Visa Assistance Team</span></div>
+</div></div>
+</section>
+<div class="container n-guide-grid">
+<nav class="n-toc-m" aria-label="On this page (mobile)"><ul>
+<li><a href="#executive-summary">Executive Summary</a></li>
+<li><a href="#general-entry-requirements">General Entry Requirements</a></li>
+<li><a href="#visa-exemption-vs-requirement">Visa Exemption vs. Requirement</a></li>
+<li><a href="#application-routes-procedures">Application Routes &amp; Procedures</a></li>
+<li><a href="#application-process-step-by-step">Application Process Step-by-Step</a></li>
+<li><a href="#required-supporting-documents">Required Supporting Documents</a></li>
+<li><a href="#cover-letter-template">Cover Letter Template</a></li>
+<li><a href="#fees-processing-and-validity">Fees, Processing, and Validity</a></li>
+<li><a href="#processing-timelines">Processing Timelines</a></li>
+<li><a href="#common-refusal-reasons-tips">Common Refusal Reasons &amp; Tips</a></li>
+<li><a href="#recent-policy-changes-2023-2026">Recent Policy Changes (2023–2026)</a></li>
+<li><a href="#travel-tips-for-singapore">Travel Tips for Singapore</a></li>
+<li><a href="#special-categories">Special Categories</a></li>
+<li><a href="#frequently-asked-questions">Common questions</a></li>
+<li><a href="#comparison-of-entry-routes">Comparison of Entry Routes</a></li>
+<li><a href="#appendix-bank-statement-explanation-template">Appendix</a></li>
+<li><a href="#conclusion">Conclusion</a></li>
+</ul></nav>
+<article class="n-art" id="article">
+<div class="featured-image">
  <img src="/blog/images/singapore-tourist-visa.svg" alt="How to Apply for a Singapore Tourist Visa - Complete Guide 2026" width="1200" height="630" loading="eager">
  </div>
-
  <p>Singapore, the Lion City, is one of Asia's most dynamic travel destinations. Whether you're visiting for tourism, business, or transit, understanding Singapore's entry requirements is essential for a smooth journey. This comprehensive guide covers everything you need to know about the Singapore tourist visa process in 2026, including general entry rules, visa exemption policies, application routes, required documents, fees, processing times, and practical travel tips.</p>
-
- <h2>Executive Summary</h2>
+ <h2 id="executive-summary">Executive Summary</h2>
  <p>Singapore entry requires a valid passport (≥6 months validity) and an <strong>SG Arrival Card</strong> (submitted online within 3 days before arrival). Visa-exempt nationals (e.g. US, EU, AUS, NZ, UK, Japan, South Korea, etc.) may visit visa-free for up to 30–90 days. Citizens of visa-required countries must obtain an entry visa in advance. Visa applications can be submitted online via ICA's e-Service (SAVE) by a Singapore local contact (with SingPass ID) for a <strong>SGD 30 fee</strong>, or through authorised visa centres (e.g. VFS Global or diplomatic missions) where additional service fees apply. Processing typically takes <strong>3–8 working days</strong>. Upon arrival, immigration officers issue a Visit Pass (valid for the authorised stay, not tied to visa validity). Visitors must show onward tickets, sufficient funds, and (if applicable) visas for next destinations. Overstays are strictly penalised. Recent changes include fully digital Visit Pass (e-Pass) notices since 2022 and the lifting of COVID-era entry rules by 2023.</p>
-
  <p>For a broad overview of visa types across destinations, visit our comprehensive <a href="/visa-guide/">Visa Guide</a>.</p>
-
- <h2>General Entry Requirements</h2>
-
+ <h2 id="general-entry-requirements">General Entry Requirements</h2>
  <h3>Passport &amp; Travel Document</h3>
  <p>Each traveller needs an individual passport with <strong>at least 6 months' validity</strong> beyond the intended departure date from Singapore. Collective or group passports are not accepted. Refugees or alien passport holders require special assessment on a case-by-case basis.</p>
-
  <h3>SG Arrival Card (SGAC)</h3>
  <p>All visitors must submit the <strong>SG Arrival Card</strong> (including an electronic health declaration) online via ICA's e-service or the MyICA mobile app within <strong>3 days before arrival</strong>. Submission is free; failure to do so can result in denied entry. Transit passengers who do not clear immigration and Singapore residents entering via land checkpoints are exempt from this requirement.</p>
-
  <h3>Funds &amp; Itinerary</h3>
  <p>Travellers should have sufficient funds for their stay and confirmed onward/return tickets. Although no fixed amount is published, ICA advises carrying proof of cash, credit cards, or bank statements. Your travel itinerary and hotel bookings should be readily available, as immigration officers may verify your plans upon arrival.</p>
-
  <h3>Health &amp; Customs</h3>
  <p>Yellow Fever vaccination proof is required if arriving from an affected country. All baggage and items must comply with Singapore's customs rules; cash amounts exceeding SGD 20,000 (or equivalent in foreign currency) must be declared.</p>
-
- <h2>Visa Exemption vs. Requirement</h2>
-
+ <h2 id="visa-exemption-vs-requirement">Visa Exemption vs. Requirement</h2>
  <h3>Visa-Exempt Nationals</h3>
  <p>Citizens of many countries, including the <strong>United States, Canada, United Kingdom, Australia, Japan, all EU member states, South Korea, and most ASEAN countries</strong>, do not need a pre-arranged visa for short stays. Typical permitted stay durations are:</p>
  <ul>
@@ -299,23 +189,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Most ASEAN nationals:</strong> Up to 30 days</li>
  </ul>
  <p>Visa-exempt travellers still must meet all entry criteria (passport validity, SG Arrival Card, sufficient funds, onward ticket). No visa application steps or fees are involved.</p>
-
  <h3>Visa-Required Nationals</h3>
  <p>Passport holders from approximately <strong>40+ countries</strong> must obtain an Entry Visa before travelling to Singapore. These include <strong>India, China, Pakistan, Bangladesh, Sri Lanka, Myanmar, Nigeria, Ghana, Russia, CIS countries, many Middle Eastern and African nations</strong>. Check the official ICA "Check if You Need a Visa" page for the complete list. Possessing a valid visa does not guarantee entry; visa holders must still meet all entry requirements upon arrival.</p>
-
  <h3>Visa-Free Transit Facility (VFTF)</h3>
  <p>Certain nationals (including <strong>India, CIS states, Georgia, Turkmenistan, Ukraine</strong>, and selected PRC document holders) can transit visa-free for up to <strong>96 hours</strong> if travelling onward to a third country. Conditions include a valid onward ticket confirming departure within 96 hours and transit by air or sea. No extensions are permitted under VFTF. For example, an Indian passport holder with a valid US visa transiting Singapore en route to the USA may qualify.</p>
-
  <div class="info-box">
  <h4>Important Note</h4>
  <p>Singapore does not currently offer a direct e-Visa portal for all nationalities. Applications must be submitted through the <strong>SAVE system</strong> by an <strong>authorised visa agent</strong> or a <strong>local sponsor in Singapore</strong> (with SingPass ID). Individual online submission is not available for most tourist visa applicants. For more information, visit the <a href="https://www.ica.gov.sg" target="_blank" rel="noopener noreferrer">Immigration &amp; Checkpoints Authority (ICA) website</a>.</p>
  </div>
-
- <h2>Application Routes &amp; Procedures</h2>
-
+ <h2 id="application-routes-procedures">Application Routes &amp; Procedures</h2>
  <h3>ICA e-Service (SAVE) &mdash; Local Sponsor Route</h3>
  <p>For visa-required travellers who have a Singapore citizen or Permanent Resident (PR) contact, the <strong>ICA e-Service (SAVE)</strong> is the primary route. The local contact (≥21 years old with a SingPass ID) submits the visa application online up to 30 days before travel. A non-refundable <strong>SGD 30 visa fee</strong> is charged to the sponsor. The process requires uploading digital copies of documents (Form 14A, passport bio-page, photograph, itinerary, sponsor's letter). Processing typically takes <strong>3 working days</strong>. On approval, an e-Visa is issued (print out recommended for travel). Upon arrival, the visitor receives an electronic Visit Pass (e-Pass) by email.</p>
-
  <h3>Authorised Visa Centres &amp; Diplomatic Missions</h3>
  <p>Applicants without a local sponsor must apply through an <strong>authorised visa agent</strong> or a Singapore diplomatic mission. For example:</p>
  <ul>
@@ -324,12 +208,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Mail-in Applications:</strong> Some missions accept applications by courier with a self-addressed return envelope.</li>
  </ul>
  <p>Required documents are similar but submitted in paper format. Processing ranges from <strong>5–8 business days</strong> depending on the mission's workload.</p>
-
  <h3>Visa-Free Entry</h3>
  <p>If no visa is required for your nationality, you skip the ICA application entirely. Simply submit your <strong>SG Arrival Card</strong> within 3 days before arrival and ensure all documents (passport, itinerary, funds) are in order. Upon arrival, you will receive a Visit Pass (stamp or e-notification) for the permitted stay duration.</p>
-
- <h2>Application Process Step-by-Step</h2>
-
+ <h2 id="application-process-step-by-step">Application Process Step-by-Step</h2>
  <div class="step-card">
  <div class="step-num">1</div>
  <div class="step-content">
@@ -337,7 +218,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Visit the official ICA website to determine whether your nationality requires a visa. Check your passport validity (≥6 months) and confirm your eligibility.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">2</div>
  <div class="step-content">
@@ -345,7 +225,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Decide how you will apply: (a) Through a local sponsor via the ICA e-Service (SAVE), (b) Through an authorised visa agent like VFS Global, or (c) At the nearest Singapore diplomatic mission. The SAVE route is the fastest and most affordable.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">3</div>
  <div class="step-content">
@@ -353,7 +232,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Download <strong>Form 14A</strong> from the ICA website. Fill in all sections accurately, including personal details, passport information, travel itinerary, accommodation details, employment information, and declarations. Sign and date the form.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">4</div>
  <div class="step-content">
@@ -361,7 +239,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Collect all required documents as per the checklist below. Ensure your passport has ≥6 months validity, your photos meet specifications (35mm × 45mm, white background), and your bank statements demonstrate sufficient funds.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">5</div>
  <div class="step-content">
@@ -369,7 +246,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Submit your completed Form 14A along with supporting documents through your chosen channel. For the SAVE route, your sponsor uploads everything online. For missions and agencies, submit physical copies.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">6</div>
  <div class="step-content">
@@ -377,7 +253,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>The non-refundable visa processing fee is <strong>SGD 30</strong> (approximately INR 1,850). This is paid at the time of submission. Authorised agents may charge additional service fees (typically INR 1,000–2,000 or equivalent).</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">7</div>
  <div class="step-content">
@@ -385,7 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Standard processing takes <strong>3–8 working days</strong> depending on the application channel and current workload. Check your application status through the ICA e-Service portal or your agent.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num">8</div>
  <div class="step-content">
@@ -393,8 +267,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Once approved, your visa is issued as a <strong>digital e-Visa</strong> sent to your email (or provided through your agent). Carry a printed copy when travelling. Upon arrival, you will receive an electronic Visit Pass (e-Pass) by email.</p>
  </div>
  </div>
-
- <h2>Required Supporting Documents</h2>
+ <h2 id="required-supporting-documents">Required Supporting Documents</h2>
  <p>Applicants must submit the following standard documents (digital copies for the e-Service; originals at missions):</p>
  <ul>
  <li><strong>Passport:</strong> Original passport (≥6 months' validity) plus copies of bio-data page.</li>
@@ -407,7 +280,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Proof of Employment/Leave:</strong> Employment letter, NOC from employer, or leave approval letter. For students: university ID and NOC from institution.</li>
  <li><strong>Next-Destination Visa (if applicable):</strong> If travelling onward, include evidence of visas for subsequent destinations.</li>
  </ul>
-
  <h3>Additional Documents (if applicable)</h3>
  <ul>
  <li><strong>Invitation Letter:</strong> If visiting family/friends, a letter of invitation from your host with their SingPass, work pass, or NRIC details.</li>
@@ -416,23 +288,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Marriage Certificate:</strong> If married and your spouse is not travelling with you.</li>
  <li><strong>Previous Visas:</strong> Copies of any previous visas for Singapore or other countries (US, UK, Schengen, Australia) to strengthen your application.</li>
  </ul>
-
  <div class="warning-box">
  <strong>Important:</strong> All documents not in English must be translated by a certified translator. Submit both the original and the translated copies. Incomplete documentation is the #1 reason for visa delays and rejections.
  </div>
-
- <!-- Form 14A Download Section -->
  <div class="download-box">
  <h4><i class="bi bi-file-earmark-pdf"></i> Download Singapore Tourist Visa Application Form (Form 14A)</h4>
  <p>The official Singapore visa application form is required for all tourist visa applications. Fill it out completely, sign it, and submit it along with your supporting documents.</p>
- <a href="https://www.ica.gov.sg/docs/default-source/ica/forms/form14a.pdf" target="_blank" rel="noopener noreferrer" class="btn-download">
+ <a href="https://www.ica.gov.sg/docs/default-source/ica/forms/form14a.pdf" target="_blank" rel="noopener noreferrer" class="n-btn n-btn-p">
  <i class="bi bi-download"></i> Download Form 14A (PDF)
  </a>
- <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.8rem; margin-bottom: 0;"><i class="bi bi-info-circle"></i> Source: Immigration &amp; Checkpoints Authority (ICA), Singapore Government. Opens in a new tab.</p>
+ <p><i class="bi bi-info-circle"></i> Source: Immigration &amp; Checkpoints Authority (ICA), Singapore Government. Opens in a new tab.</p>
  </div>
-
- <!-- Cover Letter Template -->
- <h2>Cover Letter Template</h2>
+ <h2 id="cover-letter-template">Cover Letter Template</h2>
  <div class="info-box">
  <h4>Sample Cover Letter for Singapore Tourist Visa</h4>
  <p>[Applicant Name]<br>
@@ -450,9 +317,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  [Signature]<br>
  [Name]</p>
  </div>
-
- <h2>Fees, Processing, and Validity</h2>
- <table>
+ <h2 id="fees-processing-and-validity">Fees, Processing, and Validity</h2>
+ <div class="visa-table-wrapper"><table class="visa-table">
  <thead>
  <tr>
  <th>Application Route</th>
@@ -492,16 +358,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <td>Transit only</td>
  </tr>
  </tbody>
- </table>
-
+ </table></div>
  <h3>Validity &amp; Extensions</h3>
  <p>The issued <strong>Visit Pass</strong> on arrival determines the permitted stay. This is generally 30 days (extendable once for valid reasons) or longer (up to 90 days) for certain nationalities. Extensions can be requested via the ICA e-Service if more time is needed. An extension fee of SGD 40 applies.</p>
-
  <h3>Multiple vs. Single Entry</h3>
  <p>In the e-Visa application form, you can request single, double, triple, or multiple journey visas. Single-entry visas permit one entry; multiple-entry visas (rarely issued for tourists) allow multiple entries within the visa validity period. If you need to exit and re-enter Singapore (e.g. a short trip to Johor, Malaysia and back), request a Double or Triple Journey visa.</p>
-
- <h2>Processing Timelines</h2>
- <table>
+ <h2 id="processing-timelines">Processing Timelines</h2>
+ <div class="visa-table-wrapper"><table class="visa-table">
  <thead>
  <tr>
  <th>Application Channel</th>
@@ -526,13 +389,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <td>Not available</td>
  </tr>
  </tbody>
- </table>
-
+ </table></div>
  <div class="tip-box">
  <strong>Pro Tip:</strong> Apply at least <strong>30 days before</strong> your intended travel date to allow sufficient processing time. Peak travel seasons (December, Chinese New Year, June holidays, Diwali) may see longer processing times due to higher application volumes. There is no expedited track available for Singapore tourist visas.
  </div>
-
- <h2>Common Refusal Reasons &amp; Tips</h2>
+ <h2 id="common-refusal-reasons-tips">Common Refusal Reasons &amp; Tips</h2>
  <p>Typical grounds for visa denial include: missing or incomplete documents, insufficient proof of funds, inconsistent or false information, weak travel itinerary, short passport validity, or previous overstays in Singapore. To mitigate these risks:</p>
  <ul>
  <li><strong>Complete Application:</strong> Double-check all forms are fully filled, signed, and attached. Avoid discrepancies in name spellings and dates.</li>
@@ -542,23 +403,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><strong>Legal Record:</strong> Disclose any criminal history; some offences (even minor) can lead to denial.</li>
  <li><strong>Stay Informed:</strong> Check ICA advisories regularly for current rules and any new security screening policies.</li>
  </ul>
-
- <h2>Recent Policy Changes (2023–2026)</h2>
-
+ <h2 id="recent-policy-changes-2023-2026">Recent Policy Changes (2023–2026)</h2>
  <h3>Digital Visit Pass (e-Pass)</h3>
  <p>Since 11 March 2022, Singapore no longer stamps passports for short-term visitors. Approved visit passes are sent electronically via email upon arrival. Applicants must provide a valid email address in the SG Arrival Card for e-Pass delivery.</p>
-
  <h3>SG Arrival Card Evolution</h3>
  <p>The SG Arrival Card (with health declaration) replaced the paper Disembarkation Card in 2020. It remains mandatory for all visitors, with health-related questions for disease control purposes.</p>
-
  <h3>COVID-19 Rules Lifted</h3>
  <p>As of February 2023, all COVID-19 entry restrictions were removed. There are no testing, quarantine, or vaccination requirements. Mask mandates on public transport ended in February 2023. Only the SG Arrival Card remains in place.</p>
-
  <h3>Advanced Passenger Screening (2026)</h3>
  <p>From 30 January 2026, airlines must submit passenger data to ICA for pre-screening. Passengers flagged as "high-risk" could receive a no-boarding notice. Affected travellers must resolve issues through ICA's feedback portal before booking flights.</p>
-
- <h2>Travel Tips for Singapore</h2>
-
+ <h2 id="travel-tips-for-singapore">Travel Tips for Singapore</h2>
  <div class="step-card">
  <div class="step-num"><i class="bi bi-wallet2"></i></div>
  <div class="step-content">
@@ -566,7 +420,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Immigration officers may ask to see proof of sufficient funds. Carry at least SGD 1,000–1,500 for a short visit. Credit cards are widely accepted, but having some Singapore Dollars in cash is advisable for small vendors and taxis.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num"><i class="bi bi-passport"></i></div>
  <div class="step-content">
@@ -574,7 +427,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Save a digital copy of your approved e-Visa on your phone and carry a printed copy in your hand luggage. You may need to show it at airline check-in counters and at Singapore immigration.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num"><i class="bi bi-app-indicator"></i></div>
  <div class="step-content">
@@ -582,7 +434,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Download <strong>MyTransport.SG</strong> (for public transport), <strong>Grab</strong> (ride-hailing), <strong>Visit Singapore</strong> (tourist guide), and the <strong>MyICA</strong> app (for SG Arrival Card and immigration services) before your trip.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num"><i class="bi bi-exclamation-triangle"></i></div>
  <div class="step-content">
@@ -590,7 +441,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Singapore has strict laws that visitors must follow. Chewing gum is banned (except medicinal), smoking is restricted to designated areas, and strict penalties apply for littering, jaywalking, and importing controlled substances. Always carry your passport as identification.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num"><i class="bi bi-brightness-high"></i></div>
  <div class="step-content">
@@ -598,7 +448,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Singapore is hot and humid year-round (average 28–32°C). Carry light cotton clothing, a hat, sunscreen, and an umbrella. Afternoon thunderstorms are common, so plan indoor activities accordingly.</p>
  </div>
  </div>
-
  <div class="step-card">
  <div class="step-num"><i class="bi bi-credit-card"></i></div>
  <div class="step-content">
@@ -606,41 +455,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Singapore's MRT (Mass Rapid Transit) system is efficient, clean, and affordable. Get an <strong>EZ-Link</strong> or <strong>Singapore Tourist Pass</strong> for unlimited travel. Taxis and ride-hailing apps like Grab are also available.</p>
  </div>
  </div>
-
- <h2>Special Categories</h2>
-
+ <h2 id="special-categories">Special Categories</h2>
  <h3>Families</h3>
  <p>Each traveller (including children) needs a separate visa application and receives an individual Visit Pass. A family cover letter listing all members, relationships, and shared itinerary is recommended. Children under 12 should have their details included on the adult's form or their own form. Accompanying spouses should submit marriage certificates if required.</p>
-
  <h3>Minors</h3>
  <p>Children's passports and birth certificates must be included with the application. A <strong>Parental Consent Letter</strong> is advisable if only one parent is travelling with the child. The visa form requires details of a "travelling companion" for minors.</p>
-
  <h3>Elderly &amp; Retired Travellers</h3>
  <p>No additional visa forms are required based on age. However, applicants with medical conditions may provide a doctor's letter or travel insurance. The itinerary should not be too taxing for seniors. Showing stable retirement income or pension statements can substitute for employment proof.</p>
-
- <h2>Frequently Asked Questions</h2>
-
+ <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
  <h3>How long does it take to get a Singapore tourist visa?</h3>
  <p>Standard processing takes <strong>3–5 working days</strong> for applications submitted through the SAVE system, and <strong>5–10 working days</strong> for applications submitted through diplomatic missions or authorised agents.</p>
-
  <h3>Can I apply for a Singapore visa online myself?</h3>
  <p>Singapore does not have a direct e-Visa portal for individual applicants. Applications must be submitted through the <strong>SAVE system</strong> by an <strong>authorised visa agent</strong> or a <strong>local sponsor in Singapore</strong>. Individual online submission is not available for most tourist visa applicants.</p>
-
  <h3>What is Form 14A and where do I get it?</h3>
  <p><strong>Form 14A</strong> is the official Singapore visa application form prescribed by ICA. You can <a href="https://www.ica.gov.sg/docs/default-source/ica/forms/form14a.pdf" target="_blank" rel="noopener noreferrer">download it directly from the ICA website</a>. It is mandatory for all tourist visa applications.</p>
-
  <h3>Is the Singapore visa fee refundable if rejected?</h3>
  <p><strong>No</strong>, the SGD 30 visa processing fee is non-refundable regardless of the outcome of your application. The fee covers the administrative processing cost.</p>
-
  <h3>Can I extend my stay in Singapore beyond 30 days?</h3>
  <p>You may apply for a <strong>Visit Pass Extension</strong> through the ICA e-Service portal before your current visit pass expires. Extensions are granted on a case-by-case basis and typically allow up to 30 additional days. An extension fee of SGD 40 applies.</p>
-
  <h3>Do I need travel insurance for a Singapore tourist visa?</h3>
  <p>Travel insurance is not mandatory for a Singapore tourist visa application, but it is <strong>highly recommended</strong>. Medical costs in Singapore are among the highest in the world, and travel insurance covers medical emergencies, trip cancellation, lost baggage, and other contingencies.</p>
-
  <h3>Can I work on a Singapore tourist visa?</h3>
  <p><strong>No</strong>, a tourist visa strictly prohibits employment or paid work in Singapore. You must apply for the appropriate Employment Pass, S Pass, or Work Permit through a Singapore employer.</p>
-
  <h3>What should I do if my Singapore visa is rejected?</h3>
  <p>If your visa is rejected, consider the following steps:</p>
  <ul>
@@ -649,9 +485,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li>Appeal the decision through your authorised agent or sponsor. Appeals must include new supporting documents addressing the rejection reasons.</li>
  <li>Consider applying through a different channel (e.g., through a local sponsor if you previously applied via an agent).</li>
  </ul>
-
- <h2>Comparison of Entry Routes</h2>
- <table>
+ <h2 id="comparison-of-entry-routes">Comparison of Entry Routes</h2>
+ <div class="visa-table-wrapper"><table class="visa-table">
  <thead>
  <tr>
  <th>Route</th>
@@ -696,9 +531,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <td>Max 96 hours transit</td>
  </tr>
  </tbody>
- </table>
-
- <h2>Appendix: Bank Statement Explanation Template</h2>
+ </table></div>
+ <h2 id="appendix-bank-statement-explanation-template">Appendix: Bank Statement Explanation Template</h2>
  <p>Applicants should explain any unusual bank activity. Use the following template if needed:</p>
  <div class="info-box">
  <p><strong>To:</strong> ICA Visa Officer</p>
@@ -707,39 +541,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <p>Please contact me if any further information is needed.</p>
  <p>By providing clear explanations, applicants reassure officers of legitimate funds, reducing the risk of refusal.</p>
  </div>
-
- <h2>Conclusion</h2>
+ <h2 id="conclusion">Conclusion</h2>
  <p>Applying for a <strong>Singapore Tourist Visa in 2026</strong> is a well-defined process that requires careful document preparation and attention to detail. By understanding the entry requirements, eligibility criteria, application routes, and document checklist outlined in this guide, you significantly increase your chances of a smooth and successful visa application.</p>
-
  <p>Remember to submit your <strong>SG Arrival Card</strong> within 3 days before travel, apply at least <strong>30 days before your planned travel date</strong>, carry all required documents when travelling, and follow Singapore's laws and regulations during your stay. Singapore is a beautiful, safe, and vibrant city-state that offers an unforgettable travel experience.</p>
-
  <p>For more visa guides and travel resources, explore our <a href="/blog/">Blog</a> or visit our comprehensive <a href="/visa-guide/">Visa Guide</a>. Safe travels!</p>
-
- <!-- CTA Section -->
  <div class="cta-section">
  <h3>Need Help With Your Visa Application?</h3>
  <p>Our team of visa experts can help you prepare your Singapore tourist visa application, review your documents, and guide you through the process. Get in touch with us today!</p>
- <a href="/contact/" class="btn btn-white btn-lg">Contact Us</a>
+ <a href="/contact/" class="n-btn n-btn-p">Contact Us</a>
  </div>
-
- <!-- Author Box -->
  <div class="author-box">
  <div class="avatar">MV</div>
  <div>
  <strong>My Visa Assistance Team</strong>
- <p style="font-size:0.9rem;color:var(--color-text-light);margin-bottom:0;">Your trusted partner for comprehensive visa information, requirements, and application support worldwide. Our team of visa experts brings years of experience helping travellers navigate visa processes for destinations around the globe.</p>
+ <p>Your trusted partner for comprehensive visa information, requirements, and application support worldwide. Our team of visa experts brings years of experience helping travellers navigate visa processes for destinations around the globe.</p>
  </div>
  </div>
-
- <!-- Share Buttons -->
- <div class="share-buttons">
- <a href="https://www.facebook.com/sharer/sharer.php?u=https://myvisaassistance.com/blog/singapore-tourist-visa" target="_blank" rel="noopener noreferrer" style="background:#1877F2;"><i class="bi bi-facebook"></i> Share on Facebook</a>
- <a href="https://twitter.com/intent/tweet?text=How+to+Apply+for+a+Singapore+Tourist+Visa+2026+Complete+Guide&url=https://myvisaassistance.com/blog/singapore-tourist-visa" target="_blank" rel="noopener noreferrer" style="background:#1DA1F2;"><i class="bi bi-twitter-x"></i> Share on Twitter</a>
- <a href="https://wa.me/?text=Check+out+this+guide+on+Singapore+Tourist+Visa+https://myvisaassistance.com/blog/singapore-tourist-visa" target="_blank" rel="noopener noreferrer" style="background:#25D366;"><i class="bi bi-whatsapp"></i> Share on WhatsApp</a>
- <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://myvisaassistance.com/blog/singapore-tourist-visa" target="_blank" rel="noopener noreferrer" style="background:#0A66C2;"><i class="bi bi-linkedin"></i> Share on LinkedIn</a>
- </div>
-
- <!-- References -->
  <div class="ref-list">
  <h4>References &amp; Official Sources</h4>
  <ol>
@@ -750,171 +567,135 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <li><a href="https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa-information" target="_blank" rel="noopener noreferrer">ICA Visa Information Portal</a></li>
  </ol>
  </div>
+</article>
+<aside class="n-guide-side">
+<nav class="n-glance n-toc" aria-label="On this page">
+<div class="n-glance-hd">On this page</div>
+<ul>
+<li><a href="#executive-summary">Executive Summary</a></li>
+<li><a href="#general-entry-requirements">General Entry Requirements</a></li>
+<li><a href="#visa-exemption-vs-requirement">Visa Exemption vs. Requirement</a></li>
+<li><a href="#application-routes-procedures">Application Routes &amp; Procedures</a></li>
+<li><a href="#application-process-step-by-step">Application Process Step-by-Step</a></li>
+<li><a href="#required-supporting-documents">Required Supporting Documents</a></li>
+<li><a href="#cover-letter-template">Cover Letter Template</a></li>
+<li><a href="#fees-processing-and-validity">Fees, Processing, and Validity</a></li>
+<li><a href="#processing-timelines">Processing Timelines</a></li>
+<li><a href="#common-refusal-reasons-tips">Common Refusal Reasons &amp; Tips</a></li>
+<li><a href="#recent-policy-changes-2023-2026">Recent Policy Changes (2023–2026)</a></li>
+<li><a href="#travel-tips-for-singapore">Travel Tips for Singapore</a></li>
+<li><a href="#special-categories">Special Categories</a></li>
+<li><a href="#frequently-asked-questions">Common questions</a></li>
+<li><a href="#comparison-of-entry-routes">Comparison of Entry Routes</a></li>
+<li><a href="#appendix-bank-statement-explanation-template">Appendix</a></li>
+<li><a href="#conclusion">Conclusion</a></li>
+</ul>
+</nav>
+<div class="n-glance n-side-help">
+<div class="n-glance-hd">Planning a trip?</div>
+<p>Ask a visa consultant which visa fits and what to prepare.</p>
+<div class="n-side-btns">
+<a href="/contact/" class="n-btn n-btn-p n-btn-block">Get a free consultation</a>
+<a href="/visa-guide/" class="n-btn n-btn-o n-btn-block">All visa guides</a>
+</div>
+<div class="n-share"><span>Share</span>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://myvisaassistance.com/blog/singapore-tourist-visa/" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://twitter.com/intent/tweet?text=How%20to%20Apply%20for%20a%20Singapore%20Tourist%20Visa%202026%3A%20Process%2C%20Fees%20%26%20Requirements&amp;url=https://myvisaassistance.com/blog/singapore-tourist-visa/" target="_blank" rel="noopener noreferrer" aria-label="Share on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://myvisaassistance.com/blog/singapore-tourist-visa/" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+<a href="https://wa.me/?text=https://myvisaassistance.com/blog/singapore-tourist-visa/" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- shell:footer -->
+<footer class="s-ft">
+<div class="container">
+<div class="s-ft-top">
+<div class="s-ft-brand">
+<a href="/" class="s-logo"><span class="s-logo-mk" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span><span>My Visa Assistance</span></a>
+<p>Visa guidance and application support for Indian travellers. A BTW Visa initiative.</p>
+</div>
+<ul class="s-ft-contact">
+<li><a href="tel:+918551805523"><i class="bi bi-telephone" aria-hidden="true"></i> +91 85518 05523</a></li>
+<li><a href="mailto:inquiry@myvisaassistance.com"><i class="bi bi-envelope" aria-hidden="true"></i> inquiry@myvisaassistance.com</a></li>
+<li><i class="bi bi-clock" aria-hidden="true"></i> Monday to Saturday, 9 am to 7 pm</li>
+</ul>
+</div>
+<nav class="s-ft-cols" aria-label="Footer">
+<div><p class="s-ft-h">Visa guides</p><ul>
+<li><a href="/visa-guide/usa-visa/">US visa</a></li>
+<li><a href="/visa-guide/uk-visa/">UK visa</a></li>
+<li><a href="/visa-guide/canada-visa/">Canada visa</a></li>
+<li><a href="/visa-guide/australia-visa/">Australia visa</a></li>
+<li><a href="/visa-guide/schengen-visa/">Schengen visa</a></li>
+<li><a href="/visa-guide/india-visa/">India visa</a></li>
+<li><a href="/visa-guide/">All visa guides</a></li>
+</ul></div>
+<div><p class="s-ft-h">Get help</p><ul>
+<li><a href="/services/">All services</a></li>
+<li><a href="/services/visa-consultation/">Visa consultation</a></li>
+<li><a href="/services/application-review/">Application review</a></li>
+<li><a href="/services/end-to-end-visa-support/">End-to-end support</a></li>
+<li><a href="/contact/">Contact us</a></li>
+</ul></div>
+<div><p class="s-ft-h">Tools</p><ul>
+<li><a href="/visa-requirements/">Visa requirements</a></li>
+<li><a href="/visa-photo-requirements/">Photo requirements</a></li>
+<li><a href="/tracking-links/">Track an application</a></li>
+<li><a href="/embassy-address/">Embassy addresses</a></li>
+<li><a href="/passport-ranking/">Passport ranking</a></li>
+</ul></div>
+<div><p class="s-ft-h">Near you</p><ul>
+<li><a href="/visa-consultant-mumbai/">Mumbai</a></li>
+<li><a href="/visa-consultant-navi-mumbai/">Navi Mumbai</a></li>
+<li><a href="/visa-consultant-in-thane/">Thane</a></li>
+<li><a href="/visa-services-pune/">Pune</a></li>
+<li><a href="/visa-consultants-in-india/">All India</a></li>
+</ul></div>
+<div><p class="s-ft-h">Company</p><ul>
+<li><a href="/about/">About</a></li>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/visa-news/">Visa news</a></li>
+<li><a href="/upcoming-events/">Upcoming events</a></li>
+<li><a href="/privacy-policy/">Privacy policy</a></li>
+<li><a href="/terms-of-service/">Terms of service</a></li>
+</ul></div>
+</nav>
+<p class="s-ft-disc"><strong>Disclaimer:</strong> My Visa Assistance is a private visa information and assistance portal. We are not affiliated with any government agency, embassy, or consulate. We are not authorized representatives, immigration lawyers, or government officials. The information provided on this website is for general informational purposes only and should not be construed as legal or official advice. Visa policies, requirements, and fees are subject to change without notice. Always verify current requirements directly with the official embassy or consulate of your destination country.</p>
+<div class="s-ft-end">
+<span>&copy; <span id="currentYear">2026</span> My Visa Assistance. All rights reserved.</span>
+<div class="s-ft-social">
+<a href="https://facebook.com/myvisaassistance" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+<a href="https://twitter.com/myvisahelp" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+<a href="https://linkedin.com/company/myvisaassistance" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+</div>
+</div>
+</div>
+</footer>
 
- </article>
-
- <footer class="footer" role="contentinfo">
- <div class="container">
- <div class="footer-grid">
- <div class="footer-about">
- <div class="footer-brand">
- <div class="logo-icon" aria-hidden="true">V</div>
- <span class="footer-brand-text">My Visa <span>Assistance</span></span>
- </div>
- <p class="footer-initiative">A BTW Visa Initiative</p>
- <p class="footer-tagline">Your trusted partner for comprehensive visa information, requirements, and application support worldwide.</p>
- </div>
- <div class="footer-col">
- <h4>Quick Links</h4>
- <ul>
- <li><a href="/">Home</a></li>
- <li><a href="/about/">About</a></li>
- <li><a href="/services/">Services</a></li>
- <li><a href="/visa-guide/">Visa Guide</a></li>
- <li><a href="/visa-requirements/">Visa Requirements</a></li>
- <li><a href="/blog/">Blog</a></li>
-   <li><a href="/contact/">Contact</a></li>
- <li><a href="/embassy-address/">Embassy Address</a></li>
- <li><a href="/passport-ranking/">Passport Ranking</a></li>
- <li><a href="/upcoming-events/">Upcoming Events</a></li>
- <li><a href="/visa-services-pune/">Visa Services Pune</a></li>
- <li><a href="/visa-consultants-in-india/">Visa Consultants in India</a></li>
- <li><a href="/tracking-links/">Tracking Links</a></li>
- <li><a href="/visa-news/">Visa News</a></li>
- </ul>
- </div>
- <div class="footer-col">
- <h4>Top Countries</h4>
- <ul>
- <li><a href="/visa-guide/usa-visa/">US Visa</a></li>
- <li><a href="/visa-guide/uk-visa/">UK Visa</a></li>
- <li><a href="/visa-guide/canada-visa/">Canada Visa</a></li>
- <li><a href="/visa-guide/australia-visa/">Australia Visa</a></li>
- <li><a href="/visa-guide/india-visa/">India Visa</a></li>
- <li><a href="/visa-guide/schengen-visa/">Schengen Visa</a></li>
- </ul>
- </div>
- <div class="footer-col">
- <h4>Legal</h4>
- <ul>
- <li><a href="/privacy-policy/">Privacy Policy</a></li>
- <li><a href="/terms-of-service/">Terms &amp; Conditions</a></li>
- <li><a href="/contact/">Contact Us</a></li>
- </ul>
- </div>
- </div>
- <div class="footer-divider"></div>
- <div class="footer-bottom">
- <span>&copy; 2026 My Visa Assistance. All rights reserved.</span>
- <span class="footer-bottom-links">
- <a href="/privacy-policy/">Privacy Policy</a> &middot;
- <a href="/terms-of-service/">Terms of Service</a>
- </span>
- </div>
- </div>
- </footer>
-
- <!-- Country Logos Scrolling Strip -->
- <div class="country-logos-strip" role="region" aria-label="Country flags">
- <div class="country-logos-track">
-  <a href="/visa-guide/usa-visa/" class="country-logo-item">USA</a>
-  <a href="/visa-guide/uk-visa/" class="country-logo-item">UK</a>
-  <a href="/visa-guide/canada-visa/" class="country-logo-item">Canada</a>
-  <a href="/visa-guide/australia-visa/" class="country-logo-item">Australia</a>
-  <a href="/visa-guide/schengen-visa/" class="country-logo-item">Schengen</a>
-  <a href="/visa-guide/india-visa/" class="country-logo-item">India</a>
-  <a href="/visa-guide/japan-visa/" class="country-logo-item">Japan</a>
-  <a href="/visa-guide/kazakhstan-visa/" class="country-logo-item">Kazakhstan</a>
-  <a href="/visa-guide/china-visa/" class="country-logo-item">China</a>
-  <a href="/visa-guide/thailand-visa/" class="country-logo-item">Thailand</a>
-  <a href="/visa-guide/uae-visa/" class="country-logo-item">UAE</a>
-  <a href="/visa-guide/singapore-visa/" class="country-logo-item">Singapore</a>
-  <a href="/visa-guide/malaysia-visa/" class="country-logo-item">Malaysia</a>
-  <a href="/visa-guide/germany-visa/" class="country-logo-item">Germany</a>
-  <a href="/visa-guide/france-visa/" class="country-logo-item">France</a>
-  <a href="/visa-guide/italy-visa/" class="country-logo-item">Italy</a>
-  <a href="/visa-guide/spain-visa/" class="country-logo-item">Spain</a>
-  <a href="/visa-guide/netherlands-visa/" class="country-logo-item">Netherlands</a>
-  <a href="/visa-guide/switzerland-visa/" class="country-logo-item">Switzerland</a>
-  <a href="/visa-guide/south-korea-visa/" class="country-logo-item">South Korea</a>
-  <a href="/visa-guide/turkey-visa/" class="country-logo-item">Turkey</a>
-  <a href="/visa-guide/new-zealand-visa/" class="country-logo-item">New Zealand</a>
-  <a href="/visa-guide/south-africa-visa/" class="country-logo-item">South Africa</a>
-  <a href="/visa-guide/brazil-visa/" class="country-logo-item">Brazil</a>
-  <a href="/visa-guide/egypt-visa/" class="country-logo-item">Egypt</a>
-  <a href="/visa-guide/russia-visa/" class="country-logo-item">Russia</a>
-  <a href="/visa-guide/indonesia-visa/" class="country-logo-item">Indonesia</a>
-  <a href="/visa-guide/vietnam-visa/" class="country-logo-item">Vietnam</a>
-  <a href="/visa-guide/philippines-visa/" class="country-logo-item">Philippines</a>
-  <a href="/visa-guide/albania-visa/" class="country-logo-item">Albania</a>
-  <a href="/visa-guide/algeria-visa/" class="country-logo-item">Algeria</a>
-  <a href="/visa-guide/andorra-visa/" class="country-logo-item">Andorra</a>
-  <a href="/visa-guide/angola-visa/" class="country-logo-item">Angola</a>
-  <a href="/visa-guide/antigua-and-barbuda-visa/" class="country-logo-item">Antigua</a>
-  <a href="/visa-guide/armenia-visa/" class="country-logo-item">Armenia</a>
-  <a href="/visa-guide/austria-visa/" class="country-logo-item">Austria</a>
-  <a href="/visa-guide/azerbaijan-visa/" class="country-logo-item">Azerbaijan</a>
-  <a href="/visa-guide/usa-visa/" class="country-logo-item">USA</a>
-  <a href="/visa-guide/uk-visa/" class="country-logo-item">UK</a>
-  <a href="/visa-guide/canada-visa/" class="country-logo-item">Canada</a>
-  <a href="/visa-guide/australia-visa/" class="country-logo-item">Australia</a>
-  <a href="/visa-guide/schengen-visa/" class="country-logo-item">Schengen</a>
-  <a href="/visa-guide/india-visa/" class="country-logo-item">India</a>
-  <a href="/visa-guide/japan-visa/" class="country-logo-item">Japan</a>
-  <a href="/visa-guide/kazakhstan-visa/" class="country-logo-item">Kazakhstan</a>
-  <a href="/visa-guide/china-visa/" class="country-logo-item">China</a>
-  <a href="/visa-guide/thailand-visa/" class="country-logo-item">Thailand</a>
-  <a href="/visa-guide/uae-visa/" class="country-logo-item">UAE</a>
-  <a href="/visa-guide/singapore-visa/" class="country-logo-item">Singapore</a>
-  <a href="/visa-guide/malaysia-visa/" class="country-logo-item">Malaysia</a>
-  <a href="/visa-guide/germany-visa/" class="country-logo-item">Germany</a>
-  <a href="/visa-guide/france-visa/" class="country-logo-item">France</a>
-  <a href="/visa-guide/italy-visa/" class="country-logo-item">Italy</a>
-  <a href="/visa-guide/spain-visa/" class="country-logo-item">Spain</a>
-  <a href="/visa-guide/netherlands-visa/" class="country-logo-item">Netherlands</a>
-  <a href="/visa-guide/switzerland-visa/" class="country-logo-item">Switzerland</a>
-  <a href="/visa-guide/south-korea-visa/" class="country-logo-item">South Korea</a>
-  <a href="/visa-guide/turkey-visa/" class="country-logo-item">Turkey</a>
-  <a href="/visa-guide/new-zealand-visa/" class="country-logo-item">New Zealand</a>
-  <a href="/visa-guide/south-africa-visa/" class="country-logo-item">South Africa</a>
-  <a href="/visa-guide/brazil-visa/" class="country-logo-item">Brazil</a>
-  <a href="/visa-guide/egypt-visa/" class="country-logo-item">Egypt</a>
-  <a href="/visa-guide/russia-visa/" class="country-logo-item">Russia</a>
-  <a href="/visa-guide/indonesia-visa/" class="country-logo-item">Indonesia</a>
-  <a href="/visa-guide/vietnam-visa/" class="country-logo-item">Vietnam</a>
-  <a href="/visa-guide/philippines-visa/" class="country-logo-item">Philippines</a>
-  <a href="/visa-guide/albania-visa/" class="country-logo-item">Albania</a>
-  <a href="/visa-guide/algeria-visa/" class="country-logo-item">Algeria</a>
-  <a href="/visa-guide/andorra-visa/" class="country-logo-item">Andorra</a>
-  <a href="/visa-guide/angola-visa/" class="country-logo-item">Angola</a>
-  <a href="/visa-guide/antigua-and-barbuda-visa/" class="country-logo-item">Antigua</a>
-  <a href="/visa-guide/armenia-visa/" class="country-logo-item">Armenia</a>
-  <a href="/visa-guide/austria-visa/" class="country-logo-item">Austria</a>
-  <a href="/visa-guide/azerbaijan-visa/" class="country-logo-item">Azerbaijan</a>
-  </div>
- <button class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
-
- <script src="/js/main.js" defer></script>
-<!--Start of Tawk.to Script-->
+<button type="button" class="scroll-top" aria-label="Scroll to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+<!-- /shell:footer -->
+<script src="/js/main.js?v=20261212" defer></script>
+<!--Start of Tawk.to Script (loaded after first interaction or 6s)-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
+var loaded=false;
+function load(){
+if(loaded)return;loaded=true;
 var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
 s1.async=true;
 s1.src='https://embed.tawk.to/6a2cfd33d6a95f1c2c58c672/1jqvrq49a';
 s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
+}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});
+setTimeout(load,6000);
 })();
 </script>
 <!--End of Tawk.to Script-->
-
-<!-- WhatsApp Widget -->
-<a href="https://wa.me/918551805523" target="_blank" rel="noopener noreferrer" class="whatsapp-widget" aria-label="Chat on WhatsApp">
-  <i class="bi bi-whatsapp"></i>
-</a>
-<style>
-.whatsapp-widget{position:fixed;bottom:36px;left:28px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;z-index:999;box-shadow:0 4px 16px rgba(37,211,102,.4);transition:transform .3s ease,box-shadow .3s ease;text-decoration:none;animation:waFadeIn .5s ease .5s both}.whatsapp-widget:hover{transform:scale(1.1);box-shadow:0 6px 24px rgba(37,211,102,.6);color:#fff}@keyframes waFadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@media(max-width:767px){.whatsapp-widget{width:48px;height:48px;font-size:1.4rem;bottom:20px;left:16px}}
-</style>
 </body>
 </html>

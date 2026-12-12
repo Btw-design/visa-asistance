@@ -3,13 +3,13 @@
   <defs>
 
     <linearGradient id="primary" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#343DD6"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#185F4D"/>
     </linearGradient>
 
     <linearGradient id="green" x1="0%" y1="0%" x2="100%">
-      <stop offset="0%" stop-color="#A5D549"/>
-      <stop offset="100%" stop-color="#7CC63F"/>
+      <stop offset="0%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#FFB81C"/>
     </linearGradient>
 
     <filter id="shadow">
@@ -20,10 +20,10 @@
 
   <!-- Background -->
 
-  <rect width="1980" height="1080" fill="#F7F9FC"/>
+  <rect width="1980" height="1080" fill="#F3FBF9"/>
 
-  <circle cx="1820" cy="140" r="180" fill="#5057EA" opacity=".05"/>
-  <circle cx="180" cy="930" r="190" fill="#A5D549" opacity=".08"/>
+  <circle cx="1820" cy="140" r="180" fill="#0B6E59" opacity=".05"/>
+  <circle cx="180" cy="930" r="190" fill="#FFB81C" opacity=".08"/>
 
   <!-- Left Content -->
 
@@ -32,7 +32,7 @@
         font-family="Arial"
         font-size="34"
         font-weight="700"
-        fill="#E86020"
+        fill="#C97A00"
         letter-spacing="5">
 
         VISA FACTS
@@ -44,7 +44,7 @@
         font-family="Arial"
         font-size="88"
         font-weight="800"
-        fill="#5057EA">
+        fill="#0B6E59">
 
         SAME PROFILE
 
@@ -66,7 +66,7 @@
         font-family="Arial"
         font-size="92"
         font-weight="800"
-        fill="#5057EA">
+        fill="#0B6E59">
 
         DECISION
 
@@ -76,7 +76,7 @@
         y="640"
         font-family="Arial"
         font-size="34"
-        fill="#687384">
+        fill="#5E7771">
 
         Visa decisions are based on the complete
 
@@ -86,7 +86,7 @@
         y="690"
         font-family="Arial"
         font-size="34"
-        fill="#687384">
+        fill="#5E7771">
 
         assessment of each individual application.
 
@@ -109,7 +109,7 @@
         y1="180"
         x2="1410"
         y2="880"
-        stroke="#E2E7F5"
+        stroke="#CEEEE6"
         stroke-width="4"/>
 
   <!-- Applicant A -->
@@ -126,7 +126,7 @@
         font-family="Arial"
         font-size="30"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
 
         Applicant A
 
@@ -146,7 +146,7 @@
         font-family="Arial"
         font-size="30"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
 
         Applicant B
 
@@ -160,7 +160,7 @@
         font-family="Arial"
         font-size="70"
         font-weight="900"
-        fill="#5057EA">
+        fill="#0B6E59">
 
         =
 
@@ -218,7 +218,7 @@
 
   <!-- Decisions -->
 
-  <circle cx="1220" cy="760" r="56" fill="#A5D549"/>
+  <circle cx="1220" cy="760" r="56" fill="#FFB81C"/>
 
   <path d="M1198 760L1215 777L1246 742"
         fill="none"
@@ -233,11 +233,11 @@
         font-family="Arial"
         font-size="30"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         Approved
   </text>
 
-  <circle cx="1600" cy="760" r="56" fill="#E86020"/>
+  <circle cx="1600" cy="760" r="56" fill="#C97A00"/>
 
   <line x1="1576"
         y1="736"
@@ -261,7 +261,7 @@
         font-family="Arial"
         font-size="30"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
         Refused
   </text>
 

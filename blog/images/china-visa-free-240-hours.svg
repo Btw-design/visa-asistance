@@ -3,13 +3,13 @@
   <defs>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#3C43D8"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#196451"/>
     </linearGradient>
 
     <linearGradient id="green" x1="0%" y1="0%" x2="100%">
-      <stop offset="0%" stop-color="#A5D549"/>
-      <stop offset="100%" stop-color="#78C33C"/>
+      <stop offset="0%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#FFB81C"/>
     </linearGradient>
 
     <filter id="shadow">
@@ -43,7 +43,7 @@
           cy="320"
           r="140"
           fill="none"
-          stroke="#A5D549"
+          stroke="#FFB81C"
           stroke-width="8"/>
 
   <ellipse cx="430"
@@ -51,7 +51,7 @@
            rx="55"
            ry="140"
            fill="none"
-           stroke="#A5D549"
+           stroke="#FFB81C"
            stroke-width="5"/>
 
   <ellipse cx="430"
@@ -59,11 +59,11 @@
            rx="120"
            ry="48"
            fill="none"
-           stroke="#A5D549"
+           stroke="#FFB81C"
            stroke-width="5"/>
 
   <line x1="290" y1="320" x2="570" y2="320"
-        stroke="#A5D549"
+        stroke="#FFB81C"
         stroke-width="5"/>
 
   <!-- Heading -->
@@ -81,7 +81,7 @@
         font-family="Arial"
         font-size="128"
         font-weight="900"
-        fill="#A5D549">
+        fill="#FFB81C">
       VISA-FREE
   </text>
 
@@ -101,7 +101,7 @@
         font-family="Arial"
         font-size="34"
         font-weight="700"
-        fill="#E86020">
+        fill="#C97A00">
       NEW TRAVEL UPDATE
   </text>
 
@@ -110,7 +110,7 @@
         font-family="Arial"
         font-size="72"
         font-weight="700"
-        fill="#5057EA">
+        fill="#0B6E59">
       Transit Through China
   </text>
 
@@ -121,7 +121,7 @@
         font-family="Arial"
         font-size="260"
         font-weight="900"
-        fill="#5057EA">
+        fill="#0B6E59">
       240
   </text>
 
@@ -130,7 +130,7 @@
         width="180"
         height="62"
         rx="31"
-        fill="#E86020"/>
+        fill="#C97A00"/>
 
   <text x="1475"
         y="495"
@@ -148,20 +148,20 @@
         y1="700"
         x2="1710"
         y2="700"
-        stroke="#E6E8F4"
+        stroke="#D7EDE8"
         stroke-width="8"/>
 
-  <circle cx="980" cy="700" r="16" fill="#A5D549"/>
-  <circle cx="1220" cy="700" r="16" fill="#A5D549"/>
-  <circle cx="1460" cy="700" r="16" fill="#A5D549"/>
-  <circle cx="1700" cy="700" r="16" fill="#A5D549"/>
+  <circle cx="980" cy="700" r="16" fill="#FFB81C"/>
+  <circle cx="1220" cy="700" r="16" fill="#FFB81C"/>
+  <circle cx="1460" cy="700" r="16" fill="#FFB81C"/>
+  <circle cx="1700" cy="700" r="16" fill="#FFB81C"/>
 
   <text x="980"
         y="755"
         text-anchor="middle"
         font-family="Arial"
         font-size="24"
-        fill="#5057EA">
+        fill="#0B6E59">
       Arrival
   </text>
 
@@ -170,7 +170,7 @@
         text-anchor="middle"
         font-family="Arial"
         font-size="24"
-        fill="#5057EA">
+        fill="#0B6E59">
       Immigration
   </text>
 
@@ -179,7 +179,7 @@
         text-anchor="middle"
         font-family="Arial"
         font-size="24"
-        fill="#5057EA">
+        fill="#0B6E59">
       Transit
   </text>
 
@@ -188,7 +188,7 @@
         text-anchor="middle"
         font-family="Arial"
         font-size="24"
-        fill="#5057EA">
+        fill="#0B6E59">
       Departure
   </text>
 
@@ -199,7 +199,7 @@
         width="390"
         height="72"
         rx="36"
-        fill="#5057EA"/>
+        fill="#0B6E59"/>
 
   <text x="1115"
         y="886"
@@ -217,6 +217,6 @@
         y="965"
         width="1800"
         height="8"
-        fill="#A5D549"/>
+        fill="#FFB81C"/>
 
 </svg>

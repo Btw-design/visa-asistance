@@ -2,13 +2,13 @@
 
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#3C43D8"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#196451"/>
     </linearGradient>
 
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%">
-      <stop offset="0%" stop-color="#E86020"/>
-      <stop offset="100%" stop-color="#FF9858"/>
+      <stop offset="0%" stop-color="#C97A00"/>
+      <stop offset="100%" stop-color="#FFC64D"/>
     </linearGradient>
   </defs>
 
@@ -39,7 +39,7 @@
         font-family="DM Sans, Arial, sans-serif"
         font-size="72"
         font-weight="600"
-        fill="#E86020">
+        fill="#FFB81C">
     Application Assistance
   </text>
 
@@ -49,14 +49,14 @@
         width="460"
         height="10"
         rx="5"
-        fill="#A5D549"/>
+        fill="#FFB81C"/>
 
   <!-- Description -->
   <text x="180"
         y="790"
         font-family="DM Sans, Arial, sans-serif"
         font-size="42"
-        fill="#EEF1FF">
+        fill="#DEF7F1">
     Fast, accurate and professional guidance
   </text>
 
@@ -64,7 +64,7 @@
         y="850"
         font-family="DM Sans, Arial, sans-serif"
         font-size="42"
-        fill="#EEF1FF">
+        fill="#DEF7F1">
     for your European travel visa application.
   </text>
 
@@ -75,7 +75,7 @@
         font-size="32"
         font-weight="700"
         letter-spacing="8"
-        fill="#A5D549">
+        fill="#FFB81C">
     EUROPE
   </text>
 
@@ -102,7 +102,7 @@
         y="640"
         font-family="DM Sans, Arial, sans-serif"
         font-size="34"
-        fill="#E9ECFF">
+        fill="#D3F4EC">
     ONE VISA
   </text>
 
@@ -110,7 +110,7 @@
         y="690"
         font-family="DM Sans, Arial, sans-serif"
         font-size="34"
-        fill="#E9ECFF">
+        fill="#D3F4EC">
     MULTIPLE DESTINATIONS
   </text>
 
@@ -136,7 +136,7 @@
         font-family="DM Sans, Arial, sans-serif"
         font-size="30"
         font-weight="600"
-        fill="#A5D549">
+        fill="#FFB81C">
     APPOINTMENT ASSISTANCE
   </text>
 
@@ -145,7 +145,7 @@
         font-family="DM Sans, Arial, sans-serif"
         font-size="30"
         font-weight="600"
-        fill="#E86020">
+        fill="#FFB81C">
     SUBMISSION SUPPORT
   </text>
 

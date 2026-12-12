@@ -1,13 +1,13 @@
 <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5057EA"/>
-      <stop offset="100%" stop-color="#3841D8"/>
+      <stop offset="0%" stop-color="#0B6E59"/>
+      <stop offset="100%" stop-color="#196250"/>
     </linearGradient>
 
     <linearGradient id="cta" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E86020"/>
-      <stop offset="100%" stop-color="#FF8A45"/>
+      <stop offset="0%" stop-color="#C97A00"/>
+      <stop offset="100%" stop-color="#FFC64D"/>
     </linearGradient>
 
     <filter id="shadow">
@@ -20,16 +20,16 @@
 
   <!-- Decorative -->
   <circle cx="1120" cy="90" r="170" fill="#FFFFFF" opacity=".05"/>
-  <circle cx="1050" cy="565" r="120" fill="#A5D549" opacity=".08"/>
+  <circle cx="1050" cy="565" r="120" fill="#FFB81C" opacity=".08"/>
   <circle cx="80" cy="60" r="60" fill="#FFFFFF" opacity=".05"/>
 
   <!-- Left Accent -->
-  <rect width="8" height="630" fill="#A5D549"/>
+  <rect width="8" height="630" fill="#FFB81C"/>
 
   <!-- Heading -->
   <text x="80"
         y="85"
-        fill="#A5D549"
+        fill="#FFB81C"
         font-family="DM Sans"
         font-size="20"
         font-weight="700">
@@ -56,7 +56,7 @@
 
   <text x="80"
         y="355"
-        fill="#E8ECFF"
+        fill="#D2F4EB"
         font-family="DM Sans"
         font-size="24">
     Tourist • Business • Student • Work Visa Assistance
@@ -83,16 +83,16 @@
   <!-- Features -->
   <g font-family="DM Sans" font-size="18" fill="#FFFFFF">
 
-    <circle cx="88" cy="545" r="5" fill="#A5D549"/>
+    <circle cx="88" cy="545" r="5" fill="#FFB81C"/>
     <text x="104" y="551">Expert Documentation</text>
 
-    <circle cx="88" cy="580" r="5" fill="#A5D549"/>
+    <circle cx="88" cy="580" r="5" fill="#FFB81C"/>
     <text x="104" y="586">Appointment Assistance</text>
 
-    <circle cx="360" cy="545" r="5" fill="#A5D549"/>
+    <circle cx="360" cy="545" r="5" fill="#FFB81C"/>
     <text x="376" y="551">Fast Processing</text>
 
-    <circle cx="360" cy="580" r="5" fill="#A5D549"/>
+    <circle cx="360" cy="580" r="5" fill="#FFB81C"/>
     <text x="376" y="586">End-to-End Support</text>
 
   </g>
@@ -122,14 +122,14 @@
     <rect width="240"
           height="300"
           rx="22"
-          fill="#5057EA"/>
+          fill="#0B6E59"/>
 
     <!-- Globe -->
     <circle cx="120"
             cy="78"
             r="38"
             fill="none"
-            stroke="#A5D549"
+            stroke="#FFB81C"
             stroke-width="4"/>
 
     <ellipse cx="120"
@@ -137,21 +137,21 @@
              rx="38"
              ry="14"
              fill="none"
-             stroke="#A5D549"
+             stroke="#FFB81C"
              stroke-width="2"/>
 
     <line x1="82"
           y1="78"
           x2="158"
           y2="78"
-          stroke="#A5D549"
+          stroke="#FFB81C"
           stroke-width="2"/>
 
     <line x1="120"
           y1="40"
           x2="120"
           y2="116"
-          stroke="#A5D549"
+          stroke="#FFB81C"
           stroke-width="2"/>
 
     <text x="120"
@@ -169,13 +169,13 @@
             cy="235"
             r="34"
             fill="none"
-            stroke="#E86020"
+            stroke="#C97A00"
             stroke-width="5"/>
 
     <text x="120"
           y="241"
           text-anchor="middle"
-          fill="#E86020"
+          fill="#C97A00"
           font-family="DM Sans"
           font-size="15"
           font-weight="700">
@@ -203,6 +203,6 @@
         y="565"
         width="430"
         height="10"
-        fill="#A5D549"/>
+        fill="#FFB81C"/>
 
 </svg>
