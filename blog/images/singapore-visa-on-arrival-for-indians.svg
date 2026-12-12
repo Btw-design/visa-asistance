@@ -42,7 +42,7 @@
         font-size="130"
         font-weight="700"
         fill="#FFB81C">
-    on Arrival
+    on Arrival?
   </text>
 
   <text x="220"
@@ -51,7 +51,7 @@
         font-size="52"
         font-weight="600"
         fill="#FFB81C">
-    For Indians
+    Not available to Indians
   </text>
 
   <text x="220"
@@ -59,7 +59,7 @@
         font-family="DM Sans,Arial,sans-serif"
         font-size="44"
         fill="#DAF6EF">
-    VFTF • eVisa • Requirements • Complete Guide
+    Check the 96-hour transit rule instead
   </text>
 
   <rect x="220" y="800" width="480" height="8" rx="4" fill="#FFB81C"/>
@@ -93,35 +93,25 @@
   </g>
 
   <!-- Passport icon with stamp -->
-  <g transform="translate(1420, 560)">
+  <g transform="translate(1412, 590) scale(1.6)">
     <rect x="0" y="0" width="160" height="120" rx="12" fill="#196350"/>
     <rect x="15" y="15" width="130" height="90" rx="6" fill="#FFFFFF"/>
-    <text x="80" y="55"
+    <text x="80" y="64"
+          text-anchor="middle"
+          font-family="DM Sans,Arial,sans-serif"
+          font-size="44"
+          font-weight="700"
+          fill="#0B6E59">
+      96
+    </text>
+    <text x="80" y="90"
           text-anchor="middle"
           font-family="DM Sans,Arial,sans-serif"
           font-size="18"
           font-weight="700"
-          fill="#FFB81C">
-      VISA
+          fill="#0B6E59">
+      HOURS
     </text>
-    <text x="80" y="78"
-          text-anchor="middle"
-          font-family="DM Sans,Arial,sans-serif"
-          font-size="12"
-          font-weight="600"
-          fill="#FFB81C">
-      ON ARRIVAL
-    </text>
-    <circle cx="140" cy="-10" r="25" fill="none" stroke="#FFB81C" stroke-width="4"/>
-    <path d="M132 -10 L138 -4 L150 -16" fill="none" stroke="#FFB81C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Check badge -->
-  <circle cx="1680" cy="760" r="40" fill="#FFB81C"/>
-  <path d="M1660 760 L1674 774 L1700 746"
-        fill="none"
-        stroke="#FFFFFF"
-        stroke-width="7"
-        stroke-linecap="round"
-        stroke-linejoin="round"/>
 </svg>

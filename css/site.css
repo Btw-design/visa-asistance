@@ -442,7 +442,7 @@ body.nav-open{overflow:hidden}
 .nx .n-emb-hd div>span{display:block;font-size:.94rem;color:var(--muted)}
 .nx .n-emb-ic{width:38px;height:38px;border-radius:9px;background:var(--accent-tint);color:var(--indigo);display:flex;align-items:center;justify-content:center;flex-shrink:0}
 .nx .n-emb-desc{font-size:.94rem;line-height:1.6;color:var(--ink-2);margin:0 0 12px}
-.nx .n-emb-rows{list-style:none;margin:auto 0 0;padding:0;border-top:1px solid var(--line)}
+.nx .n-emb-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .nx .n-emb-rows li{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.94rem;line-height:1.5;color:var(--ink-2)}
 .nx .n-emb-rows li:last-child{border-bottom:none}
 .nx .n-emb-rows i{color:var(--muted);margin-top:2px;flex-shrink:0}

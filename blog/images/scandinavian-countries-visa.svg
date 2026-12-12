@@ -62,7 +62,7 @@
         font-size="30"
         font-weight="600"
         fill="#444444">
-    Visa Guide 2026
+    Visa Guide 2027
   </text>
 
   <!-- Countries -->
@@ -108,7 +108,7 @@
           font-family="Poppins, Arial"
           font-size="18"
           fill="#555555">
-      Complete Travel Guide
+      29 countries
     </text>
 
     <text x="130"
@@ -117,7 +117,7 @@
           font-family="Poppins, Arial"
           font-size="18"
           fill="#555555">
-      Requirements • Tips
+      Up to 90 days
     </text>
   </g>
 
@@ -130,8 +130,8 @@
         font-family="Poppins, Arial"
         font-size="16"
         font-weight="600"
-        fill="#FFFFFF">
-    MY VISA ASSISTANCE • Trusted Schengen Visa Support
+        fill="#073830">
+    MY VISA ASSISTANCE • Schengen visa help for Indians
   </text>
 
 </svg>

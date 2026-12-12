@@ -29,38 +29,41 @@
 
   <!-- Title -->
   <text x="70" y="196" font-family="Arial" font-size="52" font-weight="800" fill="#073830">Malaysia</text>
-  <text x="70" y="282" font-family="Arial" font-size="52" font-weight="800" fill="#155545">Visa-Free</text>
+  <text x="70" y="282" font-family="Arial" font-size="52" font-weight="800" fill="#155545">Visa for Indians</text>
 
   <!-- Subtitle -->
-  <text x="70" y="352" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">What You Need to Know</text>
-  <text x="70" y="390" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Before You Go</text>
+  <text x="70" y="352" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Visa-free entry ends</text>
+  <text x="70" y="390" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">31 December 2026</text>
 
   <!-- Date badge -->
   <rect x="70" y="508" width="308" height="54" rx="27" fill="#FFFFFF" stroke="#D1ECE5" stroke-width="2" filter="url(#shadowSoft)"/>
   <circle cx="92" cy="535" r="7" fill="#FFB81C"/>
-  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#0B6E59">UPDATED SEP 2026</text>
+  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#0B6E59">UPDATED DEC 2026</text>
   <text x="1070" y="588" text-anchor="end" font-family="Arial" font-size="18" font-weight="700" fill="#B6D1CA">MY VISA ASSISTANCE</text>
 
-  <!-- Visual: approved checkmark card -->
+  <!-- Visual: visa required card -->
   <g filter="url(#shadow)">
     <rect x="700" y="112" width="430" height="406" rx="36" fill="#FFFFFF"/>
   </g>
 
   <!-- Outer ring -->
-  <circle cx="915" cy="280" r="142" fill="#F0FDFA" stroke="#FFB81C" stroke-width="10"/>
+  <circle cx="915" cy="268" r="126" fill="#F0FDFA" stroke="#FFB81C" stroke-width="10"/>
 
-  <!-- Checkmark circle -->
-  <circle cx="915" cy="280" r="108" fill="#FFB81C"/>
-  <path d="M870 280 L898 308 L960 252" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Passport symbol -->
+  <circle cx="915" cy="268" r="98" fill="#FFB81C"/>
+  <g transform="translate(0 -12)">
+  <rect x="868" y="214" width="94" height="132" rx="10" fill="#073830"/>
+  <circle cx="915" cy="268" r="24" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M891 268 H939 M915 244 C 901 258 901 278 915 292 C 929 278 929 258 915 244" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M890 316 H940" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  </g>
 
   <!-- Label -->
-  <text x="915" y="438" text-anchor="middle" font-family="Arial" font-size="28" font-weight="900" fill="#073830">NO VISA REQUIRED</text>
+  <text x="915" y="438" text-anchor="middle" font-family="Arial" font-size="28" font-weight="900" fill="#073830">VISA REQUIRED</text>
 
   <!-- Pill badges -->
   <rect x="790" y="462" width="250" height="48" rx="24" fill="#155545"/>
-  <text x="915" y="492" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">FREE 30-DAY STAY</text>
+  <text x="915" y="492" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">FROM 1 JAN 2027</text>
 
-  <!-- Small label inside ring -->
-  <text x="915" y="302" text-anchor="middle" font-family="Arial" font-size="30" font-weight="900" fill="#FFFFFF">OK</text>
 
 </svg>

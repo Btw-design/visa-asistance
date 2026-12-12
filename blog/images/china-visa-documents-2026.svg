@@ -13,57 +13,57 @@
   <rect width="1200" height="630" rx="16" fill="url(#bg)"/>
   
   <!-- Title -->
-  <text x="600" y="55" text-anchor="middle" fill="#FFB81C" font-size="28" font-weight="bold" font-family="system-ui">Required Documents for</text>
-  <text x="600" y="95" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="bold" font-family="system-ui">China Visa Application in 2026</text>
-  <text x="600" y="125" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="16" font-family="system-ui">Complete checklist for Indian passport holders</text>
+  <text x="600" y="55" text-anchor="middle" fill="#FFB81C" font-size="28" font-weight="bold" font-family="system-ui">Documents for Indians</text>
+  <text x="600" y="95" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="bold" font-family="system-ui">China Visa Checklist for 2027</text>
+  <text x="600" y="125" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="16" font-family="system-ui">From the Chinese Embassy notice of 22 October 2026</text>
   
   <!-- Category 1: Identity -->
   <rect x="40" y="160" width="260" height="208" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(11,110,89,0.3)" stroke-width="1.5"/>
-  <text x="170" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Identity Documents</text>
-  <text x="60" y="218" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Valid Indian passport</text>
-  <text x="60" y="240" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">6+ months validity, 2 blank pages</text>
-  <text x="60" y="262" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Passport-size photographs</text>
-  <text x="60" y="284" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">48×33mm, white background, 6 months</text>
-  <text x="60" y="306" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Completed online application form</text>
-  <text x="60" y="328" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">consular.mfa.gov.cn/VISA</text>
+  <text x="170" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Every applicant</text>
+  <text x="60" y="218" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Valid Indian passport</text>
+  <text x="60" y="240" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Over 6 months validity, 2 blank pages</text>
+  <text x="60" y="262" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Two recent photographs</text>
+  <text x="60" y="284" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">48×33mm, white background, 6 months</text>
+  <text x="60" y="306" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Completed online application form</text>
+  <text x="60" y="328" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">consular.mfa.gov.cn/VISA</text>
   <line x1="60" y1="340" x2="280" y2="340" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-  <text x="60" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Fingerprints: only if asked</text>
+  <text x="60" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Plus passports issued in past 5 years</text>
 
   <!-- Category 2: Financial -->
   <rect x="320" y="160" width="260" height="208" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(11,110,89,0.3)" stroke-width="1.5"/>
-  <text x="450" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Financial Documents</text>
-  <text x="340" y="218" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Bank statements (last 6 months)</text>
-  <text x="340" y="240" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Average balance ₹1 lakh (tourist visa)</text>
-  <text x="340" y="262" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Recent ITR (supporting proof)</text>
-  <text x="340" y="284" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Income Tax Returns</text>
-  <text x="340" y="306" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Salary slips (last 3 months)</text>
-  <text x="340" y="328" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Employer-stamped</text>
+  <text x="450" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Tourist (L): funds</text>
+  <text x="340" y="218" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Bank statements (last 6 months)</text>
+  <text x="340" y="240" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Average of at least ₹1 lakh a month</text>
+  <text x="340" y="262" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Or a bank deposit certificate</text>
+  <text x="340" y="284" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Similar amount, 3 months old or more</text>
+  <text x="340" y="306" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Minors: a parent’s statements</text>
+  <text x="340" y="328" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">With a signed authorisation letter</text>
   <line x1="340" y1="340" x2="560" y2="340" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-  <text x="340" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Other: Fixed deposits, property docs</text>
+  <text x="340" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Personal savings account</text>
 
   <!-- Category 3: Travel -->
   <rect x="600" y="160" width="260" height="208" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(11,110,89,0.3)" stroke-width="1.5"/>
-  <text x="730" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Travel Documents</text>
-  <text x="620" y="218" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Round-trip flight itinerary</text>
-  <text x="620" y="240" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Confirmed booking with dates</text>
-  <text x="620" y="262" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Hotel booking confirmation</text>
-  <text x="620" y="284" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">All nights of stay covered</text>
-  <text x="620" y="306" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Travel insurance (recommended)</text>
-  <text x="620" y="328" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Medical &amp; trip cancellation coverage</text>
+  <text x="730" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Tourist (L): travel</text>
+  <text x="620" y="218" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Round-trip flight booking</text>
+  <text x="620" y="240" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">With your travel dates</text>
+  <text x="620" y="262" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Hotel booking confirmation</text>
+  <text x="620" y="284" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">For your stay in China</text>
+  <text x="620" y="306" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Travel itinerary</text>
+  <text x="620" y="328" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Your plan for the trip</text>
   <line x1="620" y1="340" x2="840" y2="340" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-  <text x="620" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Cover letter with itinerary</text>
+  <text x="620" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Host in China? Add an invitation</text>
 
   <!-- Category 4: Employment -->
   <rect x="880" y="160" width="280" height="208" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(11,110,89,0.3)" stroke-width="1.5"/>
-  <text x="1020" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Employment Documents</text>
-  <text x="900" y="218" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Employer NOC / leave letter</text>
-  <text x="900" y="240" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">Company letterhead, signed &amp; stamped</text>
-  <text x="900" y="262" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Company registration (business)</text>
-  <text x="900" y="284" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">For Business (M) visa applicants</text>
-  <text x="900" y="306" fill="rgba(255,255,255,0.85)" font-size="13" font-family="system-ui">Invitation letter from China</text>
-  <text x="900" y="328" fill="rgba(255,255,255,0.55)" font-size="11" font-family="system-ui">From business partner / conference</text>
+  <text x="1020" y="192" text-anchor="middle" fill="#FFB81C" font-size="16" font-weight="bold" font-family="system-ui">Business (M)</text>
+  <text x="900" y="218" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Invitation letter</text>
+  <text x="900" y="240" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Signed in Chinese, official company seal</text>
+  <text x="900" y="262" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Business licence and inviter’s ID</text>
+  <text x="900" y="284" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">With a handwritten note in Chinese</text>
+  <text x="900" y="306" fill="#FFFFFF" font-size="14.5" font-family="system-ui">Your cover letter</text>
+  <text x="900" y="328" fill="rgba(255,255,255,0.8)" font-size="12.5" font-family="system-ui">Exact purpose and length of stay</text>
   <line x1="900" y1="340" x2="1140" y2="340" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-  <text x="900" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Students: Admission letter + HSK</text>
+  <text x="900" y="356" fill="#FFB81C" font-size="12" font-weight="bold" font-family="system-ui">Students: admission letter</text>
 
   <!-- Bottom CTA bar -->
   <rect x="150" y="380" width="900" height="50" rx="25" fill="#0B6E59"/>
@@ -72,20 +72,18 @@
   <!-- Bottom info boxes -->
   <rect x="40" y="460" width="360" height="65" rx="10" fill="rgba(255,255,255,0.06)"/>
   <text x="220" y="487" text-anchor="middle" fill="#FFB81C" font-size="14" font-weight="bold" font-family="system-ui">Where to Submit</text>
-  <text x="220" y="510" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="11" font-family="system-ui">New Delhi Embassy, Mumbai Consulate</text>
+  <text x="220" y="510" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="12.5" font-family="system-ui">New Delhi Embassy, Mumbai Consulate</text>
 
   <rect x="420" y="460" width="360" height="65" rx="10" fill="rgba(255,255,255,0.06)"/>
-  <text x="600" y="487" text-anchor="middle" fill="#FFB81C" font-size="14" font-weight="bold" font-family="system-ui">Processing Fee</text>
-  <text x="600" y="510" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="11" font-family="system-ui">₹2,900 single, ₹4,400 double entry</text>
+  <text x="600" y="487" text-anchor="middle" fill="#FFB81C" font-size="14" font-weight="bold" font-family="system-ui">Visa Fee</text>
+  <text x="600" y="510" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="12.5" font-family="system-ui">₹2,900 single, ₹4,400 double entry</text>
 
   <rect x="800" y="460" width="360" height="65" rx="10" fill="rgba(255,255,255,0.06)"/>
   <text x="980" y="487" text-anchor="middle" fill="#FFB81C" font-size="14" font-weight="bold" font-family="system-ui">Processing Time</text>
-  <text x="980" y="510" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="11" font-family="system-ui">7 working days (express: 4)</text>
+  <text x="980" y="510" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="12.5" font-family="system-ui">7 working days (express: 4)</text>
 
   <!-- URL -->
-  <text x="600" y="570" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="12" font-family="system-ui">www.myvisaassistance.com / blog / china-visa-documents-2026</text>
+  <text x="600" y="560" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="12" font-family="system-ui">www.myvisaassistance.com / blog / china-visa-documents-2026</text>
 
-  <!-- Simple passport icon -->
-  <rect x="565" y="590" width="70" height="24" rx="4" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
-  <text x="600" y="607" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="9" font-family="system-ui">PASSPORT</text>
+  <text x="600" y="596" text-anchor="middle" fill="#FFB81C" font-size="14" font-weight="bold" font-family="system-ui">Fingerprint exemption for short-term visas ends 31 December 2026 unless extended</text>
 </svg>

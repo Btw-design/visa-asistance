@@ -1,47 +1,20 @@
-﻿# ============================================================
-# robots.txt — My Visa Assistance (myvisaassistance.com)
-# ============================================================
-# This file controls how search engine crawlers access the site.
-# Google ignores Crawl-delay; Bing, Yandex, and others respect it.
-# ============================================================
+# My Visa Assistance: https://myvisaassistance.com/
+# Every public page may be crawled, including by AI search services.
 
 User-agent: *
 Allow: /
-
-# ---- Priority crawl hints (important content areas) ----------
-Allow: /visa-guide/
-Allow: /visa-requirements/
-Allow: /visa-consultants-in-india/
-Allow: /visa-services-pune/
-Allow: /visa-consultant-in-thane/
-Allow: /visa-consultant-navi-mumbai/
-Allow: /visa-consultant-mumbai/
-Allow: /visa-photo-requirements/
-Allow: /visa-news/
-Allow: /blog/
-Allow: /about/
-Allow: /contact/
-Allow: /embassy-address/
-Allow: /passport-ranking/
-Allow: /upcoming-events/
-Allow: /tracking-links/
-Allow: /css/
-Allow: /js/
-Allow: /images/
-
-# ---- Blocked: non-content / internal / backup directories ----
-Disallow: /.git/
-Disallow: /.github/
 Disallow: /scripts/
 Disallow: /terms-of-service/scripts/
-Disallow: /visa-guide/_backup-non-b/
-Disallow: /generate-countries.ps1
 
-# ---- Crawl rate ---------------------------------------------
-# Google ignores Crawl-delay but respects the sitemap.
-# Other search engines use this to avoid overloading the server.
-# The sitemap already signals which pages are most important.
-Crawl-delay: 2
+# AI search and answer engines
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /scripts/
+Disallow: /terms-of-service/scripts/
 
-# ---- Sitemap ------------------------------------------------
 Sitemap: https://myvisaassistance.com/sitemap.xml

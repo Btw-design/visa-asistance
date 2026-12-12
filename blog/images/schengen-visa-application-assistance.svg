@@ -56,16 +56,16 @@
         y="790"
         font-family="DM Sans, Arial, sans-serif"
         font-size="42"
-        fill="#DEF7F1">
-    Fast, accurate and professional guidance
+        fill="#FFFFFF">
+    Form, documents and appointment,
   </text>
 
   <text x="180"
         y="850"
         font-family="DM Sans, Arial, sans-serif"
         font-size="42"
-        fill="#DEF7F1">
-    for your European travel visa application.
+        fill="#FFFFFF">
+    explained step by step for Indians.
   </text>
 
   <!-- Right Side Typography -->
@@ -102,7 +102,7 @@
         y="640"
         font-family="DM Sans, Arial, sans-serif"
         font-size="34"
-        fill="#D3F4EC">
+        fill="#FFFFFF">
     ONE VISA
   </text>
 
@@ -110,8 +110,8 @@
         y="690"
         font-family="DM Sans, Arial, sans-serif"
         font-size="34"
-        fill="#D3F4EC">
-    MULTIPLE DESTINATIONS
+        fill="#FFFFFF">
+    UP TO 90 DAYS
   </text>
 
   <!-- Bottom Feature Strip -->

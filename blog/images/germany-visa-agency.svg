@@ -33,7 +33,7 @@
         font-family="DM Sans"
         font-size="20"
         font-weight="700">
-    GERMANY • SCHENGEN VISA
+    GERMANY • VISA HELP
   </text>
 
   <text x="80"
@@ -56,10 +56,10 @@
 
   <text x="80"
         y="355"
-        fill="#D2F4EB"
+        fill="#FFFFFF"
         font-family="DM Sans"
         font-size="24">
-    Tourist • Business • Student • Work Visa Assistance
+    What an agency can do, and what it cannot
   </text>
 
   <!-- CTA -->
@@ -77,23 +77,23 @@
         font-family="DM Sans"
         font-size="22"
         font-weight="700">
-    Apply Now
+    Guide 2027
   </text>
 
   <!-- Features -->
   <g font-family="DM Sans" font-size="18" fill="#FFFFFF">
 
     <circle cx="88" cy="545" r="5" fill="#FFB81C"/>
-    <text x="104" y="551">Expert Documentation</text>
+    <text x="104" y="551">Official fees</text>
 
     <circle cx="88" cy="580" r="5" fill="#FFB81C"/>
-    <text x="104" y="586">Appointment Assistance</text>
+    <text x="104" y="586">Free appointments</text>
 
     <circle cx="360" cy="545" r="5" fill="#FFB81C"/>
-    <text x="376" y="551">Fast Processing</text>
+    <text x="376" y="551">Warning signs</text>
 
     <circle cx="360" cy="580" r="5" fill="#FFB81C"/>
-    <text x="376" y="586">End-to-End Support</text>
+    <text x="376" y="586">Questions to ask</text>
 
   </g>
 

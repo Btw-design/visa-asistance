@@ -71,18 +71,18 @@
   <!-- Badge -->
   <rect x="420" y="110" width="360" height="50" rx="25" fill="url(#jpAccent)" opacity="0.9"/>
   <text x="600" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="white" letter-spacing="2">
-    JAPAN TOURIST VISA GUIDE 2026
+    TRAVELLING IN 2027
   </text>
 
   <!-- Main title -->
   <text x="600" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="800" fill="white" letter-spacing="-1.5">
     Japan Tourist Visa
   </text>
-  <text x="600" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="rgba(255,255,255,0.9)" letter-spacing="-0.5">
-    Complete Guide: Process, Fees
+  <text x="600" y="275" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="white" letter-spacing="-0.5">
+    Fees, documents by mission
   </text>
-  <text x="600" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="rgba(255,255,255,0.9)" letter-spacing="-0.5">
-    Requirements &amp; Application Tips
+  <text x="600" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="600" fill="white" letter-spacing="-0.5">
+    and waiting times for Indians
   </text>
 
   <!-- Divider -->
@@ -92,15 +92,15 @@
   <g transform="translate(600, 400)" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="rgba(255,255,255,0.85)">
     <rect x="-240" y="-30" width="150" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
     <text x="-165" y="2" font-weight="700" fill="#FFB81C" font-size="18">&#8377; 500</text>
-    <text x="-165" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Visa Fee</text>
+    <text x="-165" y="18" font-size="12" fill="white">Visa Fee</text>
 
     <rect x="-70" y="-30" width="140" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
-    <text x="0" y="2" font-weight="700" fill="#FFB81C" font-size="18">5-7 Days</text>
-    <text x="0" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Processing</text>
+    <text x="0" y="2" font-weight="700" fill="#FFB81C" font-size="18">5+ Days</text>
+    <text x="0" y="18" font-size="12" fill="white">Typical wait</text>
 
     <rect x="90" y="-30" width="150" height="50" rx="10" fill="rgba(201,122,0, 0.2)" stroke="rgba(201,122,0, 0.4)" stroke-width="1"/>
     <text x="165" y="2" font-weight="700" fill="#FFB81C" font-size="18">90 Days</text>
-    <text x="165" y="18" font-size="12" fill="rgba(255,255,255,0.6)">Validity</text>
+    <text x="165" y="18" font-size="12" fill="white">Longest stay</text>
   </g>
 
   <!-- Bottom decorative line -->

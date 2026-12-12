@@ -29,16 +29,16 @@
 
   <!-- Title -->
   <text x="70" y="196" font-family="Arial" font-size="52" font-weight="800" fill="#073830">Mexico Tourist</text>
-  <text x="70" y="282" font-family="Arial" font-size="52" font-weight="800" fill="#9A5B00">Visa 2026</text>
+  <text x="70" y="282" font-family="Arial" font-size="52" font-weight="800" fill="#9A5B00">Visa 2027</text>
 
   <!-- Subtitle -->
-  <text x="70" y="352" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Complete Guide for</text>
-  <text x="70" y="390" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Indians 2026</text>
+  <text x="70" y="352" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">Who needs one, the fee</text>
+  <text x="70" y="390" font-family="Arial" font-size="27" font-weight="600" fill="#516F68">and the documents</text>
 
   <!-- Date badge -->
   <rect x="70" y="508" width="308" height="54" rx="27" fill="#FFFFFF" stroke="#D1ECE5" stroke-width="2" filter="url(#shadowSoft)"/>
   <circle cx="92" cy="535" r="7" fill="#FFB81C"/>
-  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#0B6E59">UPDATED SEP 2026</text>
+  <text x="112" y="541" font-family="Arial" font-size="20" font-weight="700" fill="#0B6E59">UPDATED DEC 2026</text>
   <text x="1070" y="588" text-anchor="end" font-family="Arial" font-size="18" font-weight="700" fill="#B6D1CA">MY VISA ASSISTANCE</text>
 
   <!-- Visual: travel globe -->

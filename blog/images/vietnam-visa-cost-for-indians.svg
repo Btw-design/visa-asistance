@@ -89,7 +89,7 @@ for Indians
 </text>
 
 <text x="120" y="520" class="subtitle">
-Latest Government Fees, Processing Charges &amp; Entry Types
+Official e-visa fees for single and multiple entry
 </text>
 
 <!-- Editorial Numbers -->
@@ -97,21 +97,21 @@ Latest Government Fees, Processing Charges &amp; Entry Types
 <text x="120" y="690" class="number">01</text>
 
 <text x="280" y="675" class="heading">
-Government Fee
+Single entry: US$25
 </text>
 
 <text x="280" y="710" class="body">
-Official Vietnam visa application charges.
+One trip into Vietnam, up to 90 days.
 </text>
 
 <text x="120" y="860" class="number">02</text>
 
 <text x="280" y="845" class="heading">
-Processing Fee
+Multiple entry: US$50
 </text>
 
 <text x="280" y="880" class="body">
-Application &amp; documentation handling.
+Leave and return within the visa dates.
 </text>
 
 <!-- Right Vertical Block -->
@@ -131,7 +131,7 @@ y="300"
 font-size="220"
 font-weight="700"
 fill="#FFB81C">
-₫
+$
 </text>
 
 <!-- Right Heading -->
@@ -163,28 +163,28 @@ fill="#FFB81C"/>
 x="1410"
 y="660"
 class="panelBody">
-Government Fee
+Paid on evisa.gov.vn
 </text>
 
 <text
 x="1410"
 y="735"
 class="panelBody">
-Processing Charges
+Per person, in US dollars
 </text>
 
 <text
 x="1410"
 y="810"
 class="panelBody">
-Single Entry
+Up to 90 days
 </text>
 
 <text
 x="1410"
 y="885"
 class="panelBody">
-Multiple Entry
+Not refunded if refused
 </text>
 
 <!-- Footer Label -->
@@ -203,7 +203,7 @@ y="986"
 font-size="20"
 font-weight="700"
 fill="#fff">
-UPDATED 2026
+DEC 2026
 </text>
 
 </svg>

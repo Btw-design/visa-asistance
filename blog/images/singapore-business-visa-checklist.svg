@@ -23,7 +23,7 @@
   <circle cx="200" cy="480" r="200" fill="rgba(11,110,89,0.05)"/>
 
   <!-- Singapore skyline silhouette -->
-  <g transform="translate(0, 370)" opacity="0.15">
+  <g transform="translate(0, 370)" opacity="0.07">
     <rect x="100" y="40" width="40" height="120" rx="2" fill="white"/>
     <rect x="160" y="20" width="35" height="140" rx="2" fill="white"/>
     <rect x="210" y="60" width="45" height="100" rx="2" fill="white"/>
@@ -50,52 +50,42 @@
 
   <!-- Main title -->
   <text x="600" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="white" letter-spacing="-1">
-    Singapore Business Visa &amp; Tourist
+    Singapore Business Visa
   </text>
   <text x="600" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="800" fill="#FFB81C" letter-spacing="-1">
-    Visa Checklist 2026
+    Documents Checklist 2027
   </text>
 
   <!-- Subtitle -->
   <text x="600" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="rgba(255,255,255,0.8)" letter-spacing="0.5">
-    Complete Document Requirements for Indian Citizens
+    For Indian passport holders
   </text>
 
   <!-- Divider -->
   <rect x="450" y="285" width="300" height="3" rx="1.5" fill="url(#sgAccent)"/>
 
-  <!-- Key info badges - Tourist -->
-  <g transform="translate(0, 310)">
-    <rect x="140" y="0" width="280" height="40" rx="20" fill="rgba(11,110,89,0.15)" stroke="rgba(11,110,89,0.3)" stroke-width="1"/>
-    <text x="280" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; Tourist: Passport + Form 14A</text>
-
-    <rect x="440" y="0" width="220" height="40" rx="20" fill="rgba(11,110,89,0.15)" stroke="rgba(11,110,89,0.3)" stroke-width="1"/>
-    <text x="550" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; 3-5 Working Days</text>
-
-    <rect x="680" y="0" width="280" height="40" rx="20" fill="rgba(255,184,28,0.15)" stroke="rgba(255,184,28,0.3)" stroke-width="1"/>
-    <text x="820" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFB81C">&#10003; Business: + V-39 + Invitation</text>
+  <!-- Key info badges -->
+  <g transform="translate(0, 308)">
+    <rect x="230" y="0" width="210" height="44" rx="22" fill="rgba(255,184,28,0.15)" stroke="rgba(255,184,28,0.3)" stroke-width="1"/>
+    <text x="335" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#FFB81C">&#10003; Form 14A</text>
+    <rect x="460" y="0" width="280" height="44" rx="22" fill="rgba(255,184,28,0.15)" stroke="rgba(255,184,28,0.3)" stroke-width="1"/>
+    <text x="600" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#FFB81C">&#10003; 3 to 5 working days</text>
+    <rect x="760" y="0" width="210" height="44" rx="22" fill="rgba(255,184,28,0.15)" stroke="rgba(255,184,28,0.3)" stroke-width="1"/>
+    <text x="865" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#FFB81C">&#10003; Fee &#8377;2,100</text>
   </g>
 
-  <!-- Checklist items column left -->
-  <g transform="translate(100, 380)">
-    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFB81C">TOURIST VISA</text>
-    <text x="0" y="25" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Passport (6 mo validity)</text>
-    <text x="0" y="47" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; 2 passport-size photos</text>
-    <text x="0" y="69" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Form 14A (signed)</text>
-    <text x="0" y="91" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Cover letter</text>
-    <text x="0" y="113" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Bank statement (&#8377;80K+)</text>
-    <text x="0" y="135" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Block air ticket + hotel</text>
+  <g transform="translate(180, 392)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFB81C">YOU PREPARE</text>
+    <text x="0" y="32" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Form 14A, signed</text>
+    <text x="0" y="61" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Photo taken within 3 months</text>
+    <text x="0" y="90" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Passport details page copy</text>
+    <text x="0" y="119" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; English translations, if needed</text>
   </g>
-
-  <!-- Checklist items column right -->
-  <g transform="translate(500, 380)">
-    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFB81C">BUSINESS VISA</text>
-    <text x="0" y="25" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; All Tourist documents +</text>
-    <text x="0" y="47" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; V-39 Form (Local Contact)</text>
-    <text x="0" y="69" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Invitation letter (Singapore co.)</text>
-    <text x="0" y="91" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Company letter (Indian employer)</text>
-    <text x="0" y="113" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; Business registration proof</text>
-    <text x="0" y="135" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.8)">&#10003; ICA processing fee: SGD 30</text>
+  <g transform="translate(640, 392)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFB81C">YOUR SINGAPORE HOST PREPARES</text>
+    <text x="0" y="32" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Local contact for the company</text>
+    <text x="0" y="61" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Form V39A, if ICA asks for it</text>
+    <text x="0" y="90" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF">&#10003; Name, purpose and dates to match</text>
   </g>
 
   <!-- Logo / Brand -->
